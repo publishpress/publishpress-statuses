@@ -178,6 +178,7 @@ class PublishPress_Statuses extends \PublishPress\PPP_Module_Base
         add_action('rest_api_init', [$this, 'actRestInit'], 1);
 
         add_filter('pre_post_status', [$this, 'fltApplySelectedPostStatus'], 2);
+        add_filter('wp_insert_post_data', [$this, 'fltKeepRequestedStatusForOtherPost'], 40, 3);
         add_filter('wp_insert_post_data', [$this, 'fltPostData'], 50, 2);
         add_filter('wp_insert_post_data', [$this, 'fltEnsureValidStatus'], 1000, 2);
 
@@ -3546,6 +3547,74 @@ class PublishPress_Statuses extends \PublishPress\PPP_Module_Base
         }
 
         return $post_status;
+    }
+
+    /**
+     * ID of the post this request edits: the REST route's post, or the post submitted
+     * from the edit form (also used by the block editor's meta box save).
+     *
+     * @return int
+     */
+    private function getRequestPostID()
+    {
+        if (defined('REST_REQUEST') && REST_REQUEST) {
+            return (int) apply_filters('presspermit_rest_post_id', 0);
+        }
+
+        if (\PP_Statuses_Functions::is_POST('action', 'editpost')) {
+            return (int) \PP_Statuses_Functions::POST_int('post_ID');
+        }
+
+        return 0;
+    }
+
+    /**
+     * Keep the requested status when this request saves a post other than the one it edits.
+     *
+     * Our pre_post_status filters read the status selection from the request ($_POST['post_status'],
+     * REST parameters, the request post's stored status). pre_post_status can't tell which post is
+     * being saved, so when another plugin saves a second post in the same request, that post can
+     * receive the request post's status. Example: Yoast Duplicate Post's Rewrite & Republish updates
+     * the original to "publish" while saving the copy in the block editor's meta box request, and the
+     * original was stored with the copy's "dp-rewrite-republish" status.
+     *
+     * @param array $data
+     * @param array $postarr
+     * @param array $unsanitized_postarr
+     *
+     * @return array
+     */
+    public function fltKeepRequestedStatusForOtherPost($data, $postarr, $unsanitized_postarr = [])
+    {
+        if (empty($postarr['ID']) || empty($data['post_status'])
+        || !is_array($unsanitized_postarr) || empty($unsanitized_postarr['post_status'])
+        ) {
+            return $data;
+        }
+
+        $requested_status = sanitize_key($unsanitized_postarr['post_status']);
+
+        if (($data['post_status'] === $requested_status) || !get_post_status_object($requested_status)) {
+            return $data;
+        }
+
+        $request_post_id = $this->getRequestPostID();
+
+        if (!$request_post_id || ($request_post_id === (int) $postarr['ID'])) {
+            return $data;
+        }
+
+        // Only undo a status that came from the request's own post.
+        $request_statuses = array_filter([
+            \PP_Statuses_Functions::POST_key('post_status'),
+            get_post_field('post_status', $request_post_id),
+        ]);
+
+        if (in_array($data['post_status'], $request_statuses, true)) {
+            $data['post_status'] = $requested_status;
+        }
+
+        return $data;
     }
 
     public function fltPostData($data, $postarr) {
