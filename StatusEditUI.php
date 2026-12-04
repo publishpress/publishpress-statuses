@@ -101,7 +101,6 @@ class StatusEditUI
                 <a href="<?php echo esc_url($labels_url); ?>"><?php esc_html_e('Edit Status Labels', 'publishpress-statuses'); ?></a> &nbsp;&bull;&nbsp; 
             <?php endif;?>
 
-            <a href="<?php echo esc_url($url); ?>"><?php esc_html_e('Statuses', 'publishpress-statuses'); ?></a>
 
             <span>
             <?php
