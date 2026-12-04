@@ -780,6 +780,25 @@ class Admin
             }
         }
 
+        if ($post && function_exists('rvy_in_revision_workflow') && rvy_in_revision_workflow($post)) {
+            $current = \PublishPress_Statuses::instance()->get_post_status_object($post_status);
+            if (!empty($current->revision_alternate)) {
+                $return_status = get_post_meta($post->ID, '_rvy_prior_main_status', true);
+                if (!$return_status) {
+                    $return_status = $current->status_parent ?? '';
+                }
+                if (is_string($return_status) && isset($moderation_statuses[$return_status])
+                    && empty($moderation_statuses[$return_status]->revision_alternate)) {
+                    $_args['whitelist_status'] = array_merge((array) ($_args['whitelist_status'] ?? []), [$return_status]);
+                }
+            } elseif (empty($current->status_parent)) {
+                $_args['whitelist_status'] = array_merge(
+                    (array) ($_args['whitelist_status'] ?? []),
+                    ['draft-revision', 'pending-revision']
+                );
+            }
+        }
+
         $moderation_statuses = \PublishPress_Statuses::orderStatuses($moderation_statuses, $_args);
 
         return $moderation_statuses;
