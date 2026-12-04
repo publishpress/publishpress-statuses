@@ -81,8 +81,6 @@ class StatusEditUI
         $tabs = self::getPropertyTabs($status);
         ?>
         <div class='pp-edit-status-back'>
-            <a href="<?php echo esc_url($url); ?>"><?php esc_html_e('Statuses', 'publishpress-statuses'); ?></a>
-
             <span>
             <?php
                 submit_button(esc_html__('Update Status', 'publishpress-statuses'), 'primary', 'top_submit', false, ['style' => 'vertical-align:baseline; margin-left: 10px;']); 
