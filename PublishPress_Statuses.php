@@ -2655,7 +2655,6 @@ class PublishPress_Statuses extends \PublishPress\PPP_Module_Base
                 break;
 
             case 'edit-status':
-            case 'edit-status-labels':
                 $args['page'] = 'publishpress-statuses';
 
                 if (!empty($args['slug'])) {
