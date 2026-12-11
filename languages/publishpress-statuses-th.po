@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-12-11 00:04+0000\n"
+"PO-Revision-Date: 2026-11-19 19:38+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Language: th\n"
@@ -48,8 +48,9 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
+#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: PublishPress_Statuses.php:509
+#: StatusEditUI.php:104
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "สถานะ"
@@ -185,22 +186,22 @@ msgstr "%s ไม่ใช่สถานะย่อย"
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1210
+#: StatusesUI.php:1238
 msgid "Add New"
 msgstr "เพิ่มใหม่"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:968
 msgid "Approve"
 msgstr "อนุมัติ"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:938
 msgid "Assign"
 msgstr "กำหนด"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:953
 msgid "Mark In Progress"
 msgstr "ทำเครื่องหมายในระหว่างดำเนินการ"
 
@@ -253,7 +254,7 @@ msgstr "หากคุณต้องการความช่วยเหล
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:983
+#: StatusesUI.php:988
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -487,12 +488,12 @@ msgid "Pending Review: available to specified roles only"
 msgstr "รอการตรวจสอบ: ใช้ได้เฉพาะกับบทบาทที่กำหนดเท่านั้น"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:712, fuzzy
+#: StatusesUI.php:717, fuzzy
 msgid "Gutenberg / Classic Editor"
 msgstr "Gutenberg / Classic Editor"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:744
+#: StatusesUI.php:749
 msgid "Status Label Customization"
 msgstr "การปรับแต่งป้ายสถานะ"
 
@@ -613,7 +614,7 @@ msgid "Save Draft"
 msgstr "บันทึกแบบร่าง"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1375
+#: StatusesUI.php:1403
 msgid "Workflow"
 msgstr "เวิร์กโฟลว์"
 
@@ -699,7 +700,7 @@ msgstr ""
 "ในการใช้ PublishPress Statuses โปรดอัปเกรด PublishPress Capabilities Pro "
 "เป็นเวอร์ชัน %s หรือสูงกว่า."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:469
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -707,163 +708,163 @@ msgstr ""
 "สามารถข้ามความก้าวหน้าของสถานะปกติได้ "
 "ผู้ใช้สามารถเผยแพร่ได้ทันทีหรือย้ายโพสต์ไปยังสถานะที่ไกลที่สุดที่เป็นไปได้."
 
-#: PublishPress_Statuses.php:471
+#: PublishPress_Statuses.php:470
 msgid "Manage Statuses plugin settings."
 msgstr "จัดการการตั้งค่าปลั๊กอินสถานะ"
 
-#: PublishPress_Statuses.php:476
+#: PublishPress_Statuses.php:475
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr "สามารถยกเลิกการเผยแพร่โพสต์แม้ว่าสถานะการมองเห็นจะถูกล็อก"
 
-#: PublishPress_Statuses.php:509
+#: PublishPress_Statuses.php:508
 msgid "Status"
 msgstr "สถานะ"
 
-#: PublishPress_Statuses.php:524
+#: PublishPress_Statuses.php:523
 msgid "Core Post Statuses"
 msgstr "สถานะโพสต์หลัก"
 
-#: PublishPress_Statuses.php:782
+#: PublishPress_Statuses.php:781
 msgid "New post, not yet submitted."
 msgstr "โพสต์ใหม่ ยังไม่ได้ส่ง"
 
-#: PublishPress_Statuses.php:804
+#: PublishPress_Statuses.php:803
 msgid "Post is awaiting review."
 msgstr "โพสต์รอการตรวจสอบ"
 
-#: PublishPress_Statuses.php:824
+#: PublishPress_Statuses.php:823
 msgid "Post is scheduled for publication."
 msgstr "โพสต์กำหนดเวลาสำหรับการเผยแพร่"
 
-#: PublishPress_Statuses.php:843
+#: PublishPress_Statuses.php:842
 msgid "Post is published, publicly visible."
 msgstr "โพสต์ถูกเผยแพร่ สามารถมองเห็นได้ต่อสาธารณะ"
 
-#: PublishPress_Statuses.php:862
+#: PublishPress_Statuses.php:861
 msgid "Post is published with private visibility."
 msgstr "โพสต์ถูกเผยแพร่ด้วยการมองเห็นแบบส่วนตัว"
 
-#: PublishPress_Statuses.php:922
+#: PublishPress_Statuses.php:921
 msgid "Pitch"
 msgstr "เสนอ"
 
-#: PublishPress_Statuses.php:925
+#: PublishPress_Statuses.php:924
 msgid "Idea proposed; waiting for acceptance."
 msgstr "แนวคิดถูกเสนอ รอการยอมรับ"
 
-#: PublishPress_Statuses.php:937
+#: PublishPress_Statuses.php:936
 msgid "Assigned"
 msgstr "มอบหมาย"
 
-#: PublishPress_Statuses.php:940
+#: PublishPress_Statuses.php:939
 msgid "Post idea assigned to writer."
 msgstr "แนวคิดโพสต์ที่มอบหมายให้กับนักเขียน"
 
-#: PublishPress_Statuses.php:952
+#: PublishPress_Statuses.php:951
 msgid "In Progress"
 msgstr "กำลังดำเนินการ"
 
-#: PublishPress_Statuses.php:955
+#: PublishPress_Statuses.php:954
 msgid "Writer is working on the post."
 msgstr "นักเขียนกำลังทำงานบนโพสต์"
 
-#: PublishPress_Statuses.php:967
+#: PublishPress_Statuses.php:966
 msgid "Approved"
 msgstr "ได้รับการอนุมัติ"
 
-#: PublishPress_Statuses.php:970
+#: PublishPress_Statuses.php:969
 msgid "Post has been approved for publication."
 msgstr "โพสต์ได้รับการอนุมัติสำหรับการเผยแพร่"
 
-#: PublishPress_Statuses.php:982
+#: PublishPress_Statuses.php:981
 msgid "Needs Work"
 msgstr "ต้องการการปรับปรุง"
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:983
 msgid "Set to Needs Work"
 msgstr "ตั้งค่าเป็นต้องการการปรับปรุง"
 
-#: PublishPress_Statuses.php:985
+#: PublishPress_Statuses.php:984
 msgid "Post needs work before further review."
 msgstr "โพสต์ต้องการการปรับปรุงก่อนการตรวจสอบเพิ่มเติม"
 
-#: PublishPress_Statuses.php:997
+#: PublishPress_Statuses.php:996
 msgid "Rejected"
 msgstr "ปฏิเสธ"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:998
 msgid "Reject"
 msgstr "ปฏิเสธ"
 
-#: PublishPress_Statuses.php:1000
+#: PublishPress_Statuses.php:999
 msgid "Post has been rejected."
 msgstr "โพสต์ถูกปฏิเสธแล้ว."
 
-#: PublishPress_Statuses.php:1034
+#: PublishPress_Statuses.php:1033
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "กระบวนการทำงานก่อนเผยแพร่ทางเลือก:"
 
-#: PublishPress_Statuses.php:1129
+#: PublishPress_Statuses.php:1128
 msgid "Disabled Statuses:"
 msgstr "สถานะที่ถูกปิดใช้งาน:"
 
-#: PublishPress_Statuses.php:1145
+#: PublishPress_Statuses.php:1144
 msgid "Deferred"
 msgstr "ระงับ"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1146
 msgid "Defer"
 msgstr "ระงับ"
 
-#: PublishPress_Statuses.php:1148
+#: PublishPress_Statuses.php:1147
 msgid "Post has been deferred for future consideration."
 msgstr "โพสต์ถูกระงับเพื่อพิจารณาในอนาคต."
 
-#: PublishPress_Statuses.php:1160
+#: PublishPress_Statuses.php:1159
 msgid "Committee"
 msgstr "คณะกรรมการ"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1161
 msgid "Refer to Committee"
 msgstr "ส่งต่อไปยังคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1163
+#: PublishPress_Statuses.php:1162
 msgid "Post has been referred to committee."
 msgstr "โพสต์ถูกส่งต่อไปยังคณะกรรมการ."
 
-#: PublishPress_Statuses.php:1176
+#: PublishPress_Statuses.php:1175
 msgid "Committee Review"
 msgstr "การตรวจสอบของคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1177
 msgid "Set to Committee Review"
 msgstr "ตั้งค่าเป็นการตรวจสอบของคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1179
+#: PublishPress_Statuses.php:1178
 msgid "Committee is reviewing the post."
 msgstr "คณะกรรมการกำลังตรวจสอบโพสต์."
 
-#: PublishPress_Statuses.php:1192
+#: PublishPress_Statuses.php:1191
 msgid "Committee Progress"
 msgstr "ความก้าวหน้าของคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1193
 msgid "Set to Committee Progress"
 msgstr "ตั้งค่าเป็นความก้าวหน้าของคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1195
+#: PublishPress_Statuses.php:1194
 msgid "Committee is editing the post."
 msgstr "คณะกรรมการกำลังแก้ไขโพสต์."
 
-#: PublishPress_Statuses.php:1208
+#: PublishPress_Statuses.php:1207
 msgid "Committee Approved"
 msgstr "ได้รับการอนุมัติโดยคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1209
 msgid "Set Committee Approval"
 msgstr "ตั้งค่าอนุมัติโดยคณะกรรมการ"
 
-#: PublishPress_Statuses.php:1211
+#: PublishPress_Statuses.php:1210
 msgid "Committee has approved the post."
 msgstr "คณะกรรมการได้อนุมัติโพสต์แล้ว."
 
@@ -874,8 +875,8 @@ msgid ""
 msgstr "ไม่สามารถอนุญาตสถานะใหม่ได้ ตรวจสอบสถานะปัจจุบันก่อนลองอีกครั้ง"
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:479
-#: StatusHandler.php:521
+#: StatusHandler.php:596
+#: StatusHandler.php:638
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "การเปลี่ยนแปลงสิทธิ์สถานะ บางการเปลี่ยนแปลงอาจถูกบันทึกแล้ว"
 
@@ -887,31 +888,37 @@ msgstr "ขอโทษ, คุณไม่ได้รับอนุญาต�
 msgid "Add New Status"
 msgstr "เพิ่มสถานะใหม่"
 
-#: StatusEditUI.php:20
+#: StatusEditUI.php:23
+#: StatusEditUI.php:32
+#: StatusListTable.php:977
 msgid "Labels"
 msgstr "ป้ายกำกับ"
 
-#: StatusEditUI.php:25
-#: StatusEditUI.php:503
+#: StatusEditUI.php:38
+#: StatusEditUI.php:514
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "ประเภทโพสต์"
 
-#: StatusEditUI.php:33
+#: StatusEditUI.php:46
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "บทบาท"
 
-#: StatusEditUI.php:86
-#: StatusEditUI.php:269
+#: StatusEditUI.php:101
+msgid "Edit Status Labels"
+msgstr "แก้ไขป้ายกำกับสถานะ"
+
+#: StatusEditUI.php:108
+#: StatusEditUI.php:278
 msgid "Update Status"
 msgstr "อัปเดตสถานะ"
 
-#: StatusEditUI.php:116
+#: StatusEditUI.php:138
 msgid "Post Access"
 msgstr "การเข้าถึงโพสต์"
 
-#: StatusEditUI.php:220
+#: StatusEditUI.php:231
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -919,122 +926,122 @@ msgstr ""
 "บังคับให้มีความสามารถในการโพสต์เฉพาะประเภทสำหรับสถานะนี้ "
 "หรือแบ่งปันความสามารถกับสถานะอื่น."
 
-#: StatusEditUI.php:298
+#: StatusEditUI.php:307
 msgid "Slug"
 msgstr "สลัก"
 
-#: StatusEditUI.php:310
+#: StatusEditUI.php:319
 msgid "The slug is the unique ID for the status."
 msgstr "Slug คือรหัสประจำตัวที่ไม่ซ้ำสำหรับสถานะนี้."
 
-#: StatusEditUI.php:320
+#: StatusEditUI.php:329
 msgid "Color"
 msgstr "สี"
 
-#: StatusEditUI.php:332
+#: StatusEditUI.php:341
 msgid "The color is used to identify the status."
 msgstr "สีใช้เพื่อระบุสถานะ."
 
-#: StatusEditUI.php:338
+#: StatusEditUI.php:347
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "ไอคอน"
 
-#: StatusEditUI.php:355
+#: StatusEditUI.php:364
 msgid "Select Icon"
 msgstr "เลือกไอคอน"
 
-#: StatusEditUI.php:361
+#: StatusEditUI.php:370
 msgid "The icon is used to visually represent the status."
 msgstr "ไอคอนใช้เพื่อแสดงสถานะในรูปแบบภาพ."
 
-#: StatusEditUI.php:420
+#: StatusEditUI.php:431
 msgid "The plugin action could not be completed. Please try again."
 msgstr "ไม่สามารถดำเนินการปลั๊กอินให้เสร็จสิ้นได้ กรุณาลองอีกครั้ง"
 
-#: StatusEditUI.php:427
+#: StatusEditUI.php:438
 msgid "Status Availability"
 msgstr "ความพร้อมใช้งานของสถานะ"
 
-#: StatusEditUI.php:430
+#: StatusEditUI.php:441
 msgid "Choose which user roles can assign this status to a post."
 msgstr "เลือกบทบาทผู้ใช้ที่สามารถกำหนดสถานะนี้ให้กับโพสต์."
 
-#: StatusEditUI.php:463
+#: StatusEditUI.php:474
 msgid "Administrators can always"
 msgstr "ผู้ดูแลระบบสามารถทำได้เสมอ"
 
-#: StatusEditUI.php:464
+#: StatusEditUI.php:475
 msgid "assign this status."
 msgstr "กำหนดสถานะนี้"
 
-#: StatusEditUI.php:470
+#: StatusEditUI.php:481
 msgid "Roles with the"
 msgstr "บทบาทที่มี"
 
-#: StatusEditUI.php:473
-#: StatusEditUI.php:475
-#: StatusEditUI.php:478
+#: StatusEditUI.php:484
+#: StatusEditUI.php:486
+#: StatusEditUI.php:489
 msgid "pp_moderate_any capability"
 msgstr "pp_moderate_any ความสามารถ"
 
-#: StatusEditUI.php:480
+#: StatusEditUI.php:491
 msgid "can always assign this status."
 msgstr "สามารถกำหนดสถานะนี้ได้เสมอ"
 
-#: StatusEditUI.php:483
+#: StatusEditUI.php:494
 msgid "Install the PublishPress Capabilities"
 msgstr "ติดตั้ง PublishPress Capabilities"
 
-#: StatusEditUI.php:484
+#: StatusEditUI.php:495
 msgid "plugin to change this role's access."
 msgstr "ปลั๊กอินเพื่อเปลี่ยนการเข้าถึงของบทบาทนี้"
 
-#: StatusEditUI.php:506
+#: StatusEditUI.php:517
 msgid "Choose which post types can be set to this status."
 msgstr "เลือกประเภทโพสต์ที่สามารถตั้งค่าสถานะนี้ได้."
 
-#: StatusEditUI.php:535
+#: StatusEditUI.php:546
 msgid "All Post Types"
 msgstr "ประเภทโพสต์ทั้งหมด"
 
-#: StatusEditUI.php:585
+#: StatusEditUI.php:596
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "อัปเกรดเพื่อเลือกว่าผู้ใดสามารถจัดการโพสต์ในแต่ละสถานะ"
 
-#: StatusEditUI.php:588
+#: StatusEditUI.php:599
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr "รับ PublishPress Statuses Pro สำหรับการควบคุมการเข้าถึงโพสต์ตามสถานะเฉพาะ"
 
-#: StatusEditUI.php:594
+#: StatusEditUI.php:605
 msgid "Control which roles can assign a status"
 msgstr "ควบคุมว่าใครสามารถกำหนดสถานะได้"
 
-#: StatusEditUI.php:597
+#: StatusEditUI.php:608
 msgid "Control which roles can edit or delete posts per-status"
 msgstr "ควบคุมว่าใครสามารถแก้ไขหรือลบโพสต์ตามสถานะได้"
 
-#: StatusEditUI.php:600
+#: StatusEditUI.php:611
 msgid "Set capabilities separately for each post type"
 msgstr "ตั้งค่าความสามารถแยกตามแต่ละ post type"
 
-#: StatusEditUI.php:603
+#: StatusEditUI.php:614
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "กริดช่องทำเครื่องหมายที่ใช้งานง่ายเพื่อกำหนดความสามารถ"
 
-#: StatusEditUI.php:612
+#: StatusEditUI.php:623
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "รับ PublishPress Statuses Pro"
 
-#: StatusEditUI.php:617
+#: StatusEditUI.php:628
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "เรียนรู้เพิ่มเติม"
 
-#: StatusEditUI.php:625
+#: StatusEditUI.php:636
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1042,28 +1049,28 @@ msgstr ""
 "ไม่สามารถปรับแต่งการเข้าถึงโพสต์สำหรับสถานะนี้ได้จนกว่าจะเปิดใช้งานความสามาร"
 "ถเฉพาะสถานะ"
 
-#: StatusEditUI.php:631
+#: StatusEditUI.php:642
 msgid "Status Capabilities"
 msgstr "ความสามารถของสถานะ"
 
-#: StatusEditUI.php:637
+#: StatusEditUI.php:648
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr "ต้องการความสามารถเฉพาะสถานะสำหรับการแก้ไขและลบโพสต์"
 
-#: StatusEditUI.php:655
+#: StatusEditUI.php:666
 msgid "Status Label"
 msgstr "ป้ายสถานะ"
 
-#: StatusEditUI.php:668
+#: StatusEditUI.php:679
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "ชื่อที่ใช้เพื่อระบุสถานะ (สูงสุด: 20 ตัวอักษร)"
 
-#: StatusEditUI.php:678
+#: StatusEditUI.php:689
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "คำอธิบาย"
 
-#: StatusEditUI.php:690
+#: StatusEditUI.php:701
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1071,11 +1078,11 @@ msgstr ""
 "คำอธิบายนี้ใช้สำหรับการบริหารเป็นหลัก "
 "เพื่อให้คุณมีบริบทเกี่ยวกับว่าสถานะที่กำหนดเองจะใช้สำหรับอะไร."
 
-#: StatusEditUI.php:703
+#: StatusEditUI.php:714
 msgid "Save As Label"
 msgstr "บันทึกเป็นป้าย"
 
-#: StatusEditUI.php:711
+#: StatusEditUI.php:722
 msgid "Submit Button Label"
 msgstr "ป้ายปุ่มส่ง"
 
@@ -1106,7 +1113,7 @@ msgid "Add Status"
 msgstr "เพิ่มสถานะ"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1351
+#: StatusesUI.php:1379
 msgid "PublishPress Statuses Settings"
 msgstr "การตั้งค่า PublishPress Statuses"
 
@@ -1122,22 +1129,22 @@ msgstr "สถานะโพสต์"
 msgid "Visibility Statuses"
 msgstr "สถานะการมองเห็น"
 
-#: StatusesUI.php:214
+#: StatusesUI.php:219
 msgid "Post status created. Select a tab for further configuration."
 msgstr "สถานะโพสต์ถูกสร้างขึ้นแล้ว เลือกแท็บสำหรับการตั้งค่าเพิ่มเติม."
 
-#: StatusesUI.php:216
 #: StatusesUI.php:221
+#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "สถานะโพสต์ %1$s ได้รับการปรับปรุงแล้ว. %2$s"
 
-#: StatusesUI.php:217
+#: StatusesUI.php:222
 msgid "Settings updated"
 msgstr "การตั้งค่าได้รับการปรับปรุง"
 
-#: StatusesUI.php:218
+#: StatusesUI.php:223
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1145,120 +1152,120 @@ msgstr ""
 "สถานะโพสต์นั้นดูเหมือนจะไม่มีอยู่จริง "
 "มีปลั๊กอินหรือการตั้งค่าที่จำเป็นถูกปิดใช้งานหรือไม่?"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:224
 msgid "Default post status has been changed."
 msgstr "สถานะโพสต์เริ่มต้นได้ถูกเปลี่ยนแปลงแล้ว."
 
-#: StatusesUI.php:222
+#: StatusesUI.php:227
 msgid "Post status deleted."
 msgstr "สถานะโพสต์ถูกลบแล้ว."
 
-#: StatusesUI.php:223
-#: StatusHandler.php:711
+#: StatusesUI.php:228
+#: StatusHandler.php:828
 msgid "Status order updated."
 msgstr "ลำดับสถานะได้รับการปรับปรุง."
 
-#: StatusesUI.php:238
+#: StatusesUI.php:243
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr "เรียงลำดับตามค่าเริ่มต้น: ปุ่มเผยแพร่จะตั้งค่าเป็นสถานะถัดไปในเวิร์กโฟลว์"
 
-#: StatusesUI.php:239
+#: StatusesUI.php:244
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr "ข้ามตามค่าเริ่มต้น: ปุ่มเผยแพร่จะตั้งค่าเป็นสถานะสูงสุดที่มีอยู่"
 
-#: StatusesUI.php:240
+#: StatusesUI.php:245
 msgid "No workflow guidance"
 msgstr "ไม่มีคำแนะนำเวิร์กโฟลว์"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:249
 msgid "Automatic Detection"
 msgstr "การตรวจจับอัตโนมัติ"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:250
 msgid "Using Classic Editor"
 msgstr "ใช้ตัวแก้ไขคลาสสิก"
 
-#: StatusesUI.php:246
+#: StatusesUI.php:251
 msgid "Using Gutenberg Editor"
 msgstr "ใช้ตัวแก้ไข Gutenberg"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:255
 msgid "For all plugin statuses"
 msgstr "สำหรับสถานะของปลั๊กอินทั้งหมด"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:256
 msgid "For user-created plugin statuses only"
 msgstr "สำหรับสถานะของปลั๊กอินที่สร้างโดยผู้ใช้เท่านั้น"
 
-#: StatusesUI.php:298
+#: StatusesUI.php:303
 msgid "Use on these Post Types:"
 msgstr "ใช้กับประเภทโพสต์เหล่านี้:"
 
-#: StatusesUI.php:307
+#: StatusesUI.php:312
 msgid "Workflow Guidance:"
 msgstr "แนวทางการทำงาน:"
 
-#: StatusesUI.php:316
+#: StatusesUI.php:321
 msgid "Manual Status Selection:"
 msgstr "การเลือกสถานะด้วยตนเอง:"
 
-#: StatusesUI.php:325
+#: StatusesUI.php:330
 msgid "New Status Position:"
 msgstr "สถานะใหม่:"
 
-#: StatusesUI.php:335
+#: StatusesUI.php:340
 msgid "Custom Visibility:"
 msgstr "การมองเห็นแบบกำหนดเอง:"
 
-#: StatusesUI.php:345
+#: StatusesUI.php:350
 msgid "Default Visibility Status:"
 msgstr "สถานะการมองเห็นเริ่มต้น:"
 
-#: StatusesUI.php:355
+#: StatusesUI.php:360
 msgid "Custom Visibility Editing:"
 msgstr "การแก้ไขการมองเห็นแบบกำหนดเอง:"
 
-#: StatusesUI.php:367
+#: StatusesUI.php:372
 msgid "Pending Review Status:"
 msgstr "สถานะรอการตรวจสอบ:"
 
-#: StatusesUI.php:377
+#: StatusesUI.php:382
 msgid "Planner Integration:"
 msgstr "การรวมการวางแผน:"
 
-#: StatusesUI.php:388
+#: StatusesUI.php:393
 msgid "Permissions Integration:"
 msgstr "การรวมสิทธิ์:"
 
-#: StatusesUI.php:398, fuzzy
+#: StatusesUI.php:403, fuzzy
 msgid "Gutenberg / Classic Editor:"
 msgstr "Gutenberg / Classic Editor:"
 
-#: StatusesUI.php:407
+#: StatusesUI.php:412
 msgid "Status Label Customization:"
 msgstr "การปรับแต่งป้ายสถานะ:"
 
-#: StatusesUI.php:422
+#: StatusesUI.php:427
 msgid "Import Operation:"
 msgstr "การนำเข้า:"
 
-#: StatusesUI.php:433
+#: StatusesUI.php:438
 msgid "Backup / Restore:"
 msgstr "สำรองข้อมูล / กู้คืน:"
 
-#: StatusesUI.php:463
+#: StatusesUI.php:468
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "บทบาทเสริมของผู้แก้ไขครอบคลุมสถานะที่กำหนดเอง"
 
-#: StatusesUI.php:488
+#: StatusesUI.php:493
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "รวมสถานะที่กำหนดเองในป๊อปอัพเพิ่มใหม่บนปฏิทิน"
 
-#: StatusesUI.php:513
+#: StatusesUI.php:518
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr "ซ่อนตัวเลือกสถานะจากผู้ใช้ที่ไม่ใช่ผู้ดูแลระบบในตัวแก้ไข Gutenberg"
 
-#: StatusesUI.php:613
+#: StatusesUI.php:618
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1266,7 +1273,7 @@ msgstr ""
 "ซ่อนสถานะย่อยในรายการแบบเลื่อนลง "
 "เว้นแต่โพสต์จะตั้งค่าเป็นสถานะหลักหรือสถานะพี่น้อง"
 
-#: StatusesUI.php:619
+#: StatusesUI.php:624
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1274,19 +1281,19 @@ msgstr ""
 "สถานะย่อยสามารถซ้อนอยู่ใต้สถานะระดับสูงใดๆ ได้ "
 "พวกมันทำงานเป็นสาขาในเวิร์กโฟลว์หลักหรือในเวิร์กโฟลว์ทางเลือก."
 
-#: StatusesUI.php:656
+#: StatusesUI.php:661
 msgid "Add new statuses to Main Workflow by default"
 msgstr "เพิ่มสถานะใหม่ไปยังเวิร์กโฟลว์หลักโดยค่าเริ่มต้น"
 
-#: StatusesUI.php:675
+#: StatusesUI.php:680
 msgid "Available to all users"
 msgstr "พร้อมให้บริการสำหรับผู้ใช้ทุกคน"
 
-#: StatusesUI.php:676
+#: StatusesUI.php:681
 msgid "Available to specified roles only"
 msgstr "พร้อมให้บริการสำหรับบทบาทที่กำหนดเท่านั้น"
 
-#: StatusesUI.php:682
+#: StatusesUI.php:687
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1295,7 +1302,7 @@ msgstr ""
 "ผู้ใช้สามารถกำหนดสถานะที่กำหนดเองให้กับโพสต์ได้เฉพาะเมื่อบทบาทของพวกเขาอนุญา"
 "ต ด้วยการตั้งค่าปัจจุบัน การควบคุมเดียวกันนี้จะนำไปใช้กับสถานะรอการตรวจสอบ."
 
-#: StatusesUI.php:684
+#: StatusesUI.php:689
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1305,13 +1312,13 @@ msgstr ""
 "ต ด้วยการตั้งค่าปัจจุบัน "
 "ข้อจำกัดเหล่านั้นจะไม่ถูกนำไปใช้กับสถานะรอการตรวจสอบ."
 
-#: StatusesUI.php:693
+#: StatusesUI.php:698
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
 msgstr "ดูหรือตั้งค่าบทบาทที่ %1$s สถานะ > สถานะ > รอการตรวจสอบ > บทบาท %2$s"
 
-#: StatusesUI.php:728
+#: StatusesUI.php:733
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1319,7 +1326,7 @@ msgstr ""
 "หากสถานะที่กำหนดเองในตัวแก้ไขโพสต์ไม่โหลดอย่างถูกต้อง "
 "ให้ป้องกันการตรวจจับตัวแก้ไขที่ไม่ถูกต้องโดยการระบุที่นี่."
 
-#: StatusesUI.php:760
+#: StatusesUI.php:765
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1329,7 +1336,7 @@ msgstr ""
 "หากมีการเก็บข้อมูลที่ไม่เป็นค่าเริ่มต้น "
 "มันจะทำให้สตริงในไฟล์ภาษาที่จัดเก็บถูกเขียนทับ."
 
-#: StatusesUI.php:803
+#: StatusesUI.php:808
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1339,55 +1346,55 @@ msgstr ""
 "ปิดใช้งานเนื่องจาก add_post_type_support(''%1$s', ''%2$s') "
 "รวมอยู่ในไฟล์ที่โหลดแล้ว."
 
-#: StatusesUI.php:812
+#: StatusesUI.php:817
 msgid "Note: Post types can also be specified for each individual status."
 msgstr "หมายเหตุ: ประเภทโพสต์สามารถระบุได้สำหรับแต่ละสถานะเฉพาะ"
 
-#: StatusesUI.php:837
+#: StatusesUI.php:842
 msgid "Enable custom Visibility Statuses"
 msgstr "เปิดใช้งานสถานะการมองเห็นที่กำหนดเอง"
 
-#: StatusesUI.php:862
+#: StatusesUI.php:867
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
 msgstr "โพสต์ที่มีการมองเห็นที่กำหนดเองยังต้องการความสามารถเฉพาะสถานะสำหรับการแก้ไข"
 
-#: StatusesUI.php:909
+#: StatusesUI.php:914
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "การมองเห็นเริ่มต้นสำหรับ %s"
 
-#: StatusesUI.php:931
+#: StatusesUI.php:936
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "ล็อคการมองเห็นเริ่มต้นสำหรับ %s"
 
-#: StatusesUI.php:933
+#: StatusesUI.php:938
 msgid "lock"
 msgstr "ล็อก"
 
-#: StatusesUI.php:960
+#: StatusesUI.php:965
 msgid "Locking also prevents posts from being unpublished"
 msgstr "การล็อกยังป้องกันไม่ให้โพสต์ถูกเพิกถอนการเผยแพร่"
 
-#: StatusesUI.php:970
+#: StatusesUI.php:975
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "การตั้งค่านี้ไม่ใช้กับ %1$s ผู้ดูแลระบบ %2$s."
 
-#: StatusesUI.php:971
+#: StatusesUI.php:976
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr "คุณสามารถกำหนด %1$s ความสามารถของบทบาท %2$s เพื่อข้ามการล็อกนี้ได้."
 
-#: StatusesUI.php:975
+#: StatusesUI.php:980
 msgid "This setting does not apply to Administrators."
 msgstr "การตั้งค่านี้ไม่ใช้กับผู้ดูแลระบบ."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:985
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1397,28 +1404,28 @@ msgstr ""
 "การล็อกจะป้องกันเพียงการเลือกสถานะการมองเห็นที่แตกต่างออกไปเท่านั้น %1$s "
 "%2$s ดูเอกสาร%3$s."
 
-#: StatusesUI.php:999
+#: StatusesUI.php:1004
 msgid "Import Operation"
 msgstr "นำเข้าการดำเนินการ"
 
-#: StatusesUI.php:1004
-#: StatusesUI.php:1066
+#: StatusesUI.php:1009
+#: StatusesUI.php:1071
 msgid "Select..."
 msgstr "เลือก..."
 
-#: StatusesUI.php:1007
+#: StatusesUI.php:1012
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr "นำเข้าผู้วางแผนใหม่ (พร้อมคุณสมบัติการควบคุมสถานะ การจัดลำดับ)"
 
-#: StatusesUI.php:1008
+#: StatusesUI.php:1013
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr "นำเข้าผู้วางแผนใหม่ (ไม่สนใจการกำหนดค่าการควบคุมสถานะ)"
 
-#: StatusesUI.php:1010
+#: StatusesUI.php:1015
 msgid "Re-run Planner import"
 msgstr "นำเข้าผู้วางแผนใหม่"
 
-#: StatusesUI.php:1016
+#: StatusesUI.php:1021
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1428,88 +1435,100 @@ msgstr ""
 "เลือกตัวเลือกด้านบนเพื่อทำการนำเข้าใหม่ "
 "โดยให้ความสำคัญกับตำแหน่งสถานะที่กำหนดโดย Planner."
 
-#: StatusesUI.php:1061
+#: StatusesUI.php:1066
 msgid "Backup / Restore"
 msgstr "สำรองข้อมูล / คืนค่า"
 
-#: StatusesUI.php:1068
+#: StatusesUI.php:1073
 msgid "Back up current colors, icons, labels and post types"
 msgstr "สำรองสี ไอคอน ป้ายชื่อ และประเภทโพสต์ปัจจุบัน"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1078
 msgid "Restore backup of status colors"
 msgstr "กู้คืนสำรองของสีสถานะ"
 
-#: StatusesUI.php:1077
+#: StatusesUI.php:1082
 msgid "Restore backup of status icons"
 msgstr "กู้คืนสำรองของไอคอนสถานะ"
 
-#: StatusesUI.php:1081
+#: StatusesUI.php:1086
 msgid "Restore backup of status labels"
 msgstr "กู้คืนสำรองของป้ายชื่อสถานะ"
 
-#: StatusesUI.php:1085
+#: StatusesUI.php:1090
 msgid "Restore backup of status post types"
 msgstr "คืนค่าข้อมูลสำรองของประเภทโพสต์สถานะ"
 
-#: StatusesUI.php:1091
+#: StatusesUI.php:1096
 msgid "Restore auto-backup of status colors"
 msgstr "คืนค่าข้อมูลสำรองอัตโนมัติของสีสถานะ"
 
-#: StatusesUI.php:1095
+#: StatusesUI.php:1100
 msgid "Restore auto-backup of status icons"
 msgstr "คืนค่าข้อมูลสำรองอัตโนมัติของไอคอนสถานะ"
 
-#: StatusesUI.php:1099
+#: StatusesUI.php:1104
 msgid "Restore auto-backup of status labels"
 msgstr "คืนค่าข้อมูลสำรองอัตโนมัติของป้ายชื่อสถานะ"
 
-#: StatusesUI.php:1103
+#: StatusesUI.php:1108
 msgid "Restore auto-backup of status post types"
 msgstr "คืนค่าข้อมูลสำรองอัตโนมัติของประเภทโพสต์สถานะ"
 
-#: StatusesUI.php:1110
+#: StatusesUI.php:1115
 msgid "Use default status colors"
 msgstr "ใช้สีสถานะเริ่มต้น"
 
-#: StatusesUI.php:1114
+#: StatusesUI.php:1119
 msgid "Use default status icons"
 msgstr "ใช้ไอคอนสถานะเริ่มต้น"
 
-#: StatusesUI.php:1118
+#: StatusesUI.php:1123
 msgid "Use default status labels"
 msgstr "ใช้ป้ายชื่อสถานะเริ่มต้น"
 
-#: StatusesUI.php:1122
+#: StatusesUI.php:1127
 msgid "Use default status post types"
 msgstr "ใช้ประเภทโพสต์สถานะเริ่มต้น"
 
-#: StatusesUI.php:1126
+#: StatusesUI.php:1131
 msgid "Use Planner plugin's default status colors"
 msgstr "ใช้สีสถานะเริ่มต้นของปลั๊กอิน Planner"
 
-#: StatusesUI.php:1130
+#: StatusesUI.php:1135
 msgid "Use Planner plugin's default status icons"
 msgstr "ใช้ไอคอนสถานะเริ่มต้นของปลั๊กอิน Planner"
 
-#: StatusesUI.php:1169
+#: StatusesUI.php:1174
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "แก้ไขสถานะ: %s"
 
-#: StatusesUI.php:1172
+#: StatusesUI.php:1177
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "แก้ไข %1$s: %2$s"
 
-#: StatusesUI.php:1209
-#: StatusesUI.php:1337
+#: StatusesUI.php:1197
+#. translators: %s is the status name
+#, php-format
+msgid "Edit Status Labels: %s"
+msgstr "แก้ไขป้ายชื่อสถานะ: %s"
+
+#: StatusesUI.php:1200
+#. translators: %s is the status name
+#, php-format
+msgid "Edit %1$s Labels: %2$s"
+msgstr "แก้ไขป้ายชื่อ %1$s: %2$s"
+
+#: StatusesUI.php:1237
+#: StatusesUI.php:1365
 msgid "Add New Pre-Publication Status"
 msgstr "เพิ่มสถานะก่อนการเผยแพร่ใหม่"
 
-#: StatusesUI.php:1225
+#: StatusesUI.php:1253
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1519,34 +1538,34 @@ msgstr ""
 "สำหรับสถานะการมองเห็นที่กำหนดเอง %1$sอัปเกรดเป็น PublishPress Statuses "
 "Pro%2$s."
 
-#: StatusesUI.php:1239
+#: StatusesUI.php:1267
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
 msgstr "หมายเหตุ: สถานะการมองเห็นที่กำหนดเองถูก %1$sปิดใช้งาน%2$s."
 
-#: StatusesUI.php:1262
+#: StatusesUI.php:1290
 msgid "Pre-Publication"
 msgstr "ก่อนการเผยแพร่"
 
-#: StatusesUI.php:1270
-#: StatusesUI.php:1376
+#: StatusesUI.php:1298
+#: StatusesUI.php:1404
 msgid "Visibility"
 msgstr "การมองเห็น"
 
-#: StatusesUI.php:1281
+#: StatusesUI.php:1309
 msgid "Revision"
 msgstr "การแก้ไข"
 
-#: StatusesUI.php:1337
+#: StatusesUI.php:1365
 msgid "Add New Visibility Status"
 msgstr "เพิ่มสถานะการมองเห็นใหม่"
 
-#: StatusesUI.php:1341
+#: StatusesUI.php:1369
 msgid "This status can be assigned to customize post privacy."
 msgstr "สถานะนี้สามารถกำหนดเพื่อปรับแต่งความเป็นส่วนตัวของโพสต์ได้."
 
-#: StatusesUI.php:1341
+#: StatusesUI.php:1369
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1554,23 +1573,23 @@ msgstr ""
 "สถานะนี้สามารถกำหนดให้กับโพสต์ที่ยังไม่ได้เผยแพร่โดยใช้เมนูดรอปดาวน์สถานะโพส"
 "ต์."
 
-#: StatusesUI.php:1372
+#: StatusesUI.php:1400
 msgid "Settings sections"
 msgstr "หมวดหมู่การตั้งค่า"
 
-#: StatusesUI.php:1377
+#: StatusesUI.php:1405
 msgid "Integration"
 msgstr "การรวม"
 
-#: StatusesUI.php:1378
+#: StatusesUI.php:1406
 msgid "Editor"
 msgstr "ผู้แก้ไข"
 
-#: StatusesUI.php:1379
+#: StatusesUI.php:1407
 msgid "Advanced"
 msgstr "ขั้นสูง"
 
-#: StatusesUI.php:1380
+#: StatusesUI.php:1408
 msgid "License"
 msgstr "ใบอนุญาต"
 
@@ -1580,6 +1599,7 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "ขอโทษ, คุณไม่มีสิทธิ์ในการแก้ไขสถานะที่กำหนดเอง"
 
 #: StatusHandler.php:58
+#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "กรุณาใส่ชื่อสำหรับสถานะ"
 
@@ -1588,10 +1608,12 @@ msgid "Please enter a slug for the status"
 msgstr "กรุณาใส่ชื่อสลักสำหรับสถานะ"
 
 #: StatusHandler.php:69
+#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "กรุณาใส่ชื่อที่ถูกต้องซึ่งไม่ใช่ตัวเลขสำหรับสถานะ"
 
 #: StatusHandler.php:86
+#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr "ชื่อสถานะไม่สามารถเกิน 20 ตัวอักษรได้ กรุณาลองใช้ชื่อที่สั้นกว่า"
 
@@ -1608,52 +1630,53 @@ msgid "Could not add status: "
 msgstr "ไม่สามารถเพิ่มสถานะ: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:635
+#: StatusHandler.php:752
 msgid "Status does not exist."
 msgstr "สถานะไม่ได้มีอยู่"
 
 #: StatusHandler.php:189
-#: StatusHandler.php:630
+#: StatusHandler.php:747
 msgid "Could not delete the status: "
 msgstr "ไม่สามารถลบสถานะ: "
 
 #: StatusHandler.php:213
+#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "สถานะโพสต์ไม่มีอยู่"
 
-#: StatusHandler.php:322
+#: StatusHandler.php:339
 msgid "Error updating post status."
 msgstr "เกิดข้อผิดพลาดในการอัปเดตสถานะโพสต์"
 
-#: StatusHandler.php:356
-msgid "Enter a non-numeric status name of up to 20 characters."
-msgstr "กรุณาใส่ชื่อสถานะที่ไม่ใช่ตัวเลขไม่เกิน 20 ตัวอักษร"
+#: StatusHandler.php:490
+msgid "Error updating post status labels."
+msgstr "เกิดข้อผิดพลาดในการอัปเดตป้ายสถานะโพสต์"
 
-#: StatusHandler.php:438
+#: StatusHandler.php:565
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr "ไม่สามารถอนุญาตเมตาดาต้าสถานะได้ อ่านก่อนลองอีกครั้ง"
 
-#: StatusHandler.php:552
+#: StatusHandler.php:669
 msgid "Cannot reassign to the status you want to delete"
 msgstr "ไม่สามารถกำหนดสถานะที่คุณต้องการลบใหม่ได้"
 
-#: StatusHandler.php:602
+#: StatusHandler.php:719
 msgid "Restricted status "
 msgstr "สถานะที่ถูกจำกัด "
 
-#: StatusHandler.php:632
+#: StatusHandler.php:749
 msgid "Status deleted"
 msgstr "สถานะถูกลบแล้ว"
 
-#: StatusHandler.php:657
+#: StatusHandler.php:774
 msgid "Status positions were not sent."
 msgstr "สถานะตำแหน่งไม่ได้ถูกส่ง"
 
-#: StatusHandler.php:957
+#: StatusHandler.php:1074
 msgid "Post reassignment could not be confirmed."
 msgstr "ไม่สามารถยืนยันการมอบหมายโพสต์ได้"
 
-#: StatusHandler.php:963
+#: StatusHandler.php:1080
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr "โพสต์ยังคงใช้สถานะนี้ อ่านสถานะปัจจุบันก่อนลองอีกครั้ง"
 
@@ -1839,63 +1862,68 @@ msgstr "หลัก"
 msgid "Default"
 msgstr "ค่าเริ่มต้น"
 
-#: StatusListTable.php:969
+#: StatusListTable.php:978
+#, php-format
+msgid "Edit labels for %s"
+msgstr "แก้ไขป้ายสำหรับ %s"
+
+#: StatusListTable.php:985
 msgid "Disable"
 msgstr "ปิดใช้งาน"
 
-#: StatusListTable.php:970
+#: StatusListTable.php:986
 #, php-format
 msgid "Disable %s"
 msgstr "ปิดการใช้งาน %s"
 
-#: StatusListTable.php:977
+#: StatusListTable.php:993
 msgid "Enable"
 msgstr "เปิดใช้งาน"
 
-#: StatusListTable.php:978
+#: StatusListTable.php:994
 #, php-format
 msgid "Enable %s"
 msgstr "เปิดใช้งาน %s"
 
-#: StatusListTable.php:985
+#: StatusListTable.php:1001
 msgid "Delete"
 msgstr "ลบ"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:1002
 #, php-format
 msgid "Delete %s"
 msgstr "ลบ %s"
 
-#: StatusListTable.php:1062
+#: StatusListTable.php:1078
 #, php-format
 msgid "Edit description for %s"
 msgstr "แก้ไขคำอธิบายสำหรับ %s"
 
-#: StatusListTable.php:1091
+#: StatusListTable.php:1107
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "ย้าย %s ขึ้น"
 
-#: StatusListTable.php:1093
+#: StatusListTable.php:1109
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "ย้าย %s ลง"
 
-#: StatusListTable.php:1095
+#: StatusListTable.php:1111
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "ทำให้ %s เป็นสถานะย่อยของสถานะด้านบน"
 
-#: StatusListTable.php:1097
+#: StatusListTable.php:1113
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "ย้าย %s ออกจากสถานะหลัก"
 
-#: StatusListTable.php:1121
+#: StatusListTable.php:1137
 msgid "More information"
 msgstr "ข้อมูลเพิ่มเติม"
 
@@ -1903,7 +1931,7 @@ msgstr "ข้อมูลเพิ่มเติม"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "กรุณาใช้หน้าจอสถานะ PublishPress เพื่อจัดการสถานะต่างๆ."
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:923
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "เสนอ"
