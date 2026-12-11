@@ -219,35 +219,18 @@ class StatusHandler {
 
         $status_obj = $existing_status;
 
-        // Prime the term_meta records if they don't already exist
-        // Doing this in advance prevents seletions from being overridden by defaults.
-        if (!empty($status_obj->_builtin)) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_CORE_STATUS;
-
-        } elseif (in_array($name, ['_pre-publish-alternate', '_disabled'])) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_PSEUDO_STATUS;
-
-        } elseif (!empty($status_obj->private)) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_PRIVACY;
-
-        } else {
-			if (!$taxonomy = apply_filters('publishpress_statuses_taxonomy', '', $status_obj)) {
-            	$taxonomy = \PublishPress_Statuses::TAXONOMY_PRE_PUBLISH;
-        	}
-        }
-
-        if (!$term = get_term_by('slug', $name, $taxonomy)) {
-            \PublishPress_Statuses::instance()->addStatus($taxonomy, $status_obj->label, ['slug' => $name]);
-        }
-
-        $form_errors = [];
-
         // Try to edit the post status
         $args = [
             'name' => $name,
             'color' => $color,
             'icon' => $icon,
         ];
+
+        $label_changes = self::editedLabels($existing_status);
+        if (is_wp_error($label_changes)) {
+            wp_die(esc_html($label_changes->get_error_message()));
+        }
+        $args += $label_changes;
 
         $status_post_types = !empty($status_obj->post_type) ? $status_obj->post_type : [];
 
@@ -343,155 +326,43 @@ class StatusHandler {
         exit;
     }
 
-    /**
-     * Handles a POST request to edit a custom status
-     *
-     */
-    public static function handleEditCustomStatusLabels()
+    /** Read only the label fields explicitly changed in the Edit Status form. */
+    private static function editedLabels($status)
     {
-        check_admin_referer('edit-status');
-
-        if (!current_user_can('manage_options') && !current_user_can('pp_manage_statuses')) {
-            wp_die(esc_html(__('Sorry, you are not allowed to access this page.')));
+        if (!empty($status->publish) || !empty($status->private) || !self::canCustomizeLabels($status)
+            || empty($_POST['pp_label_changes']) || !is_array($_POST['pp_label_changes'])) {                // phpcs:ignore WordPress.Security.NonceVerification.Missing
+            return [];
         }
 
-        $name = !empty($_REQUEST['name']) ? trim(sanitize_text_field(wp_unslash($_REQUEST['name']))) : '';
-
-        if (!$existing_status = \PublishPress_Statuses::getStatusBy('name', sanitize_key($name))) {
-            wp_die(esc_html__("Post status doesn't exist.", 'publishpress-statuses'));
-        }
-
-        $status_obj = $existing_status;
-
-        // Prime the term_meta records if they don't already exist
-        // Doing this in advance prevents seletions from being overridden by defaults.
-        if (!empty($status_obj->_builtin)) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_CORE_STATUS;
-
-        } elseif (in_array($name, ['_pre-publish-alternate', '_disabled'])) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_PSEUDO_STATUS;
-
-        } elseif (!empty($status_obj->private)) {
-            $taxonomy = \PublishPress_Statuses::TAXONOMY_PRIVACY;
-
-        } else {
-			if (!$taxonomy = apply_filters('publishpress_statuses_taxonomy', '', $status_obj)) {
-            	$taxonomy = \PublishPress_Statuses::TAXONOMY_PRE_PUBLISH;
-        	}
-        }
-
-        if (!$term = get_term_by('slug', $name, $taxonomy)) {
-            \PublishPress_Statuses::instance()->addStatus($taxonomy, $status_obj->label, ['slug' => $name]);
-        }
-
-        $form_errors = [];
-
-        if (isset($_REQUEST['description'])) {
-            $description = stripslashes(wp_filter_nohtml_kses(trim(sanitize_text_field(wp_unslash($_REQUEST['description'])))));
-        }
-
-        if (isset($_REQUEST['status_label'])) {
-            /**
-             * Form validation for editing custom status
-             *
-             * Details
-             * - 'name' is a required field and can't conflict with existing name or slug
-             * - 'description' is optional
-             */
-
-            $label = !empty($_POST['status_label']) ? trim(sanitize_text_field(wp_unslash($_POST['status_label']))) : '';
-
-            // Check if name field was filled in
-            if (empty($label)) {
-                $form_errors['status_label'] = __('Please enter a name for the status', 'publishpress-statuses');
-            }
-
-            // Check that the name isn't numeric
-            if (is_numeric($label)) {
-                $form_errors['status_label'] = __(
-                    'Please enter a valid, non-numeric name for the status.',
-                    'publishpress-statuses'
-                );
-            }
-            // Check that the status name doesn't exceed 20 chars
-            $name_is_valid = true;
-
-            if (function_exists('mb_strlen')) {
-                if (mb_strlen($label) > 20) {
-                    $name_is_valid = false;
-                }
-            } else {
-                if (strlen($label) > 20) {
-                    $name_is_valid = false;
-                }
-            }
-
-            if (! $name_is_valid) {
-                $form_errors['status_label'] = __(
-                    'Status name cannot exceed 20 characters. Please try a shorter name.',
-                    'publishpress-statuses'
-                );
-            }
-
-            if (!empty($form_errors)) {
-                \PublishPress_Statuses::instance()->form_errors = $form_errors;
-            }
-        }
-
-        // Try to edit the post status
-        $args = [
-            'name' => $name,
+        $args = [];
+        $fields = [
+            'status_label' => ['label', (string) ($status->label ?? '')],
+            'description' => ['description', (string) ($status->description ?? '')],
+            'status_save_as_label' => ['save_as', (string) ($status->labels->save_as ?? '')],
+            'status_publish_label' => ['publish', (string) ($status->labels->publish ?? '')],
         ];
-
-        if (isset($label)) {
-            $args['label'] = $label;
-        }
-
-        if (isset($description)) {
-            $args['description'] = $description;
-        }
-
-
-        $labels = [];
-        $labels['save_as'] = !empty($_REQUEST['status_save_as_label']) ? sanitize_text_field(wp_unslash($_REQUEST['status_save_as_label'])) : '';
-        $labels['publish'] = !empty($_REQUEST['status_publish_label']) ? sanitize_text_field(wp_unslash($_REQUEST['status_publish_label'])) : '';
-        $args['labels'] = (object) $labels;
-
-        $name = apply_filters('publishpress_statuses_sanitize_status_name', sanitize_key($name), $taxonomy);
-
-        $status_obj = get_post_status_object($name);
-
-        if (!\PP_Statuses_Functions::empty_REQUEST('return_module')) {
-            $arr = ['message' => 'status-updated'];
-            $arr['page'] = 'pp-modules-settings';
-            $arr['settings_module'] = \PP_Statuses_Functions::REQUEST_key('return_module');
-
-            $redirect_url = \PublishPress_Statuses::getLink($arr);
-        } else {
-            $arr = ['message' => 'status-updated'];
-            $arr['page'] = 'publishpress-statuses';
-            $arr['action'] = 'edit-status-labels';
-            $arr['name'] = $name;
-
-            if (!empty($_REQUEST['pp_tab'])) {
-                $arr['pp_tab'] = str_replace('pp-', '', sanitize_key($_REQUEST['pp_tab']));
+        foreach ($fields as $input => [$field, $original]) {
+            if (empty($_POST['pp_label_changes'][$input]) || !isset($_POST[$input]) || !is_string($_POST[$input])) {    // phpcs:ignore WordPress.Security.NonceVerification.Missing
+                continue;
             }
-
-            $arr = apply_filters('publishpress_status_edit_redirect_args', $arr, $status_obj);
-
-            $redirect_url = \PublishPress_Statuses::getLink($arr);
+            $value = wp_unslash($_POST[$input]);                                                                        // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+            $sanitize = ('description' === $field) ? 'sanitize_textarea_field' : 'sanitize_text_field';
+            $value = $sanitize($value);
+            if ($value === $sanitize($original)) {
+                continue;
+            }
+            if ('label' === $field) {
+                if ('' === $value || is_numeric($value) || (function_exists('mb_strlen') ? mb_strlen($value) : strlen($value)) > 20) {
+                    return new \WP_Error('invalid-status-label', __('Enter a non-numeric status name of up to 20 characters.', 'publishpress-statuses'));
+                }
+                $args['label'] = $value;
+            } elseif ('description' === $field) {
+                $args['description'] = $value;
+            } else {
+                $args['label_updates'][$field] = $value;
+            }
         }
-
-        do_action('publishpress_statuses_edit_status_labels', $existing_status->name, $args);
-
-        $return = self::updateCustomStatus($existing_status->name, $args);
-
-        if (is_wp_error($return)) {
-            wp_die(esc_html__('Error updating post status labels.', 'publishpress-statuses'));
-        }
-
-        wp_redirect($redirect_url);
-        exit;
+        return $args;
     }
 
     /** Whether native storage rules permit customizing this status's labels. */
@@ -548,7 +419,8 @@ class StatusHandler {
         // Also re-encode any existing properties, since the plugin that defined it may be temporarily deactivated.
         if (!$term = get_term_by('slug', $name, $taxonomy)) {
             $create_authorization = $authorize ? static function ($id) use ($authorize, $args) { return $authorize($id, $args); } : null;
-            $created = \PublishPress_Statuses::instance()->addStatus($taxonomy, $status_obj->label, ['slug' => $name], $create_authorization);
+            $term_name = $status_obj->default_label ?? $status_obj->label;
+            $created = \PublishPress_Statuses::instance()->addStatus($taxonomy, $term_name, ['slug' => $name], $create_authorization);
             if (is_wp_error($created)) {
                 return $created;
             }
@@ -558,7 +430,8 @@ class StatusHandler {
             }
         }
 
-        $label_locked = !self::canCustomizeLabels($status_obj) || !isset($args['label']);
+        $can_customize_labels = self::canCustomizeLabels($status_obj);
+        $label_locked = !$can_customize_labels || !isset($args['label']);
 
         if ($term) {
             if ($authorize && !$authorize($term->term_id, $args)) {
@@ -566,7 +439,17 @@ class StatusHandler {
             }
             $term_meta_fields = apply_filters('publishpress_statuses_meta_fields', ['labels', 'post_type', 'roles', 'status_parent', 'color', 'icon']);
 
-            if (!empty($label_locked)) {
+            if ($can_customize_labels && !empty($args['label_updates'])) {
+                $labels = (array) get_term_meta($term->term_id, 'labels', true);
+                foreach ($args['label_updates'] as $key => $value) {
+                    if ('' === $value) {
+                        unset($labels[$key]);
+                    } else {
+                        $labels[$key] = $value;
+                    }
+                }
+                $args['labels'] = (object) $labels;
+            } elseif ($label_locked) {
                 $term_meta_fields = array_diff($term_meta_fields, ['labels']);
             }
 

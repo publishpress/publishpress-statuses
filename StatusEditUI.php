@@ -15,22 +15,9 @@ class StatusEditUI
 
         if (empty($status->publish) && !in_array($name, ['draft', 'future', 'publish', 'private'])) {
             if (empty($status->private)) {
-                $label_storage = \PublishPress_Statuses::instance()->options->label_storage;
-
-                switch ($label_storage) {
-                    case 'user':
-                        if (empty($status->pp_builtin) && empty($status->_builtin) && !in_array($status->name, ['draft', 'pending', 'future', 'publish', 'private'])){
-                            $tabs['labels'] = __('Labels', 'publishpress-statuses');
-                        }
-
-                        break;
-
-                    default:
-                        if ((empty($status->_builtin) || ('pending' == $status->name))
-                        && !in_array($status->name, ['draft', 'publish', 'private', 'future'])
-                        ) {
-                            $tabs['labels'] = __('Labels', 'publishpress-statuses');
-                        }
+                require_once __DIR__ . '/StatusHandler.php';
+                if (StatusHandler::canCustomizeLabels($status)) {
+                    $tabs['labels'] = __('Labels', 'publishpress-statuses');
                 }
             }
 
@@ -69,8 +56,7 @@ class StatusEditUI
         return $name === 'administrator' || !empty($role->capabilities['pp_administer_content']) || !empty($role->capabilities['pp_moderate_any']);
     }
 
-    public static function display($args = []) {
-        $action = (!empty($args['action'])) ? $args['action'] : 'edit-status';
+    public static function display() {
 
         // Check whether the term exists
         $name = \PP_Statuses_Functions::REQUEST_key('name');
@@ -95,14 +81,6 @@ class StatusEditUI
         $tabs = self::getPropertyTabs($status);
         ?>
         <div class='pp-edit-status-back'>
-            <?php if (!empty($tabs['labels']) && ('edit-status' == $action)) :
-                $labels_url = admin_url("admin.php?action=edit-status-labels&name={$status->name}&page=publishpress-statuses");
-            ?>
-                <a href="<?php echo esc_url($labels_url); ?>"><?php esc_html_e('Edit Status Labels', 'publishpress-statuses'); ?></a> &nbsp;&bull;&nbsp; 
-            <?php endif;?>
-
-            <a href="<?php echo esc_url($url); ?>"><?php esc_html_e('Statuses', 'publishpress-statuses'); ?></a>
-
             <span>
             <?php
                 submit_button(esc_html__('Update Status', 'publishpress-statuses'), 'primary', 'top_submit', false, ['style' => 'vertical-align:baseline; margin-left: 10px;']); 
@@ -139,17 +117,9 @@ class StatusEditUI
             }
         endif;
 
-        if ('edit-status' == $action) {
-            $tabs = apply_filters('publishpress_statuses_edit_status_tabs', $tabs, $status->name);
-
-            $pp_tab = (!\PP_Statuses_Functions::empty_REQUEST('pp_tab')) ? \PP_Statuses_Functions::REQUEST_key('pp_tab') : 'name';
-            $default_tab = apply_filters('presspermit_edit_status_default_tab', $pp_tab);
-        } else {
-            $tabs = array_intersect_key($tabs, ['labels' => true]);
-
-            $pp_tab = (!\PP_Statuses_Functions::empty_REQUEST('pp_tab')) ? \PP_Statuses_Functions::REQUEST_key('pp_tab') : 'labels';
-            $default_tab = $pp_tab;
-        }
+        $tabs = apply_filters('publishpress_statuses_edit_status_tabs', $tabs, $status->name);
+        $pp_tab = \PP_Statuses_Functions::REQUEST_key('pp_tab') ?: 'name';
+        $default_tab = apply_filters('presspermit_edit_status_default_tab', $pp_tab);
 
         if (!in_array($default_tab, array_keys($tabs))) {
             $default_tab = 'name';
@@ -157,8 +127,6 @@ class StatusEditUI
 
         if (count($tabs) > 1) {
             foreach ($tabs as $tab => $caption) {
-                if ('labels' == $tab) continue;
-
                 $class = ($default_tab == $tab) ? $class_selected : $class_unselected;  // todo: return to last tab
 
                 echo "<li class='" . esc_attr($class) . "'><a href='#pp-" . esc_attr($tab) . "' aria-controls='pp-" . esc_attr($tab) . "'" . (($default_tab == $tab) ? " aria-current='true'" : '') . ">"
@@ -206,8 +174,29 @@ class StatusEditUI
                 $('#editstatus > div').hide();
 
                 var panel = $(this).find('a').first().attr('href');
+                $('#editstatus input[name="pp_tab"]').val(panel);
                 $(panel).show();
                 $(panel + ' table.form-table').show();
+            });
+
+            // Record only manual edits, and omit fields restored to their initial value.
+            $('#editstatus').on('input change', '#pp-labels input[type="text"], #pp-labels textarea', function (event) {
+                if (event.originalEvent && event.originalEvent.isTrusted) {
+                    $(this).data('pp-label-edited', true);
+                }
+            }).on('submit', function () {
+                var $form = $(this);
+                $form.find('input.pp-label-change').remove();
+                $form.find('#pp-labels input[type="text"], #pp-labels textarea').each(function () {
+                    if ($(this).data('pp-label-edited') && this.value !== this.defaultValue) {
+                        $('<input>', {
+                            type: 'hidden',
+                            name: 'pp_label_changes[' + this.name + ']',
+                            value: '1',
+                            class: 'pp-label-change'
+                        }).appendTo($form);
+                    }
+                });
             });
 
             // If the basic set status cap is changed on the Roles tab, mirror on Post Access tab and in type-specific Set caps
@@ -250,7 +239,9 @@ class StatusEditUI
                 $default_tab
             );
 
-            self::tabContent('labels', $status, $default_tab);
+            if (isset($tabs['labels'])) {
+                self::tabContent('labels', $status, $default_tab);
+            }
             self::tabContent('roles', $status, $default_tab);
             self::tabContent('post_types', $status, $default_tab);
 
@@ -267,7 +258,7 @@ class StatusEditUI
             <p class="submit">
                 <input type="hidden" name="page" value="publishpress-statuses" />
 
-                <input type="hidden" name="action" value="<?php echo esc_attr($action);?>" />
+                <input type="hidden" name="action" value="edit-status" />
 
                 <input type="hidden" name="pp_tab" value="<?php echo '#pp-' . esc_attr($default_tab);?>" />
                 <?php
@@ -382,8 +373,6 @@ class StatusEditUI
         
         $status_obj = $status;
         $status_types = (!empty($status_obj) && !empty($status_obj->post_type)) ? $status_obj->post_type : [];
-
-        $label_locked = ('future' == $status) ? ' disabled ' : '';
 
         $display = 'margin:0';
 
@@ -585,7 +574,7 @@ class StatusEditUI
                 break;
 
             case 'labels' :
-                self::labelsUI($status_obj, compact('label_locked'));
+                self::labelsUI($status_obj);
                 break;
 
             case 'post_access' :
@@ -713,7 +702,7 @@ class StatusEditUI
             <tr class="form-field">
                 <th><label for="status_save_as_label"><?php esc_html_e('Save As Label', 'publishpress-statuses') ?></label></th>
                 <td><input type="text" name="status_save_as_label" id="status_save_as_label" autocomplete="off"
-                        value="<?php echo esc_attr(stripslashes($save_as_label)); ?>" class="regular-text"  /></td>
+                        value="<?php echo esc_attr($save_as_label); ?>" class="regular-text"  /></td>
             </tr>
             <?php
             $button_label = (!empty($status_obj) && !empty($status_obj->labels->publish)) ? $status_obj->labels->publish : '';
@@ -721,7 +710,7 @@ class StatusEditUI
             <tr class="form-field">
                 <th><label for="status_publish_label"><?php esc_html_e('Submit Button Label', 'publishpress-statuses') ?></label></th>
                 <td><input type="text" name="status_publish_label" id="status_publish_label" autocomplete="off"
-                        value="<?php echo esc_attr(stripslashes($button_label)); ?>" class="regular-text"  /></td>
+                        value="<?php echo esc_attr($button_label); ?>" class="regular-text"  /></td>
             </tr>
         <?php endif;
     }

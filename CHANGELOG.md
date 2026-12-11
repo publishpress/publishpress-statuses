@@ -1,6 +1,17 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+[1.3.9] - 10 Dec, 2026
+
+- Added : Choose Published, Private, or an allowed custom visibility status from the Publish option in the block editor’s Workflow panel. #754
+- Changed : Move editable status labels into a Labels tab on the Edit Status screen. Default labels continue to follow the site language until customized. #797
+- Changed : Remove the extra Statuses link from the Edit Status screen. #793
+- Fixed : The block editor now confirms the actual saved status for custom workflow and visibility statuses, including posts using Visibility Lock. #471
+- Fixed : Yoast Duplicate Post’s Rewrite & Republish no longer leaves the original post with the rewrite copy’s status and a 404. #871
+- Fixed : Restore editing for post types enabled in PublishPress Permissions but excluded from PublishPress Statuses. #877
+- Fixed : Workflow options and REST responses now use the current revision’s status. Eligible Unsubmitted and Submitted options remain available, and users can return from an alternate workflow to an eligible previous main status. #879
+
 [1.3.8] - 19 Nov 2026
+
 - Added : PublishPress Hub MCP actions for native status settings, workflows and permissions.
 
 [1.3.7] - 11 Nov 2026
