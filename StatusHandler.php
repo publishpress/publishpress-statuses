@@ -330,7 +330,7 @@ class StatusHandler {
     private static function editedLabels($status)
     {
         if (!empty($status->publish) || !empty($status->private) || !self::canCustomizeLabels($status)
-            || empty($_POST['pp_label_changes']) || !is_array($_POST['pp_label_changes'])) {
+            || empty($_POST['pp_label_changes']) || !is_array($_POST['pp_label_changes'])) {                // phpcs:ignore WordPress.Security.NonceVerification.Missing
             return [];
         }
 
@@ -342,10 +342,10 @@ class StatusHandler {
             'status_publish_label' => ['publish', (string) ($status->labels->publish ?? '')],
         ];
         foreach ($fields as $input => [$field, $original]) {
-            if (empty($_POST['pp_label_changes'][$input]) || !isset($_POST[$input]) || !is_string($_POST[$input])) {
+            if (empty($_POST['pp_label_changes'][$input]) || !isset($_POST[$input]) || !is_string($_POST[$input])) {    // phpcs:ignore WordPress.Security.NonceVerification.Missing
                 continue;
             }
-            $value = wp_unslash($_POST[$input]);
+            $value = wp_unslash($_POST[$input]);                                                                        // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
             $sanitize = ('description' === $field) ? 'sanitize_textarea_field' : 'sanitize_text_field';
             $value = $sanitize($value);
             if ($value === $sanitize($original)) {
