@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-11-19 19:38+0000\n"
+"PO-Revision-Date: 2026-12-11 00:04+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -48,9 +48,8 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
-#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: StatusEditUI.php:104
+#: PublishPress_Statuses.php:509
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "Tilat"
@@ -186,22 +185,22 @@ msgstr "%s ei ole alastatus."
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1238
+#: StatusesUI.php:1210
 msgid "Add New"
 msgstr "Lisää uusi"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:968
+#: PublishPress_Statuses.php:969
 msgid "Approve"
 msgstr "Hyväksy"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:938
+#: PublishPress_Statuses.php:939
 msgid "Assign"
 msgstr "Määritä"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:953
+#: PublishPress_Statuses.php:954
 msgid "Mark In Progress"
 msgstr "Merkitse käynnissä olevaksi"
 
@@ -254,7 +253,7 @@ msgstr "Jos tarvitset apua tai sinulla on uusi ominaisuuspyyntö, ilmoita meille
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:988
+#: StatusesUI.php:983
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -496,12 +495,12 @@ msgid "Pending Review: available to specified roles only"
 msgstr "Odottaa tarkistusta: saatavilla vain määritetyille rooleille"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:717, fuzzy
+#: StatusesUI.php:712, fuzzy
 msgid "Gutenberg / Classic Editor"
 msgstr "Gutenberg / Classic Editor"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:749
+#: StatusesUI.php:744
 msgid "Status Label Customization"
 msgstr "Tilatunnuksen mukauttaminen"
 
@@ -622,7 +621,7 @@ msgid "Save Draft"
 msgstr "Tallenna luonnos"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1403
+#: StatusesUI.php:1375
 msgid "Workflow"
 msgstr "Työnkulku"
 
@@ -708,7 +707,7 @@ msgstr ""
 "Käyttääksesi PublishPress-tiloja, päivitä PublishPress Capabilities Pro "
 "versioon %s tai uudempiin."
 
-#: PublishPress_Statuses.php:469
+#: PublishPress_Statuses.php:470
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -716,163 +715,163 @@ msgstr ""
 "Voidaan ohittaa normaali tilan eteneminen. Käyttäjä voi julkaista heti tai "
 "siirtää julkaisun mahdollisimman kauas tilaan."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:471
 msgid "Manage Statuses plugin settings."
 msgstr "Hallinnoi Statusten liitännäisen asetuksia."
 
-#: PublishPress_Statuses.php:475
+#: PublishPress_Statuses.php:476
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr "Voit poistaa julkaisut, vaikka näkyvyysasema on lukittu."
 
-#: PublishPress_Statuses.php:508
+#: PublishPress_Statuses.php:509
 msgid "Status"
 msgstr "Tila"
 
-#: PublishPress_Statuses.php:523
+#: PublishPress_Statuses.php:524
 msgid "Core Post Statuses"
 msgstr "Ydin Julkaisun Tilat"
 
-#: PublishPress_Statuses.php:781
+#: PublishPress_Statuses.php:782
 msgid "New post, not yet submitted."
 msgstr "Uusi julkaisu, ei vielä lähetetty."
 
-#: PublishPress_Statuses.php:803
+#: PublishPress_Statuses.php:804
 msgid "Post is awaiting review."
 msgstr "Julkaisu odottaa tarkistusta."
 
-#: PublishPress_Statuses.php:823
+#: PublishPress_Statuses.php:824
 msgid "Post is scheduled for publication."
 msgstr "Julkaisu on aikataulutettu julkaistavaksi."
 
-#: PublishPress_Statuses.php:842
+#: PublishPress_Statuses.php:843
 msgid "Post is published, publicly visible."
 msgstr "Julkaisu on julkaistu, julkisesti näkyvissä."
 
-#: PublishPress_Statuses.php:861
+#: PublishPress_Statuses.php:862
 msgid "Post is published with private visibility."
 msgstr "Julkaisu on julkaistu yksityisellä näkyvyydellä."
 
-#: PublishPress_Statuses.php:921
+#: PublishPress_Statuses.php:922
 msgid "Pitch"
 msgstr "Esitys"
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:925
 msgid "Idea proposed; waiting for acceptance."
 msgstr "Idea ehdotettu; odottaa hyväksyntää."
 
-#: PublishPress_Statuses.php:936
+#: PublishPress_Statuses.php:937
 msgid "Assigned"
 msgstr "Määrätty"
 
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:940
 msgid "Post idea assigned to writer."
 msgstr "Julkaisun idea määrätty kirjoittajalle."
 
-#: PublishPress_Statuses.php:951
+#: PublishPress_Statuses.php:952
 msgid "In Progress"
 msgstr "Käynnissä"
 
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:955
 msgid "Writer is working on the post."
 msgstr "Kirjoittaja työskentelee julkaisun parissa."
 
-#: PublishPress_Statuses.php:966
+#: PublishPress_Statuses.php:967
 msgid "Approved"
 msgstr "Hyväksytty"
 
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:970
 msgid "Post has been approved for publication."
 msgstr "Julkaisu on hyväksytty julkaistavaksi."
 
-#: PublishPress_Statuses.php:981
+#: PublishPress_Statuses.php:982
 msgid "Needs Work"
 msgstr "Tarvitsee työtä"
 
-#: PublishPress_Statuses.php:983
+#: PublishPress_Statuses.php:984
 msgid "Set to Needs Work"
 msgstr "Aseta tarvitsee työtä"
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:985
 msgid "Post needs work before further review."
 msgstr "Viesti tarvitsee työtä ennen lisäarviointia."
 
-#: PublishPress_Statuses.php:996
+#: PublishPress_Statuses.php:997
 msgid "Rejected"
 msgstr "Hylätty"
 
-#: PublishPress_Statuses.php:998
+#: PublishPress_Statuses.php:999
 msgid "Reject"
 msgstr "Hylkää"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:1000
 msgid "Post has been rejected."
 msgstr "Viesti on hylätty."
 
-#: PublishPress_Statuses.php:1033
+#: PublishPress_Statuses.php:1034
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "Vaihtoehtoinen ennakkojulkaisu työnkulku:"
 
-#: PublishPress_Statuses.php:1128
+#: PublishPress_Statuses.php:1129
 msgid "Disabled Statuses:"
 msgstr "Poistetut tilat:"
 
-#: PublishPress_Statuses.php:1144
+#: PublishPress_Statuses.php:1145
 msgid "Deferred"
 msgstr "Siirretty"
 
-#: PublishPress_Statuses.php:1146
+#: PublishPress_Statuses.php:1147
 msgid "Defer"
 msgstr "Siirrä"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1148
 msgid "Post has been deferred for future consideration."
 msgstr "Julkaisu on siirretty tulevaa tarkastelua varten."
 
-#: PublishPress_Statuses.php:1159
+#: PublishPress_Statuses.php:1160
 msgid "Committee"
 msgstr "Toimikunta"
 
-#: PublishPress_Statuses.php:1161
+#: PublishPress_Statuses.php:1162
 msgid "Refer to Committee"
 msgstr "Viittaa toimikuntaan"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1163
 msgid "Post has been referred to committee."
 msgstr "Viesti on lähetetty toimikuntaan."
 
-#: PublishPress_Statuses.php:1175
+#: PublishPress_Statuses.php:1176
 msgid "Committee Review"
 msgstr "Toimikunnan arviointi"
 
-#: PublishPress_Statuses.php:1177
+#: PublishPress_Statuses.php:1178
 msgid "Set to Committee Review"
 msgstr "Aseta toimikunnan arviointi"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1179
 msgid "Committee is reviewing the post."
 msgstr "Toimikunta arvioi viestiä."
 
-#: PublishPress_Statuses.php:1191
+#: PublishPress_Statuses.php:1192
 msgid "Committee Progress"
 msgstr "Toimikunnan edistyminen"
 
-#: PublishPress_Statuses.php:1193
+#: PublishPress_Statuses.php:1194
 msgid "Set to Committee Progress"
 msgstr "Aseta toimikunnan edistyminen"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1195
 msgid "Committee is editing the post."
 msgstr "Toimikunta muokkaa viestiä."
 
-#: PublishPress_Statuses.php:1207
+#: PublishPress_Statuses.php:1208
 msgid "Committee Approved"
 msgstr "Toimikunta hyväksytty"
 
-#: PublishPress_Statuses.php:1209
+#: PublishPress_Statuses.php:1210
 msgid "Set Committee Approval"
 msgstr "Aseta toimikunnan hyväksyntä"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1211
 msgid "Committee has approved the post."
 msgstr "Toimikunta on hyväksynyt viestin."
 
@@ -885,8 +884,8 @@ msgstr ""
 "uudelleenyritystä."
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:596
-#: StatusHandler.php:638
+#: StatusHandler.php:479
+#: StatusHandler.php:521
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "Statuksen oikeudet on muutettu. Jotkin muutokset on saatettu tallentaa."
 
@@ -898,37 +897,31 @@ msgstr "Anteeksi, sinulla ei ole oikeutta asettaa tätä tilaa."
 msgid "Add New Status"
 msgstr "Lisää uusi tila"
 
-#: StatusEditUI.php:23
-#: StatusEditUI.php:32
-#: StatusListTable.php:977
+#: StatusEditUI.php:20
 msgid "Labels"
 msgstr "Tunnisteet"
 
-#: StatusEditUI.php:38
-#: StatusEditUI.php:514
+#: StatusEditUI.php:25
+#: StatusEditUI.php:503
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "Julkaisutyypit"
 
-#: StatusEditUI.php:46
+#: StatusEditUI.php:33
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "Roolit"
 
-#: StatusEditUI.php:101
-msgid "Edit Status Labels"
-msgstr "Muokkaa tilatunnisteita"
-
-#: StatusEditUI.php:108
-#: StatusEditUI.php:278
+#: StatusEditUI.php:86
+#: StatusEditUI.php:269
 msgid "Update Status"
 msgstr "Päivitä tila"
 
-#: StatusEditUI.php:138
+#: StatusEditUI.php:116
 msgid "Post Access"
 msgstr "Julkaisuoikeudet"
 
-#: StatusEditUI.php:231
+#: StatusEditUI.php:220
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -936,122 +929,122 @@ msgstr ""
 "Pakota tyyppikohtaiset julkaisokykyisyydet tälle tilalle tai jaa "
 "kykyisyydet toisen tilan kanssa."
 
-#: StatusEditUI.php:307, fuzzy
+#: StatusEditUI.php:298, fuzzy
 msgid "Slug"
 msgstr "Slug"
 
-#: StatusEditUI.php:319
+#: StatusEditUI.php:310
 msgid "The slug is the unique ID for the status."
 msgstr "Slug on tilan ainutlaatuinen tunnus."
 
-#: StatusEditUI.php:329
+#: StatusEditUI.php:320
 msgid "Color"
 msgstr "Väri"
 
-#: StatusEditUI.php:341
+#: StatusEditUI.php:332
 msgid "The color is used to identify the status."
 msgstr "Väriä käytetään tilan tunnistamiseen."
 
-#: StatusEditUI.php:347
+#: StatusEditUI.php:338
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "Ikoni"
 
-#: StatusEditUI.php:364
+#: StatusEditUI.php:355
 msgid "Select Icon"
 msgstr "Valitse ikoni"
 
-#: StatusEditUI.php:370
+#: StatusEditUI.php:361
 msgid "The icon is used to visually represent the status."
 msgstr "Ikonia käytetään tilan visuaaliseen esittämiseen."
 
-#: StatusEditUI.php:431
+#: StatusEditUI.php:420
 msgid "The plugin action could not be completed. Please try again."
 msgstr "Lisäosan toimintoa ei voitu suorittaa. Yritä uudelleen."
 
-#: StatusEditUI.php:438
+#: StatusEditUI.php:427
 msgid "Status Availability"
 msgstr "Tilanne saatavuus"
 
-#: StatusEditUI.php:441
+#: StatusEditUI.php:430
 msgid "Choose which user roles can assign this status to a post."
 msgstr "Valitse, mitkä käyttäjäroolit voivat antaa tämän tilan julkaisulle."
 
-#: StatusEditUI.php:474
+#: StatusEditUI.php:463
 msgid "Administrators can always"
 msgstr "Ylläpitäjät voivat aina"
 
-#: StatusEditUI.php:475
+#: StatusEditUI.php:464
 msgid "assign this status."
 msgstr "antaa tämän tilan."
 
-#: StatusEditUI.php:481
+#: StatusEditUI.php:470
 msgid "Roles with the"
 msgstr "Roolit, joilla on"
 
-#: StatusEditUI.php:484
-#: StatusEditUI.php:486
-#: StatusEditUI.php:489
+#: StatusEditUI.php:473
+#: StatusEditUI.php:475
+#: StatusEditUI.php:478
 msgid "pp_moderate_any capability"
 msgstr "pp_moderate_any-oikeus"
 
-#: StatusEditUI.php:491
+#: StatusEditUI.php:480
 msgid "can always assign this status."
 msgstr "voivat aina antaa tämän tilan."
 
-#: StatusEditUI.php:494
+#: StatusEditUI.php:483
 msgid "Install the PublishPress Capabilities"
 msgstr "Asenna PublishPress Capabilities"
 
-#: StatusEditUI.php:495
+#: StatusEditUI.php:484
 msgid "plugin to change this role's access."
 msgstr "lisäosa muuttaaksesi tämän roolin käyttöoikeuksia."
 
-#: StatusEditUI.php:517
+#: StatusEditUI.php:506
 msgid "Choose which post types can be set to this status."
 msgstr "Valitse, mitkä viestityypit voidaan asettaa tähän tilaan."
 
-#: StatusEditUI.php:546
+#: StatusEditUI.php:535
 msgid "All Post Types"
 msgstr "Kaikki viestityypit"
 
-#: StatusEditUI.php:596
+#: StatusEditUI.php:585
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "Päivitä valitaksesi, kuka voi hallita viestejä jokaisessa tilassa"
 
-#: StatusEditUI.php:599
+#: StatusEditUI.php:588
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr "Hanki PublishPress Statuses Pro erityisiä viestien pääsynhallintaa varten."
 
-#: StatusEditUI.php:605
+#: StatusEditUI.php:594
 msgid "Control which roles can assign a status"
 msgstr "Hallinnoi, mitkä roolit voivat määrittää tilan"
 
-#: StatusEditUI.php:608
+#: StatusEditUI.php:597
 msgid "Control which roles can edit or delete posts per-status"
 msgstr "Hallinnoi, mitkä roolit voivat muokata tai poistaa viestejä tilan mukaan"
 
-#: StatusEditUI.php:611
+#: StatusEditUI.php:600
 msgid "Set capabilities separately for each post type"
 msgstr "Aseta käyttöoikeudet erikseen jokaiselle viestityypille"
 
-#: StatusEditUI.php:614
+#: StatusEditUI.php:603
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "Käyttäjäystävällinen valintaruutuverkko käyttöoikeuksien määrittämiseen"
 
-#: StatusEditUI.php:623
+#: StatusEditUI.php:612
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "Hanki PublishPress Statuses Pro"
 
-#: StatusEditUI.php:628
+#: StatusEditUI.php:617
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "Lisätietoja"
 
-#: StatusEditUI.php:636
+#: StatusEditUI.php:625
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1059,28 +1052,28 @@ msgstr ""
 "Tämän tilan julkaisuoikeuksia ei voida mukauttaa, ennen kuin tila-erityiset "
 "vaatimukset on otettu käyttöön."
 
-#: StatusEditUI.php:642
+#: StatusEditUI.php:631
 msgid "Status Capabilities"
 msgstr "Tilavaatimukset"
 
-#: StatusEditUI.php:648
+#: StatusEditUI.php:637
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr "Vaadi tila-erityiset vaatimukset julkaisun muokkaamiseen, poistamiseen"
 
-#: StatusEditUI.php:666
+#: StatusEditUI.php:655
 msgid "Status Label"
 msgstr "Tilan tunniste"
 
-#: StatusEditUI.php:679
+#: StatusEditUI.php:668
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "Nimeä käytetään tilan tunnistamiseen. (Max: 20 merkkiä)"
 
-#: StatusEditUI.php:689
+#: StatusEditUI.php:678
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "Kuvaus"
 
-#: StatusEditUI.php:701
+#: StatusEditUI.php:690
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1088,11 +1081,11 @@ msgstr ""
 "Kuvaus on ensisijaisesti hallinnolliseen käyttöön, jotta saat käsityksen "
 "siitä, mihin mukautettua tilaa käytetään."
 
-#: StatusEditUI.php:714
+#: StatusEditUI.php:703
 msgid "Save As Label"
 msgstr "Tallenna nimilappuna"
 
-#: StatusEditUI.php:722
+#: StatusEditUI.php:711
 msgid "Submit Button Label"
 msgstr "Lähetä painikkeen nimilappu"
 
@@ -1123,7 +1116,7 @@ msgid "Add Status"
 msgstr "Lisää tila"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1379
+#: StatusesUI.php:1351
 msgid "PublishPress Statuses Settings"
 msgstr "PublishPress Statuses -asetukset"
 
@@ -1139,22 +1132,22 @@ msgstr "Postitustilat"
 msgid "Visibility Statuses"
 msgstr "Näkyvyystilat"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:214
 msgid "Post status created. Select a tab for further configuration."
 msgstr "Postitila luotu. Valitse välilehti lisäasetuksia varten."
 
+#: StatusesUI.php:216
 #: StatusesUI.php:221
-#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "Postitila %1$s päivitetty. %2$s"
 
-#: StatusesUI.php:222
+#: StatusesUI.php:217
 msgid "Settings updated"
 msgstr "Asetukset päivitetty"
 
-#: StatusesUI.php:223
+#: StatusesUI.php:218
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1162,120 +1155,120 @@ msgstr ""
 "Kyseistä postitilaa ei näytä olevan. Onko vaadittu lisäosa tai asetus "
 "poistettu käytöstä?"
 
-#: StatusesUI.php:224
+#: StatusesUI.php:219
 msgid "Default post status has been changed."
 msgstr "Oletuspostitila on muutettu."
 
-#: StatusesUI.php:227
+#: StatusesUI.php:222
 msgid "Post status deleted."
 msgstr "Postitila poistettu."
 
-#: StatusesUI.php:228
-#: StatusHandler.php:828
+#: StatusesUI.php:223
+#: StatusHandler.php:711
 msgid "Status order updated."
 msgstr "Tilajärjestys päivitetty."
 
-#: StatusesUI.php:243
+#: StatusesUI.php:238
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr "Oletusjärjestys: Julkaise-painike oletuksena seuraava tila työnkulussa"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:239
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr "Ohita oletuksena: Julkaise-painike oletuksena maksimi saatavilla oleva tila"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:240
 msgid "No workflow guidance"
 msgstr "Ei työnkulkuohjeita"
 
-#: StatusesUI.php:249
+#: StatusesUI.php:244
 msgid "Automatic Detection"
 msgstr "Automaattinen tunnistus"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:245
 msgid "Using Classic Editor"
 msgstr "Käyttäen Klassista editoria"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:246
 msgid "Using Gutenberg Editor"
 msgstr "Käyttäen Gutenberg-editoria"
 
-#: StatusesUI.php:255
+#: StatusesUI.php:250
 msgid "For all plugin statuses"
 msgstr "Kaikkien lisäosan tilausten osalta"
 
-#: StatusesUI.php:256
+#: StatusesUI.php:251
 msgid "For user-created plugin statuses only"
 msgstr "Vain käyttäjän luomille liitännäisten tiloille"
 
-#: StatusesUI.php:303
+#: StatusesUI.php:298
 msgid "Use on these Post Types:"
 msgstr "Käytä näillä Postityypeillä:"
 
-#: StatusesUI.php:312
+#: StatusesUI.php:307
 msgid "Workflow Guidance:"
 msgstr "Työnkulkuohjeet:"
 
-#: StatusesUI.php:321
+#: StatusesUI.php:316
 msgid "Manual Status Selection:"
 msgstr "Manuaalinen tilan valinta:"
 
-#: StatusesUI.php:330
+#: StatusesUI.php:325
 msgid "New Status Position:"
 msgstr "Uusi tila-asema:"
 
-#: StatusesUI.php:340
+#: StatusesUI.php:335
 msgid "Custom Visibility:"
 msgstr "Mukautettu näkyvyys:"
 
-#: StatusesUI.php:350
+#: StatusesUI.php:345
 msgid "Default Visibility Status:"
 msgstr "Oletusnäkyvyystila:"
 
-#: StatusesUI.php:360
+#: StatusesUI.php:355
 msgid "Custom Visibility Editing:"
 msgstr "Mukautettu näkyvyyden muokkaus:"
 
-#: StatusesUI.php:372
+#: StatusesUI.php:367
 msgid "Pending Review Status:"
 msgstr "Odottaa tarkistusta -tila:"
 
-#: StatusesUI.php:382
+#: StatusesUI.php:377
 msgid "Planner Integration:"
 msgstr "Suunnittelija-integraatio:"
 
-#: StatusesUI.php:393
+#: StatusesUI.php:388
 msgid "Permissions Integration:"
 msgstr "Oikeudet-integraatio:"
 
-#: StatusesUI.php:403
+#: StatusesUI.php:398
 msgid "Gutenberg / Classic Editor:"
 msgstr "Gutenberg / Klassinen editori:"
 
-#: StatusesUI.php:412
+#: StatusesUI.php:407
 msgid "Status Label Customization:"
 msgstr "Tilatunnisteen mukauttaminen:"
 
-#: StatusesUI.php:427
+#: StatusesUI.php:422
 msgid "Import Operation:"
 msgstr "Tuontitoiminto:"
 
-#: StatusesUI.php:438
+#: StatusesUI.php:433
 msgid "Backup / Restore:"
 msgstr "Varmuuskopiointi / Palautus:"
 
-#: StatusesUI.php:468
+#: StatusesUI.php:463
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "Muokkaajan lisärooli kattaa mukautetut tilat"
 
-#: StatusesUI.php:493
+#: StatusesUI.php:488
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "Sisällytä mukautetut tilat Lisää uusi -ponnahdusikkunaan Kalenterissa"
 
-#: StatusesUI.php:518
+#: StatusesUI.php:513
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr "Piilota tilan valintapudotusvalikko ei-johdolle Gutenberg-editorissa"
 
-#: StatusesUI.php:618
+#: StatusesUI.php:613
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1283,7 +1276,7 @@ msgstr ""
 "Piilota alastatusvalinnat avattavasta valikosta, ellei viesti ole asetettu "
 "päästatukseen tai sisarstatusiin"
 
-#: StatusesUI.php:624
+#: StatusesUI.php:619
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1292,19 +1285,19 @@ msgstr ""
 "Ne toimivat haara-ajatuksina Päätyönkulussa tai Vaihtoehtoisessa "
 "Työnkulussa."
 
-#: StatusesUI.php:661
+#: StatusesUI.php:656
 msgid "Add new statuses to Main Workflow by default"
 msgstr "Lisää uudet tilat päätyönkulkuun oletuksena"
 
-#: StatusesUI.php:680
+#: StatusesUI.php:675
 msgid "Available to all users"
 msgstr "Saatavilla kaikille käyttäjille"
 
-#: StatusesUI.php:681
+#: StatusesUI.php:676
 msgid "Available to specified roles only"
 msgstr "Saatavilla vain määritellyille rooleille"
 
-#: StatusesUI.php:687
+#: StatusesUI.php:682
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1314,7 +1307,7 @@ msgstr ""
 "roolinsa sallii sen. Nykyisellä asetuksella sama ohjaus koskee Odottavaa "
 "tarkastusta -tilaa."
 
-#: StatusesUI.php:689
+#: StatusesUI.php:684
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1324,13 +1317,13 @@ msgstr ""
 "roolinsa sallii sen. Nykyisellä asetuksella näitä rajoituksia ei sovelleta "
 "Odottavaa tarkastusta -tilaan."
 
-#: StatusesUI.php:698
+#: StatusesUI.php:693
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
 msgstr "Näytä tai aseta roolit %1$s Tilat > Tilat > Odottava tarkastus > Roolit %2$s"
 
-#: StatusesUI.php:733
+#: StatusesUI.php:728
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1338,7 +1331,7 @@ msgstr ""
 "Jos mukautettuja tiloja viestieditorissa ei lataudu oikein, estä "
 "virheellinen tunnistus määrittämällä se täällä."
 
-#: StatusesUI.php:765
+#: StatusesUI.php:760
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1348,7 +1341,7 @@ msgstr ""
 "Tilojen ominaisuuksia. Jos ei-oletusarvoinen merkintä tallennetaan, se "
 "ylittää kaikki kielitiedoston merkkijonot."
 
-#: StatusesUI.php:808
+#: StatusesUI.php:803
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1358,15 +1351,15 @@ msgstr ""
 "Poistettu käytöstä, koska add_post_type_support('%1$s', '%2$s') on mukana "
 "ladatussa tiedostossa."
 
-#: StatusesUI.php:817
+#: StatusesUI.php:812
 msgid "Note: Post types can also be specified for each individual status."
 msgstr "Huom: Postityypit voidaan myös määrittää jokaiselle yksittäiselle tilalle."
 
-#: StatusesUI.php:842
+#: StatusesUI.php:837
 msgid "Enable custom Visibility Statuses"
 msgstr "Ota käyttöön mukautetut näkyvyysstatukset"
 
-#: StatusesUI.php:867
+#: StatusesUI.php:862
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
@@ -1374,41 +1367,41 @@ msgstr ""
 "Postit, joilla on mukautettu näkyvyys, vaativat myös tila-spesifisiä "
 "oikeuksia muokkaamista varten"
 
-#: StatusesUI.php:914
+#: StatusesUI.php:909
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "Oletusnäkymä %s:lle"
 
-#: StatusesUI.php:936
+#: StatusesUI.php:931
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "Lukitse oletusnäkymä %s:lle"
 
-#: StatusesUI.php:938
+#: StatusesUI.php:933
 msgid "lock"
 msgstr "lukita"
 
-#: StatusesUI.php:965
+#: StatusesUI.php:960
 msgid "Locking also prevents posts from being unpublished"
 msgstr "Lukitseminen estää myös viestien julkaisemisen poistamisen"
 
-#: StatusesUI.php:975
+#: StatusesUI.php:970
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "Tätä asetusta ei sovelleta %1$s ylläpitäjiin%2$s."
 
-#: StatusesUI.php:976
+#: StatusesUI.php:971
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr "Voit myöntää %1$s roolivaltuuden %2$s ohittaaksesi tämän lukituksen."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:975
 msgid "This setting does not apply to Administrators."
 msgstr "Tätä asetusta ei sovelleta ylläpitäjiin."
 
-#: StatusesUI.php:985
+#: StatusesUI.php:980
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1417,30 +1410,30 @@ msgstr ""
 "Jos tätä asetusta ei ole valittu, lukitus estää vain eri näkyvyysasetuksen "
 "valinnan. %1$s %2$s Katso dokumentaatio%3$s."
 
-#: StatusesUI.php:1004
+#: StatusesUI.php:999
 msgid "Import Operation"
 msgstr "Tuontitoiminto"
 
-#: StatusesUI.php:1009
-#: StatusesUI.php:1071
+#: StatusesUI.php:1004
+#: StatusesUI.php:1066
 msgid "Select..."
 msgstr "Valitse..."
 
-#: StatusesUI.php:1012
+#: StatusesUI.php:1007
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr ""
 "Suorita Plannerin tuonti uudelleen (tilan ohjausominaisuuksien, "
 "järjestyksen kanssa)"
 
-#: StatusesUI.php:1013
+#: StatusesUI.php:1008
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr "Suorita Plannerin tuonti uudelleen (ohittaen tilan ohjausasetukset)"
 
-#: StatusesUI.php:1015
+#: StatusesUI.php:1010
 msgid "Re-run Planner import"
 msgstr "Suorita Plannerin tuonti uudelleen"
 
-#: StatusesUI.php:1021
+#: StatusesUI.php:1016
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1450,100 +1443,88 @@ msgstr ""
 "Plannerista. Valitse yllä oleva vaihtoehto suorittaaksesi tuonnin "
 "uudelleen, antaen etusijan Plannerin määrittämälle tilan sijainnille."
 
-#: StatusesUI.php:1066
+#: StatusesUI.php:1061
 msgid "Backup / Restore"
 msgstr "Varmuuskopioi / Palauta"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1068
 msgid "Back up current colors, icons, labels and post types"
 msgstr "Varmuuskopioi nykyiset värit, ikonit, etiketit ja postityypit"
 
-#: StatusesUI.php:1078
+#: StatusesUI.php:1073
 msgid "Restore backup of status colors"
 msgstr "Palauta varmuuskopio tilojen väreistä"
 
-#: StatusesUI.php:1082
+#: StatusesUI.php:1077
 msgid "Restore backup of status icons"
 msgstr "Palauta varmuuskopio tilojen ikoista"
 
-#: StatusesUI.php:1086
+#: StatusesUI.php:1081
 msgid "Restore backup of status labels"
 msgstr "Palauta varmuuskopio tilojen etiketistä"
 
-#: StatusesUI.php:1090
+#: StatusesUI.php:1085
 msgid "Restore backup of status post types"
 msgstr "Palauta varmuuskopio tilojen postityypeistä"
 
-#: StatusesUI.php:1096
+#: StatusesUI.php:1091
 msgid "Restore auto-backup of status colors"
 msgstr "Palauta automaattinen varmuuskopio tilaväreistä"
 
-#: StatusesUI.php:1100
+#: StatusesUI.php:1095
 msgid "Restore auto-backup of status icons"
 msgstr "Palauta automaattinen varmuuskopio tilaikoneista"
 
-#: StatusesUI.php:1104
+#: StatusesUI.php:1099
 msgid "Restore auto-backup of status labels"
 msgstr "Palauta automaattinen varmuuskopio tilateksteistä"
 
-#: StatusesUI.php:1108
+#: StatusesUI.php:1103
 msgid "Restore auto-backup of status post types"
 msgstr "Palauta automaattinen varmuuskopio tilatyypeistä"
 
-#: StatusesUI.php:1115
+#: StatusesUI.php:1110
 msgid "Use default status colors"
 msgstr "Käytä oletustilavärejä"
 
-#: StatusesUI.php:1119
+#: StatusesUI.php:1114
 msgid "Use default status icons"
 msgstr "Käytä oletustilaikoneita"
 
-#: StatusesUI.php:1123
+#: StatusesUI.php:1118
 msgid "Use default status labels"
 msgstr "Käytä oletustilatekstejä"
 
-#: StatusesUI.php:1127
+#: StatusesUI.php:1122
 msgid "Use default status post types"
 msgstr "Käytä oletustilatyyppejä"
 
-#: StatusesUI.php:1131
+#: StatusesUI.php:1126
 msgid "Use Planner plugin's default status colors"
 msgstr "Käytä Planner-laajennuksen oletustilavärejä"
 
-#: StatusesUI.php:1135
+#: StatusesUI.php:1130
 msgid "Use Planner plugin's default status icons"
 msgstr "Käytä Planner-laajennuksen oletustilaikoneita"
 
-#: StatusesUI.php:1174
+#: StatusesUI.php:1169
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "Muokkaa tilaa: %s"
 
-#: StatusesUI.php:1177
+#: StatusesUI.php:1172
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "Muokkaa %1$s: %2$s"
 
-#: StatusesUI.php:1197
-#. translators: %s is the status name
-#, php-format
-msgid "Edit Status Labels: %s"
-msgstr "Muokkaa Statustekstejä: %s"
-
-#: StatusesUI.php:1200
-#. translators: %s is the status name
-#, php-format
-msgid "Edit %1$s Labels: %2$s"
-msgstr "Muokkaa %1$s Tekstejä: %2$s"
-
-#: StatusesUI.php:1237
-#: StatusesUI.php:1365
+#: StatusesUI.php:1209
+#: StatusesUI.php:1337
 msgid "Add New Pre-Publication Status"
 msgstr "Lisää uusi ennakkopublikointitila"
 
-#: StatusesUI.php:1253
+#: StatusesUI.php:1225
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1551,34 +1532,34 @@ msgid ""
 "Pro%2$s."
 msgstr "Mukautetuille näkyvyystiloille, %1$späivitys PublishPress Statuses Pro%2$s."
 
-#: StatusesUI.php:1267
+#: StatusesUI.php:1239
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
 msgstr "Huom: Mukautetut näkyvyystilat ovat %1$skytketty%2$s."
 
-#: StatusesUI.php:1290
+#: StatusesUI.php:1262
 msgid "Pre-Publication"
 msgstr "Ennakkopublikointi"
 
-#: StatusesUI.php:1298
-#: StatusesUI.php:1404
+#: StatusesUI.php:1270
+#: StatusesUI.php:1376
 msgid "Visibility"
 msgstr "Näkyvyys"
 
-#: StatusesUI.php:1309
+#: StatusesUI.php:1281
 msgid "Revision"
 msgstr "Tarkistus"
 
-#: StatusesUI.php:1365
+#: StatusesUI.php:1337
 msgid "Add New Visibility Status"
 msgstr "Lisää uusi näkyvyystila"
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid "This status can be assigned to customize post privacy."
 msgstr "Tämä tila voidaan määrittää mukauttamaan julkaisun yksityisyyttä."
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1586,23 +1567,23 @@ msgstr ""
 "Tämä tila voidaan antaa julkaisemattomalle viestille käyttäen viestin tilan "
 "avattavaa valikkoa."
 
-#: StatusesUI.php:1400
+#: StatusesUI.php:1372
 msgid "Settings sections"
 msgstr "Asetusosat"
 
-#: StatusesUI.php:1405
+#: StatusesUI.php:1377
 msgid "Integration"
 msgstr "Integraatio"
 
-#: StatusesUI.php:1406
+#: StatusesUI.php:1378
 msgid "Editor"
 msgstr "Muokkaaja"
 
-#: StatusesUI.php:1407
+#: StatusesUI.php:1379
 msgid "Advanced"
 msgstr "Edistynyt"
 
-#: StatusesUI.php:1408
+#: StatusesUI.php:1380
 msgid "License"
 msgstr "Lisenssi"
 
@@ -1612,7 +1593,6 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "Anteeksi, sinulla ei ole lupaa muokata mukautettuja tiloja."
 
 #: StatusHandler.php:58
-#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "Ole hyvä ja syötä tilan nimi"
 
@@ -1621,12 +1601,10 @@ msgid "Please enter a slug for the status"
 msgstr "Ole hyvä ja syötä tilan slug"
 
 #: StatusHandler.php:69
-#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "Ole hyvä ja syötä voimassa oleva, ei-numeerinen nimi tilalle."
 
 #: StatusHandler.php:86
-#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr "Tilan nimen on oltava enintään 20 merkkiä pitkä. Yritä lyhyempää nimeä."
 
@@ -1643,53 +1621,52 @@ msgid "Could not add status: "
 msgstr "Ei voitu lisätä tilaa: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:752
+#: StatusHandler.php:635
 msgid "Status does not exist."
 msgstr "Tila ei olemassa."
 
 #: StatusHandler.php:189
-#: StatusHandler.php:747
+#: StatusHandler.php:630
 msgid "Could not delete the status: "
 msgstr "Ei voitu poistaa tilaa: "
 
 #: StatusHandler.php:213
-#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "Viestin tila ei olemassa."
 
-#: StatusHandler.php:339
+#: StatusHandler.php:322
 msgid "Error updating post status."
 msgstr "Virhe päivittäessä viestin tilaa."
 
-#: StatusHandler.php:490
-msgid "Error updating post status labels."
-msgstr "Virhe päivitettäessä viestin statustekstejä."
+#: StatusHandler.php:356
+msgid "Enter a non-numeric status name of up to 20 characters."
+msgstr "Syötä enintään 20 merkin pituinen ei-numeerinen tilan nimi."
 
-#: StatusHandler.php:565
+#: StatusHandler.php:438
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr "Statuksen metadataa ei voitu valtuuttaa. Lue ennen uudelleenyritystä."
 
-#: StatusHandler.php:669
+#: StatusHandler.php:552
 msgid "Cannot reassign to the status you want to delete"
 msgstr "Ei voi siirtää tilalle, jonka haluat poistaa"
 
-#: StatusHandler.php:719
+#: StatusHandler.php:602
 msgid "Restricted status "
 msgstr "Rajoitettu tila "
 
-#: StatusHandler.php:749
+#: StatusHandler.php:632
 msgid "Status deleted"
 msgstr "Tila poistettu"
 
-#: StatusHandler.php:774
+#: StatusHandler.php:657
 msgid "Status positions were not sent."
 msgstr "Tilan sijainteja ei lähetetty."
 
-#: StatusHandler.php:1074
+#: StatusHandler.php:957
 msgid "Post reassignment could not be confirmed."
 msgstr "Viestin siirtoa ei voitu vahvistaa."
 
-#: StatusHandler.php:1080
+#: StatusHandler.php:963
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr ""
 "Viestit käyttävät edelleen tätä statusta. Lue nykytila ennen "
@@ -1883,68 +1860,63 @@ msgstr "Ydin"
 msgid "Default"
 msgstr "Oletus"
 
-#: StatusListTable.php:978
-#, php-format
-msgid "Edit labels for %s"
-msgstr "Muokkaa etikettejä %s:lle"
-
-#: StatusListTable.php:985
+#: StatusListTable.php:969
 msgid "Disable"
 msgstr "Poista käytöstä"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:970
 #, php-format
 msgid "Disable %s"
 msgstr "Poista käytöstä %s"
 
-#: StatusListTable.php:993
+#: StatusListTable.php:977
 msgid "Enable"
 msgstr "Ota käyttöön"
 
-#: StatusListTable.php:994
+#: StatusListTable.php:978
 #, php-format
 msgid "Enable %s"
 msgstr "Ota käyttöön %s"
 
-#: StatusListTable.php:1001
+#: StatusListTable.php:985
 msgid "Delete"
 msgstr "Poista"
 
-#: StatusListTable.php:1002
+#: StatusListTable.php:986
 #, php-format
 msgid "Delete %s"
 msgstr "Poista %s"
 
-#: StatusListTable.php:1078
+#: StatusListTable.php:1062
 #, php-format
 msgid "Edit description for %s"
 msgstr "Muokkaa kuvausta %s:lle"
 
-#: StatusListTable.php:1107
+#: StatusListTable.php:1091
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "Siirrä %s ylös"
 
-#: StatusListTable.php:1109
+#: StatusListTable.php:1093
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "Siirrä %s alas"
 
-#: StatusListTable.php:1111
+#: StatusListTable.php:1095
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "Tee %s ylästatus"
 
-#: StatusListTable.php:1113
+#: StatusListTable.php:1097
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "Siirrä %s pois sen vanhempa status"
 
-#: StatusListTable.php:1137
+#: StatusListTable.php:1121
 msgid "More information"
 msgstr "Lisätietoja"
 
@@ -1952,7 +1924,7 @@ msgstr "Lisätietoja"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "Käytä PublishPress Statuses -näyttöä hallitaksesi statuksia."
 
-#: PublishPress_Statuses.php:923
+#: PublishPress_Statuses.php:924
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "Ehdotus"

@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-11-19 19:38+0000\n"
+"PO-Revision-Date: 2026-12-11 00:04+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
@@ -51,9 +51,8 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
-#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: StatusEditUI.php:104
+#: PublishPress_Statuses.php:509
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "Status"
@@ -189,22 +188,22 @@ msgstr "%s não é um sub-status."
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1238
+#: StatusesUI.php:1210
 msgid "Add New"
 msgstr "Adicionar novo"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:968
+#: PublishPress_Statuses.php:969
 msgid "Approve"
 msgstr "Aprovar"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:938
+#: PublishPress_Statuses.php:939
 msgid "Assign"
 msgstr "Atribuir"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:953
+#: PublishPress_Statuses.php:954
 msgid "Mark In Progress"
 msgstr "Marcar como \"Em progresso\""
 
@@ -257,7 +256,7 @@ msgstr "Se você precisa de ajuda ou tem uma nova solicitação de recurso, nos 
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:988
+#: StatusesUI.php:983
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -499,12 +498,12 @@ msgid "Pending Review: available to specified roles only"
 msgstr "Revisão Pendente: disponível apenas para funções especificadas"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:717
+#: StatusesUI.php:712
 msgid "Gutenberg / Classic Editor"
 msgstr "Gutenberg / Editor Clássico"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:749
+#: StatusesUI.php:744
 msgid "Status Label Customization"
 msgstr "Personalização do Rótulo de Status"
 
@@ -627,7 +626,7 @@ msgid "Save Draft"
 msgstr "Salvar rascunho"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1403
+#: StatusesUI.php:1375
 msgid "Workflow"
 msgstr "Fluxo de trabalho"
 
@@ -715,7 +714,7 @@ msgstr ""
 "Para usar o PublishPress Statuses, atualize o PublishPress Capabilities Pro "
 "para a versão %s ou posterior."
 
-#: PublishPress_Statuses.php:469
+#: PublishPress_Statuses.php:470
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -723,165 +722,165 @@ msgstr ""
 "Pode ignorar a progressão normal do status. O usuário pode publicar "
 "imediatamente, ou mover o post para o status mais avançado possível."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:471
 msgid "Manage Statuses plugin settings."
 msgstr "Gerenciar as configurações do plugin Statuses."
 
-#: PublishPress_Statuses.php:475
+#: PublishPress_Statuses.php:476
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr ""
 "É possível cancelar a publicação de posts, mesmo que o status de "
 "visibilidade esteja bloqueado."
 
-#: PublishPress_Statuses.php:508, fuzzy
+#: PublishPress_Statuses.php:509, fuzzy
 msgid "Status"
 msgstr "Status"
 
-#: PublishPress_Statuses.php:523
+#: PublishPress_Statuses.php:524
 msgid "Core Post Statuses"
 msgstr "Status dos posts principais"
 
-#: PublishPress_Statuses.php:781
+#: PublishPress_Statuses.php:782
 msgid "New post, not yet submitted."
 msgstr "Novo post, ainda não enviado."
 
-#: PublishPress_Statuses.php:803
+#: PublishPress_Statuses.php:804
 msgid "Post is awaiting review."
 msgstr "O post está aguardando revisão."
 
-#: PublishPress_Statuses.php:823
+#: PublishPress_Statuses.php:824
 msgid "Post is scheduled for publication."
 msgstr "O post foi agendado para publicação."
 
-#: PublishPress_Statuses.php:842
+#: PublishPress_Statuses.php:843
 msgid "Post is published, publicly visible."
 msgstr "O post foi publicado e está visível publicamente."
 
-#: PublishPress_Statuses.php:861
+#: PublishPress_Statuses.php:862
 msgid "Post is published with private visibility."
 msgstr "O post foi publicado com visibilidade privada."
 
-#: PublishPress_Statuses.php:921
+#: PublishPress_Statuses.php:922
 msgid "Pitch"
 msgstr "Proposta"
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:925
 msgid "Idea proposed; waiting for acceptance."
 msgstr "Ideia proposta e aguardando aceitação."
 
-#: PublishPress_Statuses.php:936
+#: PublishPress_Statuses.php:937
 msgid "Assigned"
 msgstr "Atribuído"
 
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:940
 msgid "Post idea assigned to writer."
 msgstr "Ideia de post atribuída a um redator."
 
-#: PublishPress_Statuses.php:951
+#: PublishPress_Statuses.php:952
 msgid "In Progress"
 msgstr "Em progresso"
 
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:955
 msgid "Writer is working on the post."
 msgstr "O redator está trabalhando no post."
 
-#: PublishPress_Statuses.php:966
+#: PublishPress_Statuses.php:967
 msgid "Approved"
 msgstr "Aprovado"
 
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:970
 msgid "Post has been approved for publication."
 msgstr "O post foi aprovado para publicação."
 
-#: PublishPress_Statuses.php:981
+#: PublishPress_Statuses.php:982
 msgid "Needs Work"
 msgstr "Precisa ser melhorado"
 
-#: PublishPress_Statuses.php:983
+#: PublishPress_Statuses.php:984
 msgid "Set to Needs Work"
 msgstr "Definido como \"Precisa ser melhorada\""
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:985
 msgid "Post needs work before further review."
 msgstr "O post precisa ser melhorado antes de ser revisado."
 
-#: PublishPress_Statuses.php:996
+#: PublishPress_Statuses.php:997
 msgid "Rejected"
 msgstr "Rejeitado"
 
-#: PublishPress_Statuses.php:998
+#: PublishPress_Statuses.php:999
 msgid "Reject"
 msgstr "Rejeitar"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:1000
 msgid "Post has been rejected."
 msgstr "O post foi rejeitado."
 
-#: PublishPress_Statuses.php:1033
+#: PublishPress_Statuses.php:1034
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "Fluxo de trabalho alternativo de pré-publicação:"
 
-#: PublishPress_Statuses.php:1128
+#: PublishPress_Statuses.php:1129
 msgid "Disabled Statuses:"
 msgstr "Status desativados:"
 
-#: PublishPress_Statuses.php:1144
+#: PublishPress_Statuses.php:1145
 msgid "Deferred"
 msgstr "Adiado"
 
-#: PublishPress_Statuses.php:1146
+#: PublishPress_Statuses.php:1147
 msgid "Defer"
 msgstr "Adiar"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1148
 msgid "Post has been deferred for future consideration."
 msgstr "O post foi adiado para avaliação futura."
 
-#: PublishPress_Statuses.php:1159
+#: PublishPress_Statuses.php:1160
 msgid "Committee"
 msgstr "Comissão"
 
-#: PublishPress_Statuses.php:1161
+#: PublishPress_Statuses.php:1162
 msgid "Refer to Committee"
 msgstr "Encaminhar à comissão"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1163
 msgid "Post has been referred to committee."
 msgstr "O post foi encaminhado para a comissão."
 
-#: PublishPress_Statuses.php:1175
+#: PublishPress_Statuses.php:1176
 msgid "Committee Review"
 msgstr "Revisão da comissão"
 
-#: PublishPress_Statuses.php:1177
+#: PublishPress_Statuses.php:1178
 msgid "Set to Committee Review"
 msgstr "Definido para revisão da comissão"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1179
 msgid "Committee is reviewing the post."
 msgstr "A comissão está avaliando o post."
 
-#: PublishPress_Statuses.php:1191
+#: PublishPress_Statuses.php:1192
 msgid "Committee Progress"
 msgstr "Progresso da comissão"
 
-#: PublishPress_Statuses.php:1193
+#: PublishPress_Statuses.php:1194
 msgid "Set to Committee Progress"
 msgstr "Definido para progresso da comissão"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1195
 msgid "Committee is editing the post."
 msgstr "A comissão está editando o post."
 
-#: PublishPress_Statuses.php:1207
+#: PublishPress_Statuses.php:1208
 msgid "Committee Approved"
 msgstr "Aprovado pela comissão"
 
-#: PublishPress_Statuses.php:1209
+#: PublishPress_Statuses.php:1210
 msgid "Set Committee Approval"
 msgstr "Definir aprovação da comissão"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1211
 msgid "Committee has approved the post."
 msgstr "A comissão aprovou o post."
 
@@ -894,8 +893,8 @@ msgstr ""
 "tentar novamente."
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:596
-#: StatusHandler.php:638
+#: StatusHandler.php:479
+#: StatusHandler.php:521
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "Permissões de status alteradas. Algumas alterações podem ter sido salvas."
 
@@ -907,37 +906,31 @@ msgstr "Desculpe, você não tem permissão para definir este status."
 msgid "Add New Status"
 msgstr "Adicionar novo status"
 
-#: StatusEditUI.php:23
-#: StatusEditUI.php:32
-#: StatusListTable.php:977
+#: StatusEditUI.php:20
 msgid "Labels"
 msgstr "Rótulos"
 
-#: StatusEditUI.php:38
-#: StatusEditUI.php:514
+#: StatusEditUI.php:25
+#: StatusEditUI.php:503
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "Tipos de posts"
 
-#: StatusEditUI.php:46
+#: StatusEditUI.php:33
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "Funções"
 
-#: StatusEditUI.php:101
-msgid "Edit Status Labels"
-msgstr "Editar rótulos de status"
-
-#: StatusEditUI.php:108
-#: StatusEditUI.php:278
+#: StatusEditUI.php:86
+#: StatusEditUI.php:269
 msgid "Update Status"
 msgstr "Atualizar status"
 
-#: StatusEditUI.php:138
+#: StatusEditUI.php:116
 msgid "Post Access"
 msgstr "Acesso ao post"
 
-#: StatusEditUI.php:231
+#: StatusEditUI.php:220
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -945,124 +938,124 @@ msgstr ""
 "Aplique permissões de post específicas para este tipo de status, ou "
 "compartilhe permissões com outro status."
 
-#: StatusEditUI.php:307, fuzzy
+#: StatusEditUI.php:298, fuzzy
 msgid "Slug"
 msgstr "Slug"
 
-#: StatusEditUI.php:319
+#: StatusEditUI.php:310
 msgid "The slug is the unique ID for the status."
 msgstr "O slug é o ID exclusivo do status."
 
-#: StatusEditUI.php:329
+#: StatusEditUI.php:320
 msgid "Color"
 msgstr "Cor"
 
-#: StatusEditUI.php:341
+#: StatusEditUI.php:332
 msgid "The color is used to identify the status."
 msgstr "A cor é usada para identificar o status."
 
-#: StatusEditUI.php:347
+#: StatusEditUI.php:338
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "Ícone"
 
-#: StatusEditUI.php:364
+#: StatusEditUI.php:355
 msgid "Select Icon"
 msgstr "Selecionar ícone"
 
-#: StatusEditUI.php:370
+#: StatusEditUI.php:361
 msgid "The icon is used to visually represent the status."
 msgstr "O ícone é usado para representar visualmente o status."
 
-#: StatusEditUI.php:431
+#: StatusEditUI.php:420
 msgid "The plugin action could not be completed. Please try again."
 msgstr "A ação do plugin não pôde ser concluída. Por favor, tente novamente."
 
-#: StatusEditUI.php:438
+#: StatusEditUI.php:427
 msgid "Status Availability"
 msgstr "Disponibilidade do status"
 
-#: StatusEditUI.php:441
+#: StatusEditUI.php:430
 msgid "Choose which user roles can assign this status to a post."
 msgstr "Escolha quais funções de usuário podem atribuir este status a um post."
 
-#: StatusEditUI.php:474
+#: StatusEditUI.php:463
 msgid "Administrators can always"
 msgstr "Administradores podem sempre"
 
-#: StatusEditUI.php:475
+#: StatusEditUI.php:464
 msgid "assign this status."
 msgstr "atribuir este status."
 
-#: StatusEditUI.php:481
+#: StatusEditUI.php:470
 msgid "Roles with the"
 msgstr "Funções com a"
 
-#: StatusEditUI.php:484
-#: StatusEditUI.php:486
-#: StatusEditUI.php:489
+#: StatusEditUI.php:473
+#: StatusEditUI.php:475
+#: StatusEditUI.php:478
 msgid "pp_moderate_any capability"
 msgstr "capacidade pp_moderate_any"
 
-#: StatusEditUI.php:491
+#: StatusEditUI.php:480
 msgid "can always assign this status."
 msgstr "podem sempre atribuir este status."
 
-#: StatusEditUI.php:494
+#: StatusEditUI.php:483
 msgid "Install the PublishPress Capabilities"
 msgstr "Instale o PublishPress Capabilities"
 
-#: StatusEditUI.php:495
+#: StatusEditUI.php:484
 msgid "plugin to change this role's access."
 msgstr "plugin para alterar o acesso desta função."
 
-#: StatusEditUI.php:517
+#: StatusEditUI.php:506
 msgid "Choose which post types can be set to this status."
 msgstr "Escolha quais tipos de post podem ser definidos para este status."
 
-#: StatusEditUI.php:546
+#: StatusEditUI.php:535
 msgid "All Post Types"
 msgstr "Todos os tipos de post"
 
-#: StatusEditUI.php:596
+#: StatusEditUI.php:585
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "Atualize para escolher quem pode gerenciar posts em cada status"
 
-#: StatusEditUI.php:599
+#: StatusEditUI.php:588
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr ""
 "Adquira o PublishPress Statuses Pro para ter controle de acesso a posts com "
 "status específicos."
 
-#: StatusEditUI.php:605
+#: StatusEditUI.php:594
 msgid "Control which roles can assign a status"
 msgstr "Controlar quais funções podem atribuir um status"
 
-#: StatusEditUI.php:608
+#: StatusEditUI.php:597
 msgid "Control which roles can edit or delete posts per-status"
 msgstr "Controlar quais funções podem editar ou excluir posts por status"
 
-#: StatusEditUI.php:611
+#: StatusEditUI.php:600
 msgid "Set capabilities separately for each post type"
 msgstr "Definir permissões separadamente para cada tipo de post"
 
-#: StatusEditUI.php:614
+#: StatusEditUI.php:603
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "Grade de caixas de seleção fácil de usar para atribuir permissões"
 
-#: StatusEditUI.php:623
+#: StatusEditUI.php:612
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "Adquirir o PublishPress Statuses Pro"
 
-#: StatusEditUI.php:628
+#: StatusEditUI.php:617
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "Saiba mais"
 
-#: StatusEditUI.php:636
+#: StatusEditUI.php:625
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1070,30 +1063,30 @@ msgstr ""
 "Não é possível personalizar o acesso ao post com esse status, até que os "
 "requisitos de permissão específicos do status sejam ativados."
 
-#: StatusEditUI.php:642
+#: StatusEditUI.php:631
 msgid "Status Capabilities"
 msgstr "Permissões de status"
 
-#: StatusEditUI.php:648
+#: StatusEditUI.php:637
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr ""
 "Exija permissões específicas para cada status, para edição e exclusão de "
 "posts"
 
-#: StatusEditUI.php:666
+#: StatusEditUI.php:655
 msgid "Status Label"
 msgstr "Rótulo do status"
 
-#: StatusEditUI.php:679
+#: StatusEditUI.php:668
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "O nome é usado para identificar o status. (Máximo: 20 caracteres)"
 
-#: StatusEditUI.php:689
+#: StatusEditUI.php:678
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "Descrição"
 
-#: StatusEditUI.php:701
+#: StatusEditUI.php:690
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1101,11 +1094,11 @@ msgstr ""
 "A descrição é usada principalmente para fins administrativos, para fornecer "
 "a você algum contexto sobre a finalidade do status personalizado."
 
-#: StatusEditUI.php:714
+#: StatusEditUI.php:703
 msgid "Save As Label"
 msgstr "Salvar como rótulo"
 
-#: StatusEditUI.php:722
+#: StatusEditUI.php:711
 msgid "Submit Button Label"
 msgstr "Rótulo do botão de envio"
 
@@ -1136,7 +1129,7 @@ msgid "Add Status"
 msgstr "Adicionar status"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1379
+#: StatusesUI.php:1351
 msgid "PublishPress Statuses Settings"
 msgstr "Configurações do PublishPress Statuses"
 
@@ -1152,22 +1145,22 @@ msgstr "Status do post"
 msgid "Visibility Statuses"
 msgstr "Status de visibilidade"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:214
 msgid "Post status created. Select a tab for further configuration."
 msgstr "Status do post criado. Selecione uma aba para configuração adicional."
 
+#: StatusesUI.php:216
 #: StatusesUI.php:221
-#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "Status do post %1$s atualizado. %2$s"
 
-#: StatusesUI.php:222
+#: StatusesUI.php:217
 msgid "Settings updated"
 msgstr "Configurações atualizadas"
 
-#: StatusesUI.php:223
+#: StatusesUI.php:218
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1175,126 +1168,126 @@ msgstr ""
 "Parece que este status de post não existe. Algum plugin ou configuração "
 "necessária foi desativado?"
 
-#: StatusesUI.php:224
+#: StatusesUI.php:219
 msgid "Default post status has been changed."
 msgstr "O status padrão do post foi alterado."
 
-#: StatusesUI.php:227
+#: StatusesUI.php:222
 msgid "Post status deleted."
 msgstr "Status do post excluído."
 
-#: StatusesUI.php:228
-#: StatusHandler.php:828
+#: StatusesUI.php:223
+#: StatusHandler.php:711
 msgid "Status order updated."
 msgstr "Ordem dos status atualizada."
 
-#: StatusesUI.php:243
+#: StatusesUI.php:238
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr ""
 "Sequência por padrão: O botão “Publicar” é o padrão para o próximo status "
 "no fluxo de trabalho"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:239
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr ""
 "Ignorar por padrão: O botão “Publicar” tem como padrão o status máximo "
 "disponível"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:240
 msgid "No workflow guidance"
 msgstr "Nenhuma orientação de fluxo de trabalho"
 
-#: StatusesUI.php:249
+#: StatusesUI.php:244
 msgid "Automatic Detection"
 msgstr "Detecção automática"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:245
 msgid "Using Classic Editor"
 msgstr "Usando o editor clássico"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:246
 msgid "Using Gutenberg Editor"
 msgstr "Usando o editor Gutenberg"
 
-#: StatusesUI.php:255
+#: StatusesUI.php:250
 msgid "For all plugin statuses"
 msgstr "Para todos os status do plugin"
 
-#: StatusesUI.php:256
+#: StatusesUI.php:251
 msgid "For user-created plugin statuses only"
 msgstr "Apenas para os status do plugin criados pelo usuário"
 
-#: StatusesUI.php:303
+#: StatusesUI.php:298
 msgid "Use on these Post Types:"
 msgstr "Use nestes tipos de posts:"
 
-#: StatusesUI.php:312
+#: StatusesUI.php:307
 msgid "Workflow Guidance:"
 msgstr "Orientação do fluxo de trabalho:"
 
-#: StatusesUI.php:321
+#: StatusesUI.php:316
 msgid "Manual Status Selection:"
 msgstr "Seleção manual de status:"
 
-#: StatusesUI.php:330
+#: StatusesUI.php:325
 msgid "New Status Position:"
 msgstr "Posição do novo status:"
 
-#: StatusesUI.php:340
+#: StatusesUI.php:335
 msgid "Custom Visibility:"
 msgstr "Visibilidade personalizada:"
 
-#: StatusesUI.php:350
+#: StatusesUI.php:345
 msgid "Default Visibility Status:"
 msgstr "Status de visibilidade padrão:"
 
-#: StatusesUI.php:360
+#: StatusesUI.php:355
 msgid "Custom Visibility Editing:"
 msgstr "Edição de visibilidade personalizada:"
 
-#: StatusesUI.php:372
+#: StatusesUI.php:367
 msgid "Pending Review Status:"
 msgstr "Status de revisão pendente:"
 
-#: StatusesUI.php:382
+#: StatusesUI.php:377
 msgid "Planner Integration:"
 msgstr "Integração com o Planner:"
 
-#: StatusesUI.php:393
+#: StatusesUI.php:388
 msgid "Permissions Integration:"
 msgstr "Integração com o Permissions:"
 
-#: StatusesUI.php:403
+#: StatusesUI.php:398
 msgid "Gutenberg / Classic Editor:"
 msgstr "Gutenberg/editor clássico:"
 
-#: StatusesUI.php:412
+#: StatusesUI.php:407
 msgid "Status Label Customization:"
 msgstr "Personalização do rótulo de status:"
 
-#: StatusesUI.php:427
+#: StatusesUI.php:422
 msgid "Import Operation:"
 msgstr "Operação de importação:"
 
-#: StatusesUI.php:438
+#: StatusesUI.php:433
 msgid "Backup / Restore:"
 msgstr "Backup/restauração:"
 
-#: StatusesUI.php:468
+#: StatusesUI.php:463
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "A função complementar de editor, abrange os status personalizados"
 
-#: StatusesUI.php:493
+#: StatusesUI.php:488
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "Inclua status personalizados no pop-up “Adicionar novo” no calendário"
 
-#: StatusesUI.php:518
+#: StatusesUI.php:513
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr ""
 "Ocultar o menu suspenso de seleção de status, para usuários que não sejam "
 "administradores no editor Gutenberg"
 
-#: StatusesUI.php:618
+#: StatusesUI.php:613
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1302,7 +1295,7 @@ msgstr ""
 "Ocultar os status secundários no menu suspenso, a menos que o post esteja "
 "definido com o status principal, ou com um status de nível igual"
 
-#: StatusesUI.php:624
+#: StatusesUI.php:619
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1311,19 +1304,19 @@ msgstr ""
 "nível superior. Funcionam como ramificações no fluxo de trabalho principal, "
 "ou em um fluxo de trabalho alternativo."
 
-#: StatusesUI.php:661
+#: StatusesUI.php:656
 msgid "Add new statuses to Main Workflow by default"
 msgstr "Adicionar novos status ao fluxo de trabalho principal por padrão"
 
-#: StatusesUI.php:680
+#: StatusesUI.php:675
 msgid "Available to all users"
 msgstr "Disponível para todos os usuários"
 
-#: StatusesUI.php:681
+#: StatusesUI.php:676
 msgid "Available to specified roles only"
 msgstr "Disponível apenas para funções específicas"
 
-#: StatusesUI.php:687
+#: StatusesUI.php:682
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1333,7 +1326,7 @@ msgstr ""
 "função permitir. Com a configuração atual, o mesmo controle é aplicado ao "
 "status “Revisão pendente”."
 
-#: StatusesUI.php:689
+#: StatusesUI.php:684
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1343,7 +1336,7 @@ msgstr ""
 "função permitir. Com a configuração atual, estas limitações não serão "
 "aplicadas ao status “Revisão pendente”."
 
-#: StatusesUI.php:698
+#: StatusesUI.php:693
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
@@ -1351,7 +1344,7 @@ msgstr ""
 "Visualize ou defina funções em %1$s Status > Status > Revisão pendente > "
 "Funções %2$s"
 
-#: StatusesUI.php:733
+#: StatusesUI.php:728
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1359,7 +1352,7 @@ msgstr ""
 "Se os status personalizados no editor de posts, não forem carregados "
 "corretamente, evite a detecção incorreta do editor especificando-o aqui."
 
-#: StatusesUI.php:765
+#: StatusesUI.php:760
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1369,7 +1362,7 @@ msgstr ""
 "as propriedades do status. Se uma entrada que não seja padrão for "
 "armazenada, ela irá substituir qualquer string de arquivo de idioma."
 
-#: StatusesUI.php:808
+#: StatusesUI.php:803
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1379,17 +1372,17 @@ msgstr ""
 "Desativado, pois \"add_post_type_support(“%1$s”, “%2$s”)\" está incluído em "
 "um arquivo carregado."
 
-#: StatusesUI.php:817
+#: StatusesUI.php:812
 msgid "Note: Post types can also be specified for each individual status."
 msgstr ""
 "Observação: Os tipos de posts também podem ser especificados para cada "
 "status individual."
 
-#: StatusesUI.php:842
+#: StatusesUI.php:837
 msgid "Enable custom Visibility Statuses"
 msgstr "Ativar status de visibilidade personalizada"
 
-#: StatusesUI.php:867
+#: StatusesUI.php:862
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
@@ -1397,43 +1390,43 @@ msgstr ""
 "Os posts com visibilidade personalizada também exigem permissões "
 "específicas de status para edição"
 
-#: StatusesUI.php:914
+#: StatusesUI.php:909
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "Visibilidade padrão para %s"
 
-#: StatusesUI.php:936
+#: StatusesUI.php:931
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "Bloquear visibilidade padrão para %s"
 
-#: StatusesUI.php:938
+#: StatusesUI.php:933
 msgid "lock"
 msgstr "bloquear"
 
-#: StatusesUI.php:965
+#: StatusesUI.php:960
 msgid "Locking also prevents posts from being unpublished"
 msgstr "O bloqueio também impede que os posts sejam retirados do ar"
 
-#: StatusesUI.php:975
+#: StatusesUI.php:970
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "Esta configuração não se aplica aos %1$s administradores%2$s."
 
-#: StatusesUI.php:976
+#: StatusesUI.php:971
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr ""
 "Você pode atribuir a função de %1$s com a permissão de %2$s, para ignorar "
 "esse bloqueio."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:975
 msgid "This setting does not apply to Administrators."
 msgstr "Esta configuração não se aplica aos administradores."
 
-#: StatusesUI.php:985
+#: StatusesUI.php:980
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1442,32 +1435,32 @@ msgstr ""
 "Se esta opção estiver desmarcada, o bloqueio impedirá apenas a seleção de "
 "um status de visibilidade diferente. %1$s %2$s Consulte a documentação%3$s."
 
-#: StatusesUI.php:1004
+#: StatusesUI.php:999
 msgid "Import Operation"
 msgstr "Importar Operação"
 
-#: StatusesUI.php:1009
-#: StatusesUI.php:1071
+#: StatusesUI.php:1004
+#: StatusesUI.php:1066
 msgid "Select..."
 msgstr "Selecione..."
 
-#: StatusesUI.php:1012
+#: StatusesUI.php:1007
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr ""
 "Execute novamente a importação do Planner (com propriedades de controle de "
 "status e ordenação)"
 
-#: StatusesUI.php:1013
+#: StatusesUI.php:1008
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr ""
 "Execute novamente a importação do Planner (ignorando a configuração do "
 "controle de status)"
 
-#: StatusesUI.php:1015
+#: StatusesUI.php:1010
 msgid "Re-run Planner import"
 msgstr "Execute novamente a importação do Planner"
 
-#: StatusesUI.php:1021
+#: StatusesUI.php:1016
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1477,100 +1470,88 @@ msgstr ""
 "PublishPress Planner. Selecione uma opção acima para executar novamente a "
 "importação, priorizando a posição de status definida pelo Planner."
 
-#: StatusesUI.php:1066
+#: StatusesUI.php:1061
 msgid "Backup / Restore"
 msgstr "Backup / Restaurar"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1068
 msgid "Back up current colors, icons, labels and post types"
 msgstr "Faça backup das cores, ícones, rótulos e tipos de posts atuais"
 
-#: StatusesUI.php:1078
+#: StatusesUI.php:1073
 msgid "Restore backup of status colors"
 msgstr "Restaurar o backup das cores de status"
 
-#: StatusesUI.php:1082
+#: StatusesUI.php:1077
 msgid "Restore backup of status icons"
 msgstr "Restaurar o backup dos ícones de status"
 
-#: StatusesUI.php:1086
+#: StatusesUI.php:1081
 msgid "Restore backup of status labels"
 msgstr "Restaurar o backup dos rótulos de status"
 
-#: StatusesUI.php:1090
+#: StatusesUI.php:1085
 msgid "Restore backup of status post types"
 msgstr "Restaurar o backup dos tipos de post de status"
 
-#: StatusesUI.php:1096
+#: StatusesUI.php:1091
 msgid "Restore auto-backup of status colors"
 msgstr "Restaurar o backup automático das cores de status"
 
-#: StatusesUI.php:1100
+#: StatusesUI.php:1095
 msgid "Restore auto-backup of status icons"
 msgstr "Restaurar o backup automático dos ícones de status"
 
-#: StatusesUI.php:1104
+#: StatusesUI.php:1099
 msgid "Restore auto-backup of status labels"
 msgstr "Restaurar o backup automático dos rótulos de status"
 
-#: StatusesUI.php:1108
+#: StatusesUI.php:1103
 msgid "Restore auto-backup of status post types"
 msgstr "Restaurar o backup automático dos tipos de post de status"
 
-#: StatusesUI.php:1115
+#: StatusesUI.php:1110
 msgid "Use default status colors"
 msgstr "Use cores de status padrão"
 
-#: StatusesUI.php:1119
+#: StatusesUI.php:1114
 msgid "Use default status icons"
 msgstr "Use ícones de status padrão"
 
-#: StatusesUI.php:1123
+#: StatusesUI.php:1118
 msgid "Use default status labels"
 msgstr "Use rótulos de status padrão"
 
-#: StatusesUI.php:1127
+#: StatusesUI.php:1122
 msgid "Use default status post types"
 msgstr "Use tipos de posts de status padrão"
 
-#: StatusesUI.php:1131
+#: StatusesUI.php:1126
 msgid "Use Planner plugin's default status colors"
 msgstr "Use as cores de status padrão do plugin Planner"
 
-#: StatusesUI.php:1135
+#: StatusesUI.php:1130
 msgid "Use Planner plugin's default status icons"
 msgstr "Use os ícones de status padrão do plugin Planner"
 
-#: StatusesUI.php:1174
+#: StatusesUI.php:1169
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "Editar status: %s"
 
-#: StatusesUI.php:1177
+#: StatusesUI.php:1172
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "Editar %1$s: %2$s"
 
-#: StatusesUI.php:1197
-#. translators: %s is the status name
-#, php-format
-msgid "Edit Status Labels: %s"
-msgstr "Editar rótulos de status: %s"
-
-#: StatusesUI.php:1200
-#. translators: %s is the status name
-#, php-format
-msgid "Edit %1$s Labels: %2$s"
-msgstr "Editar rótulos de %1$s: %2$s"
-
-#: StatusesUI.php:1237
-#: StatusesUI.php:1365
+#: StatusesUI.php:1209
+#: StatusesUI.php:1337
 msgid "Add New Pre-Publication Status"
 msgstr "Adicionar novo status de pré-publicação"
 
-#: StatusesUI.php:1253
+#: StatusesUI.php:1225
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1580,7 +1561,7 @@ msgstr ""
 "Para status de visibilidade personalizada, atualize para o %1$sPublishPress "
 "Statuses Pro%2$s."
 
-#: StatusesUI.php:1267
+#: StatusesUI.php:1239
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
@@ -1588,28 +1569,28 @@ msgstr ""
 "Observação: Os status de visibilidade personalizados estão "
 "%1$sdesativados%2$s."
 
-#: StatusesUI.php:1290
+#: StatusesUI.php:1262
 msgid "Pre-Publication"
 msgstr "Pré-publicação"
 
-#: StatusesUI.php:1298
-#: StatusesUI.php:1404
+#: StatusesUI.php:1270
+#: StatusesUI.php:1376
 msgid "Visibility"
 msgstr "Visibilidade"
 
-#: StatusesUI.php:1309
+#: StatusesUI.php:1281
 msgid "Revision"
 msgstr "Revisão"
 
-#: StatusesUI.php:1365
+#: StatusesUI.php:1337
 msgid "Add New Visibility Status"
 msgstr "Adicionar novo status de visibilidade"
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid "This status can be assigned to customize post privacy."
 msgstr "Este status pode ser atribuído para personalizar a privacidade dos posts."
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1617,23 +1598,23 @@ msgstr ""
 "Este status pode ser atribuído a um post não publicado, usando o menu "
 "suspenso de status do post."
 
-#: StatusesUI.php:1400
+#: StatusesUI.php:1372
 msgid "Settings sections"
 msgstr "Seções de Configurações"
 
-#: StatusesUI.php:1405
+#: StatusesUI.php:1377
 msgid "Integration"
 msgstr "Integração"
 
-#: StatusesUI.php:1406, fuzzy
+#: StatusesUI.php:1378, fuzzy
 msgid "Editor"
 msgstr "Editor"
 
-#: StatusesUI.php:1407
+#: StatusesUI.php:1379
 msgid "Advanced"
 msgstr "Avançado"
 
-#: StatusesUI.php:1408
+#: StatusesUI.php:1380
 msgid "License"
 msgstr "Licença"
 
@@ -1643,7 +1624,6 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "Você não tem permissão para editar status personalizados."
 
 #: StatusHandler.php:58
-#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "Digite um nome para o status"
 
@@ -1652,12 +1632,10 @@ msgid "Please enter a slug for the status"
 msgstr "Digite um slug para o status"
 
 #: StatusHandler.php:69
-#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "Digite um nome válido e que não seja um número para o status."
 
 #: StatusHandler.php:86
-#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr ""
 "O nome do status não pode exceder 20 caracteres. Tente usar um nome mais "
@@ -1678,55 +1656,54 @@ msgid "Could not add status: "
 msgstr "Não foi possível adicionar o status: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:752
+#: StatusHandler.php:635
 msgid "Status does not exist."
 msgstr "O status não existe."
 
 #: StatusHandler.php:189
-#: StatusHandler.php:747
+#: StatusHandler.php:630
 msgid "Could not delete the status: "
 msgstr "Não foi possível excluir o status: "
 
 #: StatusHandler.php:213
-#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "O status do post não existe."
 
-#: StatusHandler.php:339
+#: StatusHandler.php:322
 msgid "Error updating post status."
 msgstr "Erro ao atualizar o status do post."
 
-#: StatusHandler.php:490
-msgid "Error updating post status labels."
-msgstr "Erro ao atualizar os rótulos de status dos posts."
+#: StatusHandler.php:356
+msgid "Enter a non-numeric status name of up to 20 characters."
+msgstr "Digite um nome de status não numérico de até 20 caracteres."
 
-#: StatusHandler.php:565
+#: StatusHandler.php:438
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr ""
 "Os metadados de status não puderam ser autorizados. Leia antes de tentar "
 "novamente."
 
-#: StatusHandler.php:669
+#: StatusHandler.php:552
 msgid "Cannot reassign to the status you want to delete"
 msgstr "Não é possível reatribuir para o status que você quer excluir"
 
-#: StatusHandler.php:719
+#: StatusHandler.php:602
 msgid "Restricted status "
 msgstr "Status restrito "
 
-#: StatusHandler.php:749
+#: StatusHandler.php:632
 msgid "Status deleted"
 msgstr "Status excluído"
 
-#: StatusHandler.php:774
+#: StatusHandler.php:657
 msgid "Status positions were not sent."
 msgstr "As posições dos status não foram enviadas."
 
-#: StatusHandler.php:1074
+#: StatusHandler.php:957
 msgid "Post reassignment could not be confirmed."
 msgstr "A reatribuição de post não pôde ser confirmada."
 
-#: StatusHandler.php:1080
+#: StatusHandler.php:963
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr "Posts ainda usam este status. Leia o estado atual antes de tentar novamente."
 
@@ -1924,68 +1901,63 @@ msgstr "Arquivos básicos"
 msgid "Default"
 msgstr "Padrão"
 
-#: StatusListTable.php:978
-#, php-format
-msgid "Edit labels for %s"
-msgstr "Editar rótulos para %s"
-
-#: StatusListTable.php:985
+#: StatusListTable.php:969
 msgid "Disable"
 msgstr "Desativar"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:970
 #, php-format
 msgid "Disable %s"
 msgstr "Desabilitar %s"
 
-#: StatusListTable.php:993
+#: StatusListTable.php:977
 msgid "Enable"
 msgstr "Ativar"
 
-#: StatusListTable.php:994
+#: StatusListTable.php:978
 #, php-format
 msgid "Enable %s"
 msgstr "Habilitar %s"
 
-#: StatusListTable.php:1001
+#: StatusListTable.php:985
 msgid "Delete"
 msgstr "Excluir"
 
-#: StatusListTable.php:1002
+#: StatusListTable.php:986
 #, php-format
 msgid "Delete %s"
 msgstr "Excluir %s"
 
-#: StatusListTable.php:1078
+#: StatusListTable.php:1062
 #, php-format
 msgid "Edit description for %s"
 msgstr "Editar descrição para %s"
 
-#: StatusListTable.php:1107
+#: StatusListTable.php:1091
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "Mover %s para cima"
 
-#: StatusListTable.php:1109
+#: StatusListTable.php:1093
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "Mover %s para baixo"
 
-#: StatusListTable.php:1111
+#: StatusListTable.php:1095
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "Fazer de %s um sub-status do status acima"
 
-#: StatusListTable.php:1113
+#: StatusListTable.php:1097
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "Mover %s para fora do seu status pai"
 
-#: StatusListTable.php:1137
+#: StatusListTable.php:1121
 msgid "More information"
 msgstr "Mais informações"
 
@@ -1993,7 +1965,7 @@ msgstr "Mais informações"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "Por favor, use a tela de Statuses do PublishPress para gerenciar os status."
 
-#: PublishPress_Statuses.php:923
+#: PublishPress_Statuses.php:924
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "Proposta"

@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-11-19 19:38+0000\n"
+"PO-Revision-Date: 2026-12-11 00:04+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Language: tr_TR\n"
@@ -50,9 +50,8 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
-#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: StatusEditUI.php:104
+#: PublishPress_Statuses.php:509
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "Durumlar"
@@ -188,22 +187,22 @@ msgstr "%s bir alt durum değil."
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1238
+#: StatusesUI.php:1210
 msgid "Add New"
 msgstr "Yeni Ekle"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:968
+#: PublishPress_Statuses.php:969
 msgid "Approve"
 msgstr "Onayla"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:938
+#: PublishPress_Statuses.php:939
 msgid "Assign"
 msgstr "Ata"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:953
+#: PublishPress_Statuses.php:954
 msgid "Mark In Progress"
 msgstr "Devam Ediyor Olarak İşaretle"
 
@@ -256,7 +255,7 @@ msgstr "Yardım veya yeni bir özellik isteğiniz varsa, bize bildirin."
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:988
+#: StatusesUI.php:983
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -496,14 +495,14 @@ msgid "Pending Review: available to specified roles only"
 msgstr "Gözden Geçirme Bekliyor: yalnızca belirtilen rollere mevcut"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:717
+#: StatusesUI.php:712
 msgid "Gutenberg / Classic Editor"
-msgstr "Gutenberg / Klasik Düzenleyici"
+msgstr "Durum Etiketi Özelleştirme"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:749
+#: StatusesUI.php:744
 msgid "Status Label Customization"
-msgstr "Durum Etiketi Özelleştirme"
+msgstr "%s için varsayılan görünürlük"
 
 #: Mcp/Settings.php:33
 msgid "Custom Visibility"
@@ -622,7 +621,7 @@ msgid "Save Draft"
 msgstr "Taslağı Kaydet"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1403
+#: StatusesUI.php:1375
 msgid "Workflow"
 msgstr "İş Akışı"
 
@@ -708,7 +707,7 @@ msgstr ""
 "PublishPress Statuses kullanmak için lütfen PublishPress Capabilities "
 "Pro'yu %s veya daha yüksek bir sürüme yükseltin."
 
-#: PublishPress_Statuses.php:469
+#: PublishPress_Statuses.php:470
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -716,163 +715,163 @@ msgstr ""
 "Normal durum ilerlemesini atlayabilir. Kullanıcı hemen yayımlayabilir veya "
 "gönderiyi mümkün olan en uzak duruma taşıyabilir."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:471
 msgid "Manage Statuses plugin settings."
 msgstr "Durumlar eklentisi ayarlarını yönet."
 
-#: PublishPress_Statuses.php:475
+#: PublishPress_Statuses.php:476
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr "Görünürlük Durumu kilitli olsa bile gönderileri yayından kaldırabilir."
 
-#: PublishPress_Statuses.php:508
+#: PublishPress_Statuses.php:509
 msgid "Status"
 msgstr "Durum"
 
-#: PublishPress_Statuses.php:523
+#: PublishPress_Statuses.php:524
 msgid "Core Post Statuses"
 msgstr "Temel Gönderi Durumları"
 
-#: PublishPress_Statuses.php:781
+#: PublishPress_Statuses.php:782
 msgid "New post, not yet submitted."
 msgstr "Yeni gönderi, henüz gönderilmedi."
 
-#: PublishPress_Statuses.php:803
+#: PublishPress_Statuses.php:804
 msgid "Post is awaiting review."
 msgstr "Gönderi inceleme bekliyor."
 
-#: PublishPress_Statuses.php:823
+#: PublishPress_Statuses.php:824
 msgid "Post is scheduled for publication."
 msgstr "Gönderi yayınlanmak üzere planlandı."
 
-#: PublishPress_Statuses.php:842
+#: PublishPress_Statuses.php:843
 msgid "Post is published, publicly visible."
 msgstr "Gönderi yayınlandı, herkese açık olarak görünür."
 
-#: PublishPress_Statuses.php:861
+#: PublishPress_Statuses.php:862
 msgid "Post is published with private visibility."
 msgstr "Gönderi özel görünürlük ile yayınlandı."
 
-#: PublishPress_Statuses.php:921
+#: PublishPress_Statuses.php:922
 msgid "Pitch"
 msgstr "Teklif"
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:925
 msgid "Idea proposed; waiting for acceptance."
 msgstr "Önerilen fikir; kabul bekliyor."
 
-#: PublishPress_Statuses.php:936
+#: PublishPress_Statuses.php:937
 msgid "Assigned"
 msgstr "Atandı"
 
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:940
 msgid "Post idea assigned to writer."
 msgstr "Gönderi fikri yazara atandı."
 
-#: PublishPress_Statuses.php:951
+#: PublishPress_Statuses.php:952
 msgid "In Progress"
 msgstr "Devam Ediyor"
 
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:955
 msgid "Writer is working on the post."
 msgstr "Yazar gönderi üzerinde çalışıyor."
 
-#: PublishPress_Statuses.php:966
+#: PublishPress_Statuses.php:967
 msgid "Approved"
 msgstr "Onaylandı"
 
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:970
 msgid "Post has been approved for publication."
 msgstr "Gönderi yayın için onaylandı."
 
-#: PublishPress_Statuses.php:981
+#: PublishPress_Statuses.php:982
 msgid "Needs Work"
 msgstr "Çalışma Gerekiyor"
 
-#: PublishPress_Statuses.php:983
+#: PublishPress_Statuses.php:984
 msgid "Set to Needs Work"
 msgstr "Çalışma Gerekiyor olarak ayarlandı"
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:985
 msgid "Post needs work before further review."
 msgstr "Gönderinin daha fazla inceleme öncesi çalışmaya ihtiyacı var."
 
-#: PublishPress_Statuses.php:996
+#: PublishPress_Statuses.php:997
 msgid "Rejected"
 msgstr "Reddedildi"
 
-#: PublishPress_Statuses.php:998
+#: PublishPress_Statuses.php:999
 msgid "Reject"
 msgstr "Reddet"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:1000
 msgid "Post has been rejected."
 msgstr "Gönderi reddedildi."
 
-#: PublishPress_Statuses.php:1033
+#: PublishPress_Statuses.php:1034
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "Alternatif Ön Yayın İş Akışı:"
 
-#: PublishPress_Statuses.php:1128
+#: PublishPress_Statuses.php:1129
 msgid "Disabled Statuses:"
 msgstr "Devre Dışı Durumlar:"
 
-#: PublishPress_Statuses.php:1144
+#: PublishPress_Statuses.php:1145
 msgid "Deferred"
 msgstr "Askıya Alındı"
 
-#: PublishPress_Statuses.php:1146
+#: PublishPress_Statuses.php:1147
 msgid "Defer"
 msgstr "Askıya Al"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1148
 msgid "Post has been deferred for future consideration."
 msgstr "Gönderi gelecekte değerlendirilmek üzere askıya alındı."
 
-#: PublishPress_Statuses.php:1159
+#: PublishPress_Statuses.php:1160
 msgid "Committee"
 msgstr "Komite"
 
-#: PublishPress_Statuses.php:1161
+#: PublishPress_Statuses.php:1162
 msgid "Refer to Committee"
 msgstr "Komiteye Yönlendir"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1163
 msgid "Post has been referred to committee."
 msgstr "Gönderi komiteye yönlendirildi."
 
-#: PublishPress_Statuses.php:1175
+#: PublishPress_Statuses.php:1176
 msgid "Committee Review"
 msgstr "Komite İncelemesi"
 
-#: PublishPress_Statuses.php:1177
+#: PublishPress_Statuses.php:1178
 msgid "Set to Committee Review"
 msgstr "Komite İncelemesine Ayarla"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1179
 msgid "Committee is reviewing the post."
 msgstr "Komite gönderiyi inceliyor."
 
-#: PublishPress_Statuses.php:1191
+#: PublishPress_Statuses.php:1192
 msgid "Committee Progress"
 msgstr "Komite İlerleme"
 
-#: PublishPress_Statuses.php:1193
+#: PublishPress_Statuses.php:1194
 msgid "Set to Committee Progress"
 msgstr "Komite İlerlemesine Ayarla"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1195
 msgid "Committee is editing the post."
 msgstr "Komite gönderiyi düzenliyor."
 
-#: PublishPress_Statuses.php:1207
+#: PublishPress_Statuses.php:1208
 msgid "Committee Approved"
 msgstr "Komite Onaylı"
 
-#: PublishPress_Statuses.php:1209
+#: PublishPress_Statuses.php:1210
 msgid "Set Committee Approval"
 msgstr "Komite Onayını Ayarla"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1211
 msgid "Committee has approved the post."
 msgstr "Komite gönderiyi onayladı."
 
@@ -885,8 +884,8 @@ msgstr ""
 "kontrol et."
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:596
-#: StatusHandler.php:638
+#: StatusHandler.php:479
+#: StatusHandler.php:521
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "Durum izinleri değiştirildi. Bazı değişiklikler kaydedilmiş olabilir."
 
@@ -898,37 +897,31 @@ msgstr "Üzgünüm, bu durumu ayarlamaya izin verilmiyor."
 msgid "Add New Status"
 msgstr "Yeni Durum Ekle"
 
-#: StatusEditUI.php:23
-#: StatusEditUI.php:32
-#: StatusListTable.php:977
+#: StatusEditUI.php:20
 msgid "Labels"
 msgstr "Etiketler"
 
-#: StatusEditUI.php:38
-#: StatusEditUI.php:514
+#: StatusEditUI.php:25
+#: StatusEditUI.php:503
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "Gönderi Türleri"
 
-#: StatusEditUI.php:46
+#: StatusEditUI.php:33
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "Roller"
 
-#: StatusEditUI.php:101
-msgid "Edit Status Labels"
-msgstr "Durum Etiketlerini Düzenle"
-
-#: StatusEditUI.php:108
-#: StatusEditUI.php:278
+#: StatusEditUI.php:86
+#: StatusEditUI.php:269
 msgid "Update Status"
 msgstr "Durumu Güncelle"
 
-#: StatusEditUI.php:138
+#: StatusEditUI.php:116
 msgid "Post Access"
 msgstr "Gönderi Erişimi"
 
-#: StatusEditUI.php:231
+#: StatusEditUI.php:220
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -936,128 +929,128 @@ msgstr ""
 "Bu durum için tür spesifik gönderi yeteneklerini zorunlu kılın veya başka "
 "bir durumla yetenekleri paylaşın."
 
-#: StatusEditUI.php:307, fuzzy
+#: StatusEditUI.php:298, fuzzy
 msgid "Slug"
 msgstr "Slug"
 
-#: StatusEditUI.php:319
+#: StatusEditUI.php:310
 msgid "The slug is the unique ID for the status."
 msgstr "Slug, durumun benzersiz kimliğidir."
 
-#: StatusEditUI.php:329
+#: StatusEditUI.php:320
 msgid "Color"
 msgstr "Renk"
 
-#: StatusEditUI.php:341
+#: StatusEditUI.php:332
 msgid "The color is used to identify the status."
 msgstr "Renk, durumu tanımlamak için kullanılır."
 
-#: StatusEditUI.php:347
+#: StatusEditUI.php:338
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "Simge"
 
-#: StatusEditUI.php:364
+#: StatusEditUI.php:355
 msgid "Select Icon"
 msgstr "Simge Seç"
 
-#: StatusEditUI.php:370
+#: StatusEditUI.php:361
 msgid "The icon is used to visually represent the status."
 msgstr "Simge, durumu görsel olarak temsil etmek için kullanılır."
 
-#: StatusEditUI.php:431
+#: StatusEditUI.php:420
 msgid "The plugin action could not be completed. Please try again."
 msgstr "Eklenti işlemi tamamlanamadı. Lütfen tekrar deneyin."
 
-#: StatusEditUI.php:438
+#: StatusEditUI.php:427
 msgid "Status Availability"
 msgstr "Durum Erişilebilirliği"
 
-#: StatusEditUI.php:441
+#: StatusEditUI.php:430
 msgid "Choose which user roles can assign this status to a post."
 msgstr "Bu durumu bir gönderiye atayabilecek kullanıcı rollerini seçin."
 
-#: StatusEditUI.php:474
+#: StatusEditUI.php:463
 msgid "Administrators can always"
 msgstr "Yönetici her zaman"
 
-#: StatusEditUI.php:475
+#: StatusEditUI.php:464
 msgid "assign this status."
 msgstr "bu durumu atayabilir."
 
-#: StatusEditUI.php:481
+#: StatusEditUI.php:470
 msgid "Roles with the"
 msgstr "Şu rollere sahip olanlar"
 
-#: StatusEditUI.php:484
-#: StatusEditUI.php:486
-#: StatusEditUI.php:489
+#: StatusEditUI.php:473
+#: StatusEditUI.php:475
+#: StatusEditUI.php:478
 msgid "pp_moderate_any capability"
 msgstr "pp_moderate_any yetkisine sahip"
 
-#: StatusEditUI.php:491
+#: StatusEditUI.php:480
 msgid "can always assign this status."
 msgstr "her zaman bu durumu atayabilir."
 
-#: StatusEditUI.php:494
+#: StatusEditUI.php:483
 msgid "Install the PublishPress Capabilities"
 msgstr ""
 "Bu rolün erişimini değiştirmek için PublishPress Capabilities eklentisini "
 "yükleyin."
 
-#: StatusEditUI.php:495
+#: StatusEditUI.php:484
 msgid "plugin to change this role's access."
 msgstr "Gutenberg / Klasik Editör"
 
-#: StatusEditUI.php:517
+#: StatusEditUI.php:506
 msgid "Choose which post types can be set to this status."
 msgstr "Bu duruma ayarlanabilecek gönderi türlerini seçin."
 
-#: StatusEditUI.php:546
+#: StatusEditUI.php:535
 msgid "All Post Types"
 msgstr "Tüm Gönderi Türleri"
 
-#: StatusEditUI.php:596
+#: StatusEditUI.php:585
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "Her durumdaki gönderileri kimin yönetebileceğini seçmek için yükseltin"
 
-#: StatusEditUI.php:599
+#: StatusEditUI.php:588
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr ""
 "Statuslara özel gönderi erişim kontrolü için PublishPress Statuses Pro'yu "
 "alın."
 
-#: StatusEditUI.php:605
+#: StatusEditUI.php:594
 msgid "Control which roles can assign a status"
 msgstr "Hangi rollerin bir durumu atayabileceğini kontrol edin"
 
-#: StatusEditUI.php:608
+#: StatusEditUI.php:597
 msgid "Control which roles can edit or delete posts per-status"
 msgstr ""
 "Hangi rollerin durum başına gönderileri düzenleyebileceğini veya "
 "silebileceğini kontrol edin"
 
-#: StatusEditUI.php:611
+#: StatusEditUI.php:600
 msgid "Set capabilities separately for each post type"
 msgstr "Her bir post type için yetkileri ayrı ayrı ayarlayın"
 
-#: StatusEditUI.php:614
+#: StatusEditUI.php:603
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "Yetkileri atamak için kullanıcı dostu onay kutusu ızgarası"
 
-#: StatusEditUI.php:623
+#: StatusEditUI.php:612
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "PublishPress Statuses Pro'yu alın"
 
-#: StatusEditUI.php:628
+#: StatusEditUI.php:617
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "Daha Fazla Bilgi Edinin"
 
-#: StatusEditUI.php:636
+#: StatusEditUI.php:625
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1065,28 +1058,28 @@ msgstr ""
 "Bu durum için gönderi erişimi, durum özel yetenek gereksinimleri "
 "etkinleştirilene kadar özelleştirilemez."
 
-#: StatusEditUI.php:642
+#: StatusEditUI.php:631
 msgid "Status Capabilities"
 msgstr "Durum Yetenekleri"
 
-#: StatusEditUI.php:648
+#: StatusEditUI.php:637
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr "Gönderi düzenleme, silme için durum özel yetenekleri gerektir"
 
-#: StatusEditUI.php:666
+#: StatusEditUI.php:655
 msgid "Status Label"
 msgstr "Durum Etiketi"
 
-#: StatusEditUI.php:679
+#: StatusEditUI.php:668
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "İsim, durumu tanımlamak için kullanılır. (Maks: 20 karakter)"
 
-#: StatusEditUI.php:689
+#: StatusEditUI.php:678
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "Açıklama"
 
-#: StatusEditUI.php:701
+#: StatusEditUI.php:690
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1094,11 +1087,11 @@ msgstr ""
 "Açıklama öncelikle idari kullanım içindir, özel durumun ne için "
 "kullanılacağına dair size biraz bağlam sağlar."
 
-#: StatusEditUI.php:714
+#: StatusEditUI.php:703
 msgid "Save As Label"
 msgstr "Etiket Olarak Kaydet"
 
-#: StatusEditUI.php:722
+#: StatusEditUI.php:711
 msgid "Submit Button Label"
 msgstr "Gönder Butonu Etiketi"
 
@@ -1129,7 +1122,7 @@ msgid "Add Status"
 msgstr "Durum Ekle"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1379
+#: StatusesUI.php:1351
 msgid "PublishPress Statuses Settings"
 msgstr "PublishPress Statuses Ayarları"
 
@@ -1145,22 +1138,22 @@ msgstr "Gönderi Durumları"
 msgid "Visibility Statuses"
 msgstr "Görünürlük Durumları"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:214
 msgid "Post status created. Select a tab for further configuration."
 msgstr "Gönderi durumu oluşturuldu. Daha fazla yapılandırma için bir sekme seçin."
 
+#: StatusesUI.php:216
 #: StatusesUI.php:221
-#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "Gönderi durumu %1$s güncellendi. %2$s"
 
-#: StatusesUI.php:222
+#: StatusesUI.php:217
 msgid "Settings updated"
 msgstr "Ayarlar güncellendi"
 
-#: StatusesUI.php:223
+#: StatusesUI.php:218
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1168,126 +1161,126 @@ msgstr ""
 "Bu gönderi durumu mevcut gibi görünmüyor. Gerekli bir eklenti veya ayar "
 "devre dışı mı bırakıldı?"
 
-#: StatusesUI.php:224
+#: StatusesUI.php:219
 msgid "Default post status has been changed."
 msgstr "Varsayılan gönderi durumu değiştirildi."
 
-#: StatusesUI.php:227
+#: StatusesUI.php:222
 msgid "Post status deleted."
 msgstr "Gönderi durumu silindi."
 
-#: StatusesUI.php:228
-#: StatusHandler.php:828
+#: StatusesUI.php:223
+#: StatusHandler.php:711
 msgid "Status order updated."
 msgstr "Durum sırası güncellendi."
 
-#: StatusesUI.php:243
+#: StatusesUI.php:238
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr ""
 "Varsayılan sıralama: Yayınla düğmesi iş akışındaki bir sonraki duruma "
 "varsayılan olarak ayarlanır"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:239
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr ""
 "Varsayılan olarak atla: Yayınla düğmesi mevcut en yüksek duruma varsayılan "
 "olarak ayarlanır"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:240
 msgid "No workflow guidance"
 msgstr "İş akışı rehberliği yok"
 
-#: StatusesUI.php:249
+#: StatusesUI.php:244
 msgid "Automatic Detection"
 msgstr "Otomatik Algılama"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:245
 msgid "Using Classic Editor"
 msgstr "Klasik Editör Kullanımı"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:246
 msgid "Using Gutenberg Editor"
 msgstr "Gutenberg Editörü Kullanımı"
 
-#: StatusesUI.php:255
+#: StatusesUI.php:250
 msgid "For all plugin statuses"
 msgstr "Tüm eklenti durumları için"
 
-#: StatusesUI.php:256
+#: StatusesUI.php:251
 msgid "For user-created plugin statuses only"
 msgstr "Sadece kullanıcı tarafından oluşturulan eklenti durumları için"
 
-#: StatusesUI.php:303
+#: StatusesUI.php:298
 msgid "Use on these Post Types:"
 msgstr "Bu Gönderi Türlerinde Kullan:"
 
-#: StatusesUI.php:312
+#: StatusesUI.php:307
 msgid "Workflow Guidance:"
 msgstr "İş Akışı Rehberi:"
 
-#: StatusesUI.php:321
+#: StatusesUI.php:316
 msgid "Manual Status Selection:"
 msgstr "Manuel Durum Seçimi:"
 
-#: StatusesUI.php:330
+#: StatusesUI.php:325
 msgid "New Status Position:"
 msgstr "Yeni Durum Pozisyonu:"
 
-#: StatusesUI.php:340
+#: StatusesUI.php:335
 msgid "Custom Visibility:"
 msgstr "Özel Görünürlük:"
 
-#: StatusesUI.php:350
+#: StatusesUI.php:345
 msgid "Default Visibility Status:"
 msgstr "Varsayılan Görünürlük Durumu:"
 
-#: StatusesUI.php:360
+#: StatusesUI.php:355
 msgid "Custom Visibility Editing:"
 msgstr "Özel Görünürlük Düzenleme:"
 
-#: StatusesUI.php:372
+#: StatusesUI.php:367
 msgid "Pending Review Status:"
 msgstr "Bekleyen İnceleme Durumu:"
 
-#: StatusesUI.php:382
+#: StatusesUI.php:377
 msgid "Planner Integration:"
 msgstr "Planlayıcı Entegrasyonu:"
 
-#: StatusesUI.php:393
+#: StatusesUI.php:388
 msgid "Permissions Integration:"
 msgstr "İzinler Entegrasyonu:"
 
-#: StatusesUI.php:403
+#: StatusesUI.php:398
 msgid "Gutenberg / Classic Editor:"
 msgstr "Gutenberg / Klasik Editör:"
 
-#: StatusesUI.php:412
+#: StatusesUI.php:407
 msgid "Status Label Customization:"
 msgstr "Durum Etiketi Özelleştirmesi:"
 
-#: StatusesUI.php:427
+#: StatusesUI.php:422
 msgid "Import Operation:"
 msgstr "İçe Aktarma İşlemi:"
 
-#: StatusesUI.php:438
+#: StatusesUI.php:433
 msgid "Backup / Restore:"
 msgstr "Yedekleme / Geri Yükleme:"
 
-#: StatusesUI.php:468
+#: StatusesUI.php:463
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "Editörün Tamamlayıcı Rolü özel durumları kapsar"
 
-#: StatusesUI.php:493
+#: StatusesUI.php:488
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "Takvimde Yeni Ekle açılır penceresinde özel durumları dahil et"
 
-#: StatusesUI.php:518
+#: StatusesUI.php:513
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr ""
 "Gutenberg editöründe yönetici olmayanlardan durum seçim açılır menüsünü "
 "gizle"
 
-#: StatusesUI.php:618
+#: StatusesUI.php:613
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1295,7 +1288,7 @@ msgstr ""
 "Gönderi, üst durum veya bir kardeş duruma ayarlandığında dropdown'da alt "
 "durumları gizle"
 
-#: StatusesUI.php:624
+#: StatusesUI.php:619
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1303,19 +1296,19 @@ msgstr ""
 "Alt durumlar, herhangi bir üst düzey durumun altında yer alabilir. Ana İş "
 "Akışı'nda veya Alternatif İş Akışı'nda dallar olarak işlev görürler."
 
-#: StatusesUI.php:661
+#: StatusesUI.php:656
 msgid "Add new statuses to Main Workflow by default"
 msgstr "Varsayılan olarak Ana İş Akışına yeni durumlar ekle"
 
-#: StatusesUI.php:680
+#: StatusesUI.php:675
 msgid "Available to all users"
 msgstr "Tüm kullanıcılara mevcut"
 
-#: StatusesUI.php:681
+#: StatusesUI.php:676
 msgid "Available to specified roles only"
 msgstr "Sadece belirtilen rollere mevcut"
 
-#: StatusesUI.php:687
+#: StatusesUI.php:682
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1325,7 +1318,7 @@ msgstr ""
 "bir durum atayabilir. Mevcut ayarla, aynı kontrol Bekleyen İnceleme "
 "durumuna da uygulanmaktadır."
 
-#: StatusesUI.php:689
+#: StatusesUI.php:684
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1335,7 +1328,7 @@ msgstr ""
 "bir durum atayabilir. Mevcut ayarla, bu kısıtlamalar Bekleyen İnceleme "
 "durumu için uygulanmayacaktır."
 
-#: StatusesUI.php:698
+#: StatusesUI.php:693
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
@@ -1343,7 +1336,7 @@ msgstr ""
 "Rolleri %1$s Durumları > Durumlar > Beklemede İnceleme > Roller %2$s "
 "adresinde görüntüle veya ayarla"
 
-#: StatusesUI.php:733
+#: StatusesUI.php:728
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1351,7 +1344,7 @@ msgstr ""
 "Gönderi editöründeki özel durumlar doğru şekilde yüklenmiyorsa, burada "
 "belirterek editörün yanlış algılanmasını önleyin."
 
-#: StatusesUI.php:765
+#: StatusesUI.php:760
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1361,7 +1354,7 @@ msgstr ""
 "özelleştirilmesine izin verileceğini kontrol eder. Varsayılan olmayan bir "
 "giriş depolandığında, herhangi bir dil dosyası dizesini geçersiz kılacaktır."
 
-#: StatusesUI.php:808
+#: StatusesUI.php:803
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1371,15 +1364,15 @@ msgstr ""
 "Eklendiği için add_post_type_support(''%1$s', '%2$s') devre dışı "
 "bırakılmıştır."
 
-#: StatusesUI.php:817
+#: StatusesUI.php:812
 msgid "Note: Post types can also be specified for each individual status."
 msgstr "Not: Post tipleri, her bir bireysel durum için de belirtilabilir."
 
-#: StatusesUI.php:842
+#: StatusesUI.php:837
 msgid "Enable custom Visibility Statuses"
 msgstr "Özel Görünürlük Durumlarını etkinleştir"
 
-#: StatusesUI.php:867
+#: StatusesUI.php:862
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
@@ -1387,41 +1380,41 @@ msgstr ""
 "Özel Görünürlük olan gönderilerin düzenlenmesi için durum spesifik "
 "yeteneklere de ihtiyacı vardır."
 
-#: StatusesUI.php:914
+#: StatusesUI.php:909
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "%s için varsayılan görünürlük"
 
-#: StatusesUI.php:936
+#: StatusesUI.php:931
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "%s için varsayılan görünürlüğü kilitle"
 
-#: StatusesUI.php:938
+#: StatusesUI.php:933
 msgid "lock"
 msgstr "kilit"
 
-#: StatusesUI.php:965
+#: StatusesUI.php:960
 msgid "Locking also prevents posts from being unpublished"
 msgstr "Kilitleme, gönderilerin yayımlanmaktan kaldırılmasını da engeller"
 
-#: StatusesUI.php:975
+#: StatusesUI.php:970
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "Bu ayar %1$s Yöneticiler %2$s için geçerli değildir."
 
-#: StatusesUI.php:976
+#: StatusesUI.php:971
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr "%1$s rol yetkisini %2$s atayarak bu kilidi aşabilirsiniz."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:975
 msgid "This setting does not apply to Administrators."
 msgstr "Bu ayar Yöneticiler için geçerli değildir."
 
-#: StatusesUI.php:985
+#: StatusesUI.php:980
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1430,32 +1423,32 @@ msgstr ""
 "Bu ayar işaretlenmemişse, kilit yalnızca farklı bir görünürlük durumunun "
 "seçilmesini engelleyecektir. %1$s %2$s Dokümana bakın%3$s."
 
-#: StatusesUI.php:1004
+#: StatusesUI.php:999
 msgid "Import Operation"
 msgstr "İçe Aktarma İşlemi"
 
-#: StatusesUI.php:1009
-#: StatusesUI.php:1071
+#: StatusesUI.php:1004
+#: StatusesUI.php:1066
 msgid "Select..."
 msgstr "Seç..."
 
-#: StatusesUI.php:1012
+#: StatusesUI.php:1007
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr ""
 "Planlayıcı içe aktarımını yeniden çalıştır (Durum Kontrol özellikleri, "
 "sıralama ile)"
 
-#: StatusesUI.php:1013
+#: StatusesUI.php:1008
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr ""
 "Planlayıcı içe aktarımını yeniden çalıştır (Durum Kontrol yapılandırmasını "
 "yok sayarak)"
 
-#: StatusesUI.php:1015
+#: StatusesUI.php:1010
 msgid "Re-run Planner import"
 msgstr "Planlayıcı içe aktarımını yeniden çalıştır"
 
-#: StatusesUI.php:1021
+#: StatusesUI.php:1016
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1465,100 +1458,88 @@ msgstr ""
 "aktarılır. İçe aktarmayı yeniden başlatmak için yukarıdaki bir seçeneği "
 "seçin, Planner tarafından tanımlanan durum konumuna öncelik verin."
 
-#: StatusesUI.php:1066
+#: StatusesUI.php:1061
 msgid "Backup / Restore"
 msgstr "Yedekleme / Geri Yükleme"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1068
 msgid "Back up current colors, icons, labels and post types"
 msgstr "Mevcut renkleri, simgeleri, etiketleri ve post tiplerini yedekleyin"
 
-#: StatusesUI.php:1078
+#: StatusesUI.php:1073
 msgid "Restore backup of status colors"
 msgstr "Durum renklerinin yedeğini geri yükle"
 
-#: StatusesUI.php:1082
+#: StatusesUI.php:1077
 msgid "Restore backup of status icons"
 msgstr "Durum simgelerinin yedeğini geri yükle"
 
-#: StatusesUI.php:1086
+#: StatusesUI.php:1081
 msgid "Restore backup of status labels"
 msgstr "Durum etiketlerinin yedeğini geri yükle"
 
-#: StatusesUI.php:1090
+#: StatusesUI.php:1085
 msgid "Restore backup of status post types"
 msgstr "Durum gönderi türlerinin yedeğini geri yükle"
 
-#: StatusesUI.php:1096
+#: StatusesUI.php:1091
 msgid "Restore auto-backup of status colors"
 msgstr "Durum renklerinin otomatik yedeğini geri yükle"
 
-#: StatusesUI.php:1100
+#: StatusesUI.php:1095
 msgid "Restore auto-backup of status icons"
 msgstr "Durum simgelerinin otomatik yedeğini geri yükle"
 
-#: StatusesUI.php:1104
+#: StatusesUI.php:1099
 msgid "Restore auto-backup of status labels"
 msgstr "Durum etiketlerinin otomatik yedeğini geri yükle"
 
-#: StatusesUI.php:1108
+#: StatusesUI.php:1103
 msgid "Restore auto-backup of status post types"
 msgstr "Durum gönderi türlerinin otomatik yedeğini geri yükle"
 
-#: StatusesUI.php:1115
+#: StatusesUI.php:1110
 msgid "Use default status colors"
 msgstr "Varsayılan durum renklerini kullan"
 
-#: StatusesUI.php:1119
+#: StatusesUI.php:1114
 msgid "Use default status icons"
 msgstr "Varsayılan durum simgelerini kullan"
 
-#: StatusesUI.php:1123
+#: StatusesUI.php:1118
 msgid "Use default status labels"
 msgstr "Varsayılan durum etiketlerini kullan"
 
-#: StatusesUI.php:1127
+#: StatusesUI.php:1122
 msgid "Use default status post types"
 msgstr "Varsayılan durum gönderi türlerini kullan"
 
-#: StatusesUI.php:1131
+#: StatusesUI.php:1126
 msgid "Use Planner plugin's default status colors"
 msgstr "Planlayıcı eklentisinin varsayılan durum renklerini kullan"
 
-#: StatusesUI.php:1135
+#: StatusesUI.php:1130
 msgid "Use Planner plugin's default status icons"
 msgstr "Planlayıcı eklentisinin varsayılan durum simgelerini kullan"
 
-#: StatusesUI.php:1174
+#: StatusesUI.php:1169
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "Durumu Düzenle: %s"
 
-#: StatusesUI.php:1177
+#: StatusesUI.php:1172
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "Düzenle %1$s: %2$s"
 
-#: StatusesUI.php:1197
-#. translators: %s is the status name
-#, php-format
-msgid "Edit Status Labels: %s"
-msgstr "Durum Etiketlerini Düzenle: %s"
-
-#: StatusesUI.php:1200
-#. translators: %s is the status name
-#, php-format
-msgid "Edit %1$s Labels: %2$s"
-msgstr "Düzenle %1$s Etiketleri: %2$s"
-
-#: StatusesUI.php:1237
-#: StatusesUI.php:1365
+#: StatusesUI.php:1209
+#: StatusesUI.php:1337
 msgid "Add New Pre-Publication Status"
 msgstr "Yeni Ön Yayın Durumu Ekle"
 
-#: StatusesUI.php:1253
+#: StatusesUI.php:1225
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1568,34 +1549,34 @@ msgstr ""
 "Özel Görünürlük Durumları için, %1$sPublishPress Statuses Pro%2$s'ya "
 "yükseltin."
 
-#: StatusesUI.php:1267
+#: StatusesUI.php:1239
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
 msgstr "Not: Özel Görünürlük Durumları %1$sdevre dışı%2$s bırakılmıştır."
 
-#: StatusesUI.php:1290
+#: StatusesUI.php:1262
 msgid "Pre-Publication"
 msgstr "Ön Yayın"
 
-#: StatusesUI.php:1298
-#: StatusesUI.php:1404
+#: StatusesUI.php:1270
+#: StatusesUI.php:1376
 msgid "Visibility"
 msgstr "Görünürlük"
 
-#: StatusesUI.php:1309
+#: StatusesUI.php:1281
 msgid "Revision"
 msgstr "Revizyon"
 
-#: StatusesUI.php:1365
+#: StatusesUI.php:1337
 msgid "Add New Visibility Status"
 msgstr "Yeni Görünürlük Durumu Ekle"
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid "This status can be assigned to customize post privacy."
 msgstr "Bu durum, gönderi gizliliğini özelleştirmek için atanabilir."
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1603,23 +1584,23 @@ msgstr ""
 "Bu durum, Yayınlanmamış bir gönderiye Post Durum açılır menüsü kullanılarak "
 "atanabilir."
 
-#: StatusesUI.php:1400
+#: StatusesUI.php:1372
 msgid "Settings sections"
 msgstr "Ayarlar bölümleri"
 
-#: StatusesUI.php:1405
+#: StatusesUI.php:1377
 msgid "Integration"
 msgstr "Entegrasyon"
 
-#: StatusesUI.php:1406
+#: StatusesUI.php:1378
 msgid "Editor"
 msgstr "Editör"
 
-#: StatusesUI.php:1407
+#: StatusesUI.php:1379
 msgid "Advanced"
 msgstr "Gelişmiş"
 
-#: StatusesUI.php:1408
+#: StatusesUI.php:1380
 msgid "License"
 msgstr "Lisans"
 
@@ -1629,7 +1610,6 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "Üzgünüm, özel durumları düzenleme izniniz yok."
 
 #: StatusHandler.php:58
-#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "Lütfen durum için bir ad girin"
 
@@ -1638,12 +1618,10 @@ msgid "Please enter a slug for the status"
 msgstr "Lütfen durum için bir slug girin"
 
 #: StatusHandler.php:69
-#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "Lütfen durum için geçerli, sayısal olmayan bir ad girin."
 
 #: StatusHandler.php:86
-#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr "Durum adı 20 karakteri geçemez. Lütfen daha kısa bir ad deneyin."
 
@@ -1660,53 +1638,52 @@ msgid "Could not add status: "
 msgstr "Durum eklenemedi: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:752
+#: StatusHandler.php:635
 msgid "Status does not exist."
 msgstr "Durum mevcut değil."
 
 #: StatusHandler.php:189
-#: StatusHandler.php:747
+#: StatusHandler.php:630
 msgid "Could not delete the status: "
 msgstr "Durum silinemedi: "
 
 #: StatusHandler.php:213
-#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "Gönderi durumu mevcut değil."
 
-#: StatusHandler.php:339
+#: StatusHandler.php:322
 msgid "Error updating post status."
 msgstr "Gönderi durumu güncellenirken hata oluştu."
 
-#: StatusHandler.php:490
-msgid "Error updating post status labels."
-msgstr "Gönderi durumu etiketleri güncellenirken hata oluştu."
+#: StatusHandler.php:356
+msgid "Enter a non-numeric status name of up to 20 characters."
+msgstr "20 karaktere kadar sayısal olmayan bir durum adı girin."
 
-#: StatusHandler.php:565
+#: StatusHandler.php:438
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr "Durum meta verisi yetkilendirilemedi. Yeniden denemeden önce oku."
 
-#: StatusHandler.php:669
+#: StatusHandler.php:552
 msgid "Cannot reassign to the status you want to delete"
 msgstr "Silmek istediğiniz duruma yeniden atama yapılamaz"
 
-#: StatusHandler.php:719
+#: StatusHandler.php:602
 msgid "Restricted status "
 msgstr "Kısıtlı durum "
 
-#: StatusHandler.php:749
+#: StatusHandler.php:632
 msgid "Status deleted"
 msgstr "Durum silindi"
 
-#: StatusHandler.php:774
+#: StatusHandler.php:657
 msgid "Status positions were not sent."
 msgstr "Durum pozisyonları gönderilmedi."
 
-#: StatusHandler.php:1074
+#: StatusHandler.php:957
 msgid "Post reassignment could not be confirmed."
 msgstr "Gönderi devri onaylanamadı."
 
-#: StatusHandler.php:1080
+#: StatusHandler.php:963
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr ""
 "Gönderiler bu durumu kullanmaya devam ediyor. Yeniden denemeden önce mevcut "
@@ -1906,68 +1883,63 @@ msgstr "Temel"
 msgid "Default"
 msgstr "Varsayılan"
 
-#: StatusListTable.php:978
-#, php-format
-msgid "Edit labels for %s"
-msgstr "%s için etiketleri düzenle"
-
-#: StatusListTable.php:985
+#: StatusListTable.php:969
 msgid "Disable"
 msgstr "Devre Dışı Bırak"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:970
 #, php-format
 msgid "Disable %s"
 msgstr "%s'yi devre dışı bırak"
 
-#: StatusListTable.php:993
+#: StatusListTable.php:977
 msgid "Enable"
 msgstr "Etkinleştir"
 
-#: StatusListTable.php:994
+#: StatusListTable.php:978
 #, php-format
 msgid "Enable %s"
 msgstr "%s'yi etkinleştir"
 
-#: StatusListTable.php:1001
+#: StatusListTable.php:985
 msgid "Delete"
 msgstr "Sil"
 
-#: StatusListTable.php:1002
+#: StatusListTable.php:986
 #, php-format
 msgid "Delete %s"
 msgstr "%s'yi sil"
 
-#: StatusListTable.php:1078
+#: StatusListTable.php:1062
 #, php-format
 msgid "Edit description for %s"
 msgstr "%s için açıklamayı düzenle"
 
-#: StatusListTable.php:1107
+#: StatusListTable.php:1091
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "%s'yi yukarı taşı"
 
-#: StatusListTable.php:1109
+#: StatusListTable.php:1093
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "%s'yi aşağı taşı"
 
-#: StatusListTable.php:1111
+#: StatusListTable.php:1095
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "%s'yi üstteki durumun alt durumu yap"
 
-#: StatusListTable.php:1113
+#: StatusListTable.php:1097
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "%s'yi ana durumundan çıkar"
 
-#: StatusListTable.php:1137
+#: StatusListTable.php:1121
 msgid "More information"
 msgstr "Daha fazla bilgi"
 
@@ -1975,7 +1947,7 @@ msgstr "Daha fazla bilgi"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "Durumları yönetmek için lütfen PublishPress Statuses ekranını kullanın."
 
-#: PublishPress_Statuses.php:923
+#: PublishPress_Statuses.php:924
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "Teklif"

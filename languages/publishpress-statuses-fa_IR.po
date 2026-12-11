@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-11-19 19:38+0000\n"
+"PO-Revision-Date: 2026-12-11 00:04+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Language: fa_IR\n"
@@ -48,9 +48,8 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
-#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: StatusEditUI.php:104
+#: PublishPress_Statuses.php:509
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "وضعیت‌ها"
@@ -186,22 +185,22 @@ msgstr "%s زیرمجموعه نیست."
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1238
+#: StatusesUI.php:1210
 msgid "Add New"
 msgstr "اضافه کردن جدید"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:968
+#: PublishPress_Statuses.php:969
 msgid "Approve"
 msgstr "تأیید"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:938
+#: PublishPress_Statuses.php:939
 msgid "Assign"
 msgstr "اختصاص دادن"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:953
+#: PublishPress_Statuses.php:954
 msgid "Mark In Progress"
 msgstr "علامت‌گذاری در حال پیشرفت"
 
@@ -254,7 +253,7 @@ msgstr "اگر به کمک نیاز دارید یا درخواست ویژگی ج
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:988
+#: StatusesUI.php:983
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -492,12 +491,12 @@ msgid "Pending Review: available to specified roles only"
 msgstr "در انتظار بررسی: فقط برای نقش‌های مشخص در دسترس است"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:717
+#: StatusesUI.php:712
 msgid "Gutenberg / Classic Editor"
 msgstr "Gutenberg / ویرایشگر کلاسیک"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:749
+#: StatusesUI.php:744
 msgid "Status Label Customization"
 msgstr "سفارشی‌سازی برچسب وضعیت"
 
@@ -618,7 +617,7 @@ msgid "Save Draft"
 msgstr "ذخیره پیش‌نویس"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1403
+#: StatusesUI.php:1375
 msgid "Workflow"
 msgstr "جریان کار"
 
@@ -704,7 +703,7 @@ msgstr ""
 "برای استفاده از PublishPress Statuses، لطفاً PublishPress Capabilities Pro "
 "را به نسخه %s یا بالاتر ارتقاء دهید."
 
-#: PublishPress_Statuses.php:469
+#: PublishPress_Statuses.php:470
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -712,163 +711,163 @@ msgstr ""
 "می‌تواند پیشرفت وضعیت عادی را دور بزند. کاربر می‌تواند بلافاصله منتشر کند "
 "یا پست را به دورترین وضعیت ممکن منتقل کند."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:471
 msgid "Manage Statuses plugin settings."
 msgstr "تنظیمات افزونه وضعیت‌ها را مدیریت کنید."
 
-#: PublishPress_Statuses.php:475
+#: PublishPress_Statuses.php:476
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr "می‌تواند پست‌ها را حتی اگر وضعیت نمایشی قفل شده باشد، منتشر نکند."
 
-#: PublishPress_Statuses.php:508
+#: PublishPress_Statuses.php:509
 msgid "Status"
 msgstr "وضعیت"
 
-#: PublishPress_Statuses.php:523
+#: PublishPress_Statuses.php:524
 msgid "Core Post Statuses"
 msgstr "وضعیت‌های اصلی پست"
 
-#: PublishPress_Statuses.php:781
+#: PublishPress_Statuses.php:782
 msgid "New post, not yet submitted."
 msgstr "پست جدید، هنوز ارسال نشده است."
 
-#: PublishPress_Statuses.php:803
+#: PublishPress_Statuses.php:804
 msgid "Post is awaiting review."
 msgstr "پست در انتظار بررسی است."
 
-#: PublishPress_Statuses.php:823
+#: PublishPress_Statuses.php:824
 msgid "Post is scheduled for publication."
 msgstr "پست برای انتشار زمان‌بندی شده است."
 
-#: PublishPress_Statuses.php:842
+#: PublishPress_Statuses.php:843
 msgid "Post is published, publicly visible."
 msgstr "پست منتشر شده و به‌صورت عمومی قابل مشاهده است."
 
-#: PublishPress_Statuses.php:861
+#: PublishPress_Statuses.php:862
 msgid "Post is published with private visibility."
 msgstr "پست منتشر شده با نمای خصوصی."
 
-#: PublishPress_Statuses.php:921
+#: PublishPress_Statuses.php:922
 msgid "Pitch"
 msgstr "پیشنهاد"
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:925
 msgid "Idea proposed; waiting for acceptance."
 msgstr "ایده پیشنهاد شده؛ در انتظار پذیرش."
 
-#: PublishPress_Statuses.php:936
+#: PublishPress_Statuses.php:937
 msgid "Assigned"
 msgstr "محول شده"
 
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:940
 msgid "Post idea assigned to writer."
 msgstr "ایده پست به نویسنده محول شده است."
 
-#: PublishPress_Statuses.php:951
+#: PublishPress_Statuses.php:952
 msgid "In Progress"
 msgstr "در حال پیشرفت"
 
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:955
 msgid "Writer is working on the post."
 msgstr "نویسنده در حال کار بر روی پست است."
 
-#: PublishPress_Statuses.php:966
+#: PublishPress_Statuses.php:967
 msgid "Approved"
 msgstr "تأیید شده"
 
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:970
 msgid "Post has been approved for publication."
 msgstr "پست برای انتشار تأیید شده است."
 
-#: PublishPress_Statuses.php:981
+#: PublishPress_Statuses.php:982
 msgid "Needs Work"
 msgstr "نیاز به کار"
 
-#: PublishPress_Statuses.php:983
+#: PublishPress_Statuses.php:984
 msgid "Set to Needs Work"
 msgstr "تنظیم به نیاز به کار"
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:985
 msgid "Post needs work before further review."
 msgstr "پست قبل از بررسی بیشتر نیاز به کار دارد."
 
-#: PublishPress_Statuses.php:996
+#: PublishPress_Statuses.php:997
 msgid "Rejected"
 msgstr "رد شده"
 
-#: PublishPress_Statuses.php:998
+#: PublishPress_Statuses.php:999
 msgid "Reject"
 msgstr "رد کردن"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:1000
 msgid "Post has been rejected."
 msgstr "پست رد شده است."
 
-#: PublishPress_Statuses.php:1033
+#: PublishPress_Statuses.php:1034
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "جریان کار جایگزین پیش از انتشار:"
 
-#: PublishPress_Statuses.php:1128
+#: PublishPress_Statuses.php:1129
 msgid "Disabled Statuses:"
 msgstr "وضعیت‌های غیرفعال:"
 
-#: PublishPress_Statuses.php:1144
+#: PublishPress_Statuses.php:1145
 msgid "Deferred"
 msgstr "به تعویق افتاده"
 
-#: PublishPress_Statuses.php:1146
+#: PublishPress_Statuses.php:1147
 msgid "Defer"
 msgstr "به تعویق انداختن"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1148
 msgid "Post has been deferred for future consideration."
 msgstr "پست برای بررسی‌های آینده به تعویق افتاده است."
 
-#: PublishPress_Statuses.php:1159
+#: PublishPress_Statuses.php:1160
 msgid "Committee"
 msgstr "کمیته"
 
-#: PublishPress_Statuses.php:1161
+#: PublishPress_Statuses.php:1162
 msgid "Refer to Committee"
 msgstr "ارجاع به کمیته"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1163
 msgid "Post has been referred to committee."
 msgstr "پست به کمیته ارجاع داده شده است."
 
-#: PublishPress_Statuses.php:1175
+#: PublishPress_Statuses.php:1176
 msgid "Committee Review"
 msgstr "بررسی کمیته"
 
-#: PublishPress_Statuses.php:1177
+#: PublishPress_Statuses.php:1178
 msgid "Set to Committee Review"
 msgstr "تنظیم به بررسی کمیته"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1179
 msgid "Committee is reviewing the post."
 msgstr "کمیته در حال بررسی پست است."
 
-#: PublishPress_Statuses.php:1191
+#: PublishPress_Statuses.php:1192
 msgid "Committee Progress"
 msgstr "پیشرفت کمیته"
 
-#: PublishPress_Statuses.php:1193
+#: PublishPress_Statuses.php:1194
 msgid "Set to Committee Progress"
 msgstr "تنظیم به پیشرفت کمیته"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1195
 msgid "Committee is editing the post."
 msgstr "کمیته در حال ویرایش پست است."
 
-#: PublishPress_Statuses.php:1207
+#: PublishPress_Statuses.php:1208
 msgid "Committee Approved"
 msgstr "تأیید کمیته"
 
-#: PublishPress_Statuses.php:1209
+#: PublishPress_Statuses.php:1210
 msgid "Set Committee Approval"
 msgstr "تنظیم تأیید کمیته"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1211
 msgid "Committee has approved the post."
 msgstr "کمیته پست را تأیید کرده است."
 
@@ -881,8 +880,8 @@ msgstr ""
 "کنید."
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:596
-#: StatusHandler.php:638
+#: StatusHandler.php:479
+#: StatusHandler.php:521
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "مجوزهای وضعیت تغییر کرده است. برخی تغییرات ممکن است ذخیره شده باشد."
 
@@ -894,37 +893,31 @@ msgstr "متأسفانه، شما اجازه تنظیم این وضعیت را �
 msgid "Add New Status"
 msgstr "وضعیت جدید اضافه کنید"
 
-#: StatusEditUI.php:23
-#: StatusEditUI.php:32
-#: StatusListTable.php:977
+#: StatusEditUI.php:20
 msgid "Labels"
 msgstr "برچسب‌ها"
 
-#: StatusEditUI.php:38
-#: StatusEditUI.php:514
+#: StatusEditUI.php:25
+#: StatusEditUI.php:503
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "نوع‌های پست"
 
-#: StatusEditUI.php:46
+#: StatusEditUI.php:33
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "نقش‌ها"
 
-#: StatusEditUI.php:101
-msgid "Edit Status Labels"
-msgstr "ویرایش برچسب‌های وضعیت"
-
-#: StatusEditUI.php:108
-#: StatusEditUI.php:278
+#: StatusEditUI.php:86
+#: StatusEditUI.php:269
 msgid "Update Status"
 msgstr "به‌روزرسانی وضعیت"
 
-#: StatusEditUI.php:138
+#: StatusEditUI.php:116
 msgid "Post Access"
 msgstr "دسترسی به پست"
 
-#: StatusEditUI.php:231
+#: StatusEditUI.php:220
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -932,128 +925,128 @@ msgstr ""
 "اجبار قابلیت‌های پست خاص نوع برای این وضعیت، یا به اشتراک‌گذاری قابلیت‌ها "
 "با وضعیت دیگر."
 
-#: StatusEditUI.php:307
+#: StatusEditUI.php:298
 msgid "Slug"
 msgstr "اسلاگ"
 
-#: StatusEditUI.php:319
+#: StatusEditUI.php:310
 msgid "The slug is the unique ID for the status."
 msgstr "اسلاگ شناسه منحصر به فرد وضعیت است."
 
-#: StatusEditUI.php:329
+#: StatusEditUI.php:320
 msgid "Color"
 msgstr "رنگ"
 
-#: StatusEditUI.php:341
+#: StatusEditUI.php:332
 msgid "The color is used to identify the status."
 msgstr "رنگ برای شناسایی وضعیت استفاده می‌شود."
 
-#: StatusEditUI.php:347
+#: StatusEditUI.php:338
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "آیکون"
 
-#: StatusEditUI.php:364
+#: StatusEditUI.php:355
 msgid "Select Icon"
 msgstr "انتخاب آیکون"
 
-#: StatusEditUI.php:370
+#: StatusEditUI.php:361
 msgid "The icon is used to visually represent the status."
 msgstr "آیکون برای نمایش بصری وضعیت استفاده می‌شود."
 
-#: StatusEditUI.php:431
+#: StatusEditUI.php:420
 msgid "The plugin action could not be completed. Please try again."
 msgstr "عملکرد افزونه نتوانست انجام شود. لطفاً دوباره تلاش کنید."
 
-#: StatusEditUI.php:438
+#: StatusEditUI.php:427
 msgid "Status Availability"
 msgstr "دسترس‌پذیری وضعیت"
 
-#: StatusEditUI.php:441
+#: StatusEditUI.php:430
 msgid "Choose which user roles can assign this status to a post."
 msgstr ""
 "انتخاب کنید که کدام نقش‌های کاربری می‌توانند این وضعیت را به یک پست اختصاص "
 "دهند."
 
-#: StatusEditUI.php:474
+#: StatusEditUI.php:463
 msgid "Administrators can always"
 msgstr "مدیران همیشه می‌توانند"
 
-#: StatusEditUI.php:475
+#: StatusEditUI.php:464
 msgid "assign this status."
 msgstr "این وضعیت را اختصاص دهند."
 
-#: StatusEditUI.php:481
+#: StatusEditUI.php:470
 msgid "Roles with the"
 msgstr "نقش‌ها با"
 
-#: StatusEditUI.php:484
-#: StatusEditUI.php:486
-#: StatusEditUI.php:489
+#: StatusEditUI.php:473
+#: StatusEditUI.php:475
+#: StatusEditUI.php:478
 msgid "pp_moderate_any capability"
 msgstr "قابلیت pp_moderate_any"
 
-#: StatusEditUI.php:491
+#: StatusEditUI.php:480
 msgid "can always assign this status."
 msgstr "همیشه می‌توانند این وضعیت را اختصاص دهند."
 
-#: StatusEditUI.php:494
+#: StatusEditUI.php:483
 msgid "Install the PublishPress Capabilities"
 msgstr "PublishPress Capabilities را نصب کنید"
 
-#: StatusEditUI.php:495
+#: StatusEditUI.php:484
 msgid "plugin to change this role's access."
 msgstr "تا دسترسی این نقش را تغییر دهید."
 
-#: StatusEditUI.php:517
+#: StatusEditUI.php:506
 msgid "Choose which post types can be set to this status."
 msgstr "انتخاب کنید که کدام نوع‌های پست می‌توانند به این وضعیت تنظیم شوند."
 
-#: StatusEditUI.php:546
+#: StatusEditUI.php:535
 msgid "All Post Types"
 msgstr "همه نوع‌های پست"
 
-#: StatusEditUI.php:596
+#: StatusEditUI.php:585
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "ارتقا برای انتخاب اینکه چه کسی می‌تواند پست‌ها را در هر وضعیت مدیریت کند"
 
-#: StatusEditUI.php:599
+#: StatusEditUI.php:588
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr ""
 "برای کنترل دسترسی به پست‌های خاص وضعیت، PublishPress Statuses Pro را دریافت "
 "کنید."
 
-#: StatusEditUI.php:605
+#: StatusEditUI.php:594
 msgid "Control which roles can assign a status"
 msgstr "کنترل کنید که کدام نقش‌ها می‌توانند یک وضعیت را اختصاص دهند"
 
-#: StatusEditUI.php:608
+#: StatusEditUI.php:597
 msgid "Control which roles can edit or delete posts per-status"
 msgstr ""
 "کنترل کنید که کدام نقش‌ها می‌توانند پست‌ها را بر اساس وضعیت ویرایش یا حذف "
 "کنند"
 
-#: StatusEditUI.php:611
+#: StatusEditUI.php:600
 msgid "Set capabilities separately for each post type"
 msgstr "قابلیت‌ها را به‌طور جداگانه برای هر نوع پست تنظیم کنید"
 
-#: StatusEditUI.php:614
+#: StatusEditUI.php:603
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "جدول چک باکس کاربرپسند برای اختصاص قابلیت‌ها"
 
-#: StatusEditUI.php:623
+#: StatusEditUI.php:612
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "PublishPress Statuses Pro را دریافت کنید"
 
-#: StatusEditUI.php:628
+#: StatusEditUI.php:617
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "بیشتر بدانید"
 
-#: StatusEditUI.php:636
+#: StatusEditUI.php:625
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1061,28 +1054,28 @@ msgstr ""
 "دسترسی به پست برای این وضعیت تا زمانی که الزامات قابلیت‌های خاص وضعیت فعال "
 "نشود، قابل تنظیم نیست."
 
-#: StatusEditUI.php:642
+#: StatusEditUI.php:631
 msgid "Status Capabilities"
 msgstr "قابلیت‌های وضعیت"
 
-#: StatusEditUI.php:648
+#: StatusEditUI.php:637
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr "نیاز به قابلیت‌های خاص وضعیت برای ویرایش و حذف پست"
 
-#: StatusEditUI.php:666
+#: StatusEditUI.php:655
 msgid "Status Label"
 msgstr "برچسب وضعیت"
 
-#: StatusEditUI.php:679
+#: StatusEditUI.php:668
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "نام برای شناسایی وضعیت استفاده می‌شود. (حداکثر: 20 کاراکتر)"
 
-#: StatusEditUI.php:689
+#: StatusEditUI.php:678
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "توضیحات"
 
-#: StatusEditUI.php:701
+#: StatusEditUI.php:690
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1090,11 +1083,11 @@ msgstr ""
 "توضیحات عمدتاً برای استفاده اداری است، تا به شما زمینه‌ای درباره استفاده از "
 "وضعیت سفارشی بدهد."
 
-#: StatusEditUI.php:714
+#: StatusEditUI.php:703
 msgid "Save As Label"
 msgstr "ذخیره به عنوان برچسب"
 
-#: StatusEditUI.php:722
+#: StatusEditUI.php:711
 msgid "Submit Button Label"
 msgstr "برچسب دکمه ارسال"
 
@@ -1125,7 +1118,7 @@ msgid "Add Status"
 msgstr "اضافه کردن وضعیت"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1379
+#: StatusesUI.php:1351
 msgid "PublishPress Statuses Settings"
 msgstr "تنظیمات PublishPress Statuses"
 
@@ -1141,22 +1134,22 @@ msgstr "وضعیت‌های پست"
 msgid "Visibility Statuses"
 msgstr "وضعیت‌های نمایش"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:214
 msgid "Post status created. Select a tab for further configuration."
 msgstr "وضعیت پست ایجاد شد. یک زبانه برای پیکربندی بیشتر انتخاب کنید."
 
+#: StatusesUI.php:216
 #: StatusesUI.php:221
-#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "وضعیت پست %1$s به‌روزرسانی شد. %2$s"
 
-#: StatusesUI.php:222
+#: StatusesUI.php:217
 msgid "Settings updated"
 msgstr "تنظیمات به‌روزرسانی شد"
 
-#: StatusesUI.php:223
+#: StatusesUI.php:218
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1164,120 +1157,120 @@ msgstr ""
 "به نظر می‌رسد که این وضعیت پست وجود ندارد. آیا یک افزونه یا تنظیم مورد نیاز "
 "غیرفعال شده است؟"
 
-#: StatusesUI.php:224
+#: StatusesUI.php:219
 msgid "Default post status has been changed."
 msgstr "وضعیت پیش‌فرض پست تغییر کرده است."
 
-#: StatusesUI.php:227
+#: StatusesUI.php:222
 msgid "Post status deleted."
 msgstr "وضعیت پست حذف شد."
 
-#: StatusesUI.php:228
-#: StatusHandler.php:828
+#: StatusesUI.php:223
+#: StatusHandler.php:711
 msgid "Status order updated."
 msgstr "ترتیب وضعیت به‌روزرسانی شد."
 
-#: StatusesUI.php:243
+#: StatusesUI.php:238
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr "ترتیب به‌طور پیش‌فرض: دکمه‌ی انتشار به وضعیت بعدی در گردش کار پیش‌فرض است"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:239
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr "عبور به‌طور پیش‌فرض: دکمه‌ی انتشار به حداکثر وضعیت موجود پیش‌فرض است"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:240
 msgid "No workflow guidance"
 msgstr "راهنمایی گردش کار وجود ندارد"
 
-#: StatusesUI.php:249
+#: StatusesUI.php:244
 msgid "Automatic Detection"
 msgstr "تشخیص خودکار"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:245
 msgid "Using Classic Editor"
 msgstr "استفاده از ویرایشگر کلاسیک"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:246
 msgid "Using Gutenberg Editor"
 msgstr "استفاده از ویرایشگر گوتنبرگ"
 
-#: StatusesUI.php:255
+#: StatusesUI.php:250
 msgid "For all plugin statuses"
 msgstr "برای تمام وضعیت‌های پلاگین"
 
-#: StatusesUI.php:256
+#: StatusesUI.php:251
 msgid "For user-created plugin statuses only"
 msgstr "فقط برای وضعیت‌های ایجاد شده توسط کاربر"
 
-#: StatusesUI.php:303
+#: StatusesUI.php:298
 msgid "Use on these Post Types:"
 msgstr "استفاده بر روی این نوع‌های پست:"
 
-#: StatusesUI.php:312
+#: StatusesUI.php:307
 msgid "Workflow Guidance:"
 msgstr "راهنمایی جریان کار:"
 
-#: StatusesUI.php:321
+#: StatusesUI.php:316
 msgid "Manual Status Selection:"
 msgstr "انتخاب وضعیت دستی:"
 
-#: StatusesUI.php:330
+#: StatusesUI.php:325
 msgid "New Status Position:"
 msgstr "وضعیت جدید:"
 
-#: StatusesUI.php:340
+#: StatusesUI.php:335
 msgid "Custom Visibility:"
 msgstr "نمایش سفارشی:"
 
-#: StatusesUI.php:350
+#: StatusesUI.php:345
 msgid "Default Visibility Status:"
 msgstr "وضعیت نمایش پیش‌فرض:"
 
-#: StatusesUI.php:360
+#: StatusesUI.php:355
 msgid "Custom Visibility Editing:"
 msgstr "ویرایش نمایش سفارشی:"
 
-#: StatusesUI.php:372
+#: StatusesUI.php:367
 msgid "Pending Review Status:"
 msgstr "وضعیت در انتظار بررسی:"
 
-#: StatusesUI.php:382
+#: StatusesUI.php:377
 msgid "Planner Integration:"
 msgstr "یکپارچه‌سازی برنامه‌ریز:"
 
-#: StatusesUI.php:393
+#: StatusesUI.php:388
 msgid "Permissions Integration:"
 msgstr "یکپارچه‌سازی مجوزها:"
 
-#: StatusesUI.php:403
+#: StatusesUI.php:398
 msgid "Gutenberg / Classic Editor:"
 msgstr "گوتنبرگ / ویرایشگر کلاسیک:"
 
-#: StatusesUI.php:412
+#: StatusesUI.php:407
 msgid "Status Label Customization:"
 msgstr "سفارشی‌سازی برچسب وضعیت:"
 
-#: StatusesUI.php:427
+#: StatusesUI.php:422
 msgid "Import Operation:"
 msgstr "عملیات واردات:"
 
-#: StatusesUI.php:438
+#: StatusesUI.php:433
 msgid "Backup / Restore:"
 msgstr "پشتیبان‌گیری / بازیابی:"
 
-#: StatusesUI.php:468
+#: StatusesUI.php:463
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "نقش مکمل ویرایشگر وضعیت‌های سفارشی را پوشش می‌دهد"
 
-#: StatusesUI.php:493
+#: StatusesUI.php:488
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "وضعیت‌های سفارشی را در پنجره‌ی بازشدن \"افزودن جدید\" در تقویم شامل کنید"
 
-#: StatusesUI.php:518
+#: StatusesUI.php:513
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr "مخفی کردن منوی انتخاب وضعیت از غیرمدیران در ویرایشگر گوتنبرگ"
 
-#: StatusesUI.php:618
+#: StatusesUI.php:613
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1285,7 +1278,7 @@ msgstr ""
 "زیر وضعیت‌ها را در منوی کشویی پنهان کنید مگر اینکه پست به وضعیت والد یا "
 "خواهر تنظیم شده باشد"
 
-#: StatusesUI.php:624
+#: StatusesUI.php:619
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1293,19 +1286,19 @@ msgstr ""
 "زیر وضعیت‌ها ممکن است در زیر هر وضعیت سطح بالا تو در تو شوند. آنها به عنوان "
 "شاخه‌هایی در جریان اصلی یا در یک جریان جایگزین عمل می‌کنند."
 
-#: StatusesUI.php:661
+#: StatusesUI.php:656
 msgid "Add new statuses to Main Workflow by default"
 msgstr "به‌طور پیش‌فرض وضعیت‌های جدید را به جریان اصلی کار اضافه کنید"
 
-#: StatusesUI.php:680
+#: StatusesUI.php:675
 msgid "Available to all users"
 msgstr "برای تمام کاربران در دسترس است"
 
-#: StatusesUI.php:681
+#: StatusesUI.php:676
 msgid "Available to specified roles only"
 msgstr "فقط برای نقش‌های مشخص در دسترس است"
 
-#: StatusesUI.php:687
+#: StatusesUI.php:682
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1315,7 +1308,7 @@ msgstr ""
 "نقش آنها اجازه دهد. با تنظیم فعلی، همان کنترل برای وضعیت انتظار بررسی اعمال "
 "می‌شود."
 
-#: StatusesUI.php:689
+#: StatusesUI.php:684
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1325,7 +1318,7 @@ msgstr ""
 "نقش آنها اجازه دهد. با تنظیم فعلی، این محدودیت‌ها برای وضعیت انتظار بررسی "
 "اعمال نخواهند شد."
 
-#: StatusesUI.php:698
+#: StatusesUI.php:693
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
@@ -1333,7 +1326,7 @@ msgstr ""
 "مشاهده یا تنظیم نقش‌ها در %1$s وضعیت‌ها > وضعیت‌ها > در حال بررسی > نقش‌ها "
 "%2$s"
 
-#: StatusesUI.php:733
+#: StatusesUI.php:728
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1341,7 +1334,7 @@ msgstr ""
 "اگر وضعیت‌های سفارشی در ویرایشگر پست به درستی بارگذاری نشوند، از تشخیص "
 "نادرست ویرایشگر با مشخص کردن آن در اینجا جلوگیری کنید."
 
-#: StatusesUI.php:765
+#: StatusesUI.php:760
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1351,7 +1344,7 @@ msgstr ""
 "ویژگی‌های وضعیت سفارشی کنند. اگر یک ورودی غیر پیش‌فرض ذخیره شود، هر رشته "
 "فایل زبانی را نادیده خواهد گرفت."
 
-#: StatusesUI.php:808
+#: StatusesUI.php:803
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1361,15 +1354,15 @@ msgstr ""
 "غیرفعال شده زیرا add_post_type_support('%1$s', '%2$s') در یک فایل بارگذاری "
 "شده گنجانده شده است."
 
-#: StatusesUI.php:817
+#: StatusesUI.php:812
 msgid "Note: Post types can also be specified for each individual status."
 msgstr "توجه: نوع‌های نوشته همچنین می‌توانند برای هر وضعیت فردی مشخص شوند."
 
-#: StatusesUI.php:842
+#: StatusesUI.php:837
 msgid "Enable custom Visibility Statuses"
 msgstr "فعال‌سازی وضعیت‌های نمایشی سفارشی"
 
-#: StatusesUI.php:867
+#: StatusesUI.php:862
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
@@ -1377,41 +1370,41 @@ msgstr ""
 "پست‌ها با قابلیت Visibility سفارشی همچنین به قابلیت‌های خاص وضعیت برای "
 "ویرایش نیاز دارند"
 
-#: StatusesUI.php:914
+#: StatusesUI.php:909
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "نمایش پیش‌فرض برای %s"
 
-#: StatusesUI.php:936
+#: StatusesUI.php:931
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "قفل کردن نمایش پیش‌فرض برای %s"
 
-#: StatusesUI.php:938
+#: StatusesUI.php:933
 msgid "lock"
 msgstr "قفل"
 
-#: StatusesUI.php:965
+#: StatusesUI.php:960
 msgid "Locking also prevents posts from being unpublished"
 msgstr "قفل کردن همچنین از انتشار مجدد پست‌ها جلوگیری می‌کند"
 
-#: StatusesUI.php:975
+#: StatusesUI.php:970
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "این تنظیم برای %1$s مدیران %2$s اعمال نمی‌شود."
 
-#: StatusesUI.php:976
+#: StatusesUI.php:971
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr "شما می‌توانید یک %1$s قابلیت نقش %2$s برای دور زدن این قفل اختصاص دهید."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:975
 msgid "This setting does not apply to Administrators."
 msgstr "این تنظیم برای مدیران اعمال نمی‌شود."
 
-#: StatusesUI.php:985
+#: StatusesUI.php:980
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1420,32 +1413,32 @@ msgstr ""
 "اگر این تنظیم غیر فعال باشد، قفل فقط از انتخاب وضعیت دیداری متفاوت جلوگیری "
 "می‌کند. %1$s %2$s به مستندات مراجعه کنید%3$s."
 
-#: StatusesUI.php:1004
+#: StatusesUI.php:999
 msgid "Import Operation"
 msgstr "عملیات واردات"
 
-#: StatusesUI.php:1009
-#: StatusesUI.php:1071
+#: StatusesUI.php:1004
+#: StatusesUI.php:1066
 msgid "Select..."
 msgstr "انتخاب کنید..."
 
-#: StatusesUI.php:1012
+#: StatusesUI.php:1007
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr ""
 "وارد کردن برنامه‌ریز را دوباره اجرا کنید (با ویژگی‌های کنترل وضعیت، "
 "ترتیب‌دهی)"
 
-#: StatusesUI.php:1013
+#: StatusesUI.php:1008
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr ""
 "وارد کردن برنامه‌ریز را دوباره اجرا کنید (تنظیمات کنترل وضعیت را نادیده "
 "بگیرید)"
 
-#: StatusesUI.php:1015
+#: StatusesUI.php:1010
 msgid "Re-run Planner import"
 msgstr "وارد کردن برنامه‌ریز را دوباره اجرا کنید"
 
-#: StatusesUI.php:1021
+#: StatusesUI.php:1016
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1455,100 +1448,88 @@ msgstr ""
 "می‌شود. گزینه‌ای را در بالا انتخاب کنید تا واردات را دوباره اجرا کنید و به "
 "موقعیت وضعیت تعریف‌شده توسط Planner اولویت دهید."
 
-#: StatusesUI.php:1066
+#: StatusesUI.php:1061
 msgid "Backup / Restore"
 msgstr "پشتیبان‌گیری / بازیابی"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1068
 msgid "Back up current colors, icons, labels and post types"
 msgstr "پشتیبان‌گیری از رنگ‌ها، آیکون‌ها، برچسب‌ها و نوع‌های نوشته فعلی"
 
-#: StatusesUI.php:1078
+#: StatusesUI.php:1073
 msgid "Restore backup of status colors"
 msgstr "بازیابی پشتیبان رنگ‌های وضعیت"
 
-#: StatusesUI.php:1082
+#: StatusesUI.php:1077
 msgid "Restore backup of status icons"
 msgstr "بازیابی پشتیبان آیکون‌های وضعیت"
 
-#: StatusesUI.php:1086
+#: StatusesUI.php:1081
 msgid "Restore backup of status labels"
 msgstr "بازیابی پشتیبان برچسب‌های وضعیت"
 
-#: StatusesUI.php:1090
+#: StatusesUI.php:1085
 msgid "Restore backup of status post types"
 msgstr "پشتیبان گیری از نوع پست وضعیت را بازیابی کنید"
 
-#: StatusesUI.php:1096
+#: StatusesUI.php:1091
 msgid "Restore auto-backup of status colors"
 msgstr "پشتیبان گیری خودکار از رنگ‌های وضعیت را بازیابی کنید"
 
-#: StatusesUI.php:1100
+#: StatusesUI.php:1095
 msgid "Restore auto-backup of status icons"
 msgstr "پشتیبان گیری خودکار از آیکون‌های وضعیت را بازیابی کنید"
 
-#: StatusesUI.php:1104
+#: StatusesUI.php:1099
 msgid "Restore auto-backup of status labels"
 msgstr "پشتیبان گیری خودکار از برچسب‌های وضعیت را بازیابی کنید"
 
-#: StatusesUI.php:1108
+#: StatusesUI.php:1103
 msgid "Restore auto-backup of status post types"
 msgstr "پشتیبان گیری خودکار از نوع پست وضعیت را بازیابی کنید"
 
-#: StatusesUI.php:1115
+#: StatusesUI.php:1110
 msgid "Use default status colors"
 msgstr "از رنگ‌های وضعیت پیش‌فرض استفاده کنید"
 
-#: StatusesUI.php:1119
+#: StatusesUI.php:1114
 msgid "Use default status icons"
 msgstr "از آیکون‌های وضعیت پیش‌فرض استفاده کنید"
 
-#: StatusesUI.php:1123
+#: StatusesUI.php:1118
 msgid "Use default status labels"
 msgstr "از برچسب‌های وضعیت پیش‌فرض استفاده کنید"
 
-#: StatusesUI.php:1127
+#: StatusesUI.php:1122
 msgid "Use default status post types"
 msgstr "از نوع پست وضعیت پیش‌فرض استفاده کنید"
 
-#: StatusesUI.php:1131
+#: StatusesUI.php:1126
 msgid "Use Planner plugin's default status colors"
 msgstr "از رنگ‌های وضعیت پیش‌فرض افزونه Planner استفاده کنید"
 
-#: StatusesUI.php:1135
+#: StatusesUI.php:1130
 msgid "Use Planner plugin's default status icons"
 msgstr "از آیکون‌های وضعیت پیش‌فرض افزونه Planner استفاده کنید"
 
-#: StatusesUI.php:1174
+#: StatusesUI.php:1169
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "ویرایش وضعیت: %s"
 
-#: StatusesUI.php:1177
+#: StatusesUI.php:1172
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "ویرایش %1$s: %2$s"
 
-#: StatusesUI.php:1197
-#. translators: %s is the status name
-#, php-format
-msgid "Edit Status Labels: %s"
-msgstr "ویرایش برچسب‌های وضعیت: %s"
-
-#: StatusesUI.php:1200
-#. translators: %s is the status name
-#, php-format
-msgid "Edit %1$s Labels: %2$s"
-msgstr "ویرایش برچسب‌های %1$s: %2$s"
-
-#: StatusesUI.php:1237
-#: StatusesUI.php:1365
+#: StatusesUI.php:1209
+#: StatusesUI.php:1337
 msgid "Add New Pre-Publication Status"
 msgstr "وضعیت جدید پیش‌انتشار را اضافه کنید"
 
-#: StatusesUI.php:1253
+#: StatusesUI.php:1225
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1558,34 +1539,34 @@ msgstr ""
 "برای وضعیت‌های دیداری سفارشی، %1$sبه PublishPress Statuses Pro%2$s ارتقا "
 "دهید."
 
-#: StatusesUI.php:1267
+#: StatusesUI.php:1239
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
 msgstr "توجه: وضعیت‌های دیداری سفارشی %1$sغیرفعال هستند%2$s."
 
-#: StatusesUI.php:1290
+#: StatusesUI.php:1262
 msgid "Pre-Publication"
 msgstr "پیش‌انتشار"
 
-#: StatusesUI.php:1298
-#: StatusesUI.php:1404
+#: StatusesUI.php:1270
+#: StatusesUI.php:1376
 msgid "Visibility"
 msgstr "دیداری"
 
-#: StatusesUI.php:1309
+#: StatusesUI.php:1281
 msgid "Revision"
 msgstr "بازنگری"
 
-#: StatusesUI.php:1365
+#: StatusesUI.php:1337
 msgid "Add New Visibility Status"
 msgstr "وضعیت جدید نمایان‌گری را اضافه کنید"
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid "This status can be assigned to customize post privacy."
 msgstr "این وضعیت می‌تواند برای سفارشی‌سازی حریم خصوصی پست اختصاص داده شود."
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1593,23 +1574,23 @@ msgstr ""
 "این وضعیت می‌تواند به یک پست منتشرنشده با استفاده از منوی کشویی وضعیت پست "
 "اختصاص یابد."
 
-#: StatusesUI.php:1400
+#: StatusesUI.php:1372
 msgid "Settings sections"
 msgstr "بخش‌های تنظیمات"
 
-#: StatusesUI.php:1405
+#: StatusesUI.php:1377
 msgid "Integration"
 msgstr "یکپارچگی"
 
-#: StatusesUI.php:1406
+#: StatusesUI.php:1378
 msgid "Editor"
 msgstr "ویرایشگر"
 
-#: StatusesUI.php:1407
+#: StatusesUI.php:1379
 msgid "Advanced"
 msgstr "پیشرفته"
 
-#: StatusesUI.php:1408
+#: StatusesUI.php:1380
 msgid "License"
 msgstr "مجوز"
 
@@ -1619,7 +1600,6 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "متأسفانه، شما اجازه ویرایش وضعیت‌های سفارشی را ندارید."
 
 #: StatusHandler.php:58
-#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "لطفاً یک نام برای وضعیت وارد کنید"
 
@@ -1628,12 +1608,10 @@ msgid "Please enter a slug for the status"
 msgstr "لطفاً یک اسلاگ برای وضعیت وارد کنید"
 
 #: StatusHandler.php:69
-#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "لطفاً یک نام معتبر و غیر عددی برای وضعیت وارد کنید."
 
 #: StatusHandler.php:86
-#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr ""
 "نام وضعیت نمی‌تواند بیشتر از 20 کاراکتر باشد. لطفاً نام کوتاه‌تری را امتحان "
@@ -1654,53 +1632,52 @@ msgid "Could not add status: "
 msgstr "نمی‌توان وضعیت را اضافه کرد: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:752
+#: StatusHandler.php:635
 msgid "Status does not exist."
 msgstr "وضعیت وجود ندارد."
 
 #: StatusHandler.php:189
-#: StatusHandler.php:747
+#: StatusHandler.php:630
 msgid "Could not delete the status: "
 msgstr "نمی‌توان وضعیت را حذف کرد: "
 
 #: StatusHandler.php:213
-#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "وضعیت پست وجود ندارد."
 
-#: StatusHandler.php:339
+#: StatusHandler.php:322
 msgid "Error updating post status."
 msgstr "خطا در به‌روزرسانی وضعیت پست."
 
-#: StatusHandler.php:490
-msgid "Error updating post status labels."
-msgstr "خطا در به‌روزرسانی برچسب‌های وضعیت پست."
+#: StatusHandler.php:356
+msgid "Enter a non-numeric status name of up to 20 characters."
+msgstr "یک نام وضعیت غیرعددی حداکثر ۲۰ کاراکتر وارد کنید."
 
-#: StatusHandler.php:565
+#: StatusHandler.php:438
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr "متادیتای وضعیت نمی‌تواند تأیید شود. قبل از تلاش مجدد بخوانید."
 
-#: StatusHandler.php:669
+#: StatusHandler.php:552
 msgid "Cannot reassign to the status you want to delete"
 msgstr "نمی‌توان به وضعیت مورد نظر شما که می‌خواهید حذف کنید، مجدداً اختصاص داد"
 
-#: StatusHandler.php:719
+#: StatusHandler.php:602
 msgid "Restricted status "
 msgstr "وضعیت محدود شده "
 
-#: StatusHandler.php:749
+#: StatusHandler.php:632
 msgid "Status deleted"
 msgstr "وضعیت حذف شد"
 
-#: StatusHandler.php:774
+#: StatusHandler.php:657
 msgid "Status positions were not sent."
 msgstr "وضعیت‌ها ارسال نشدند."
 
-#: StatusHandler.php:1074
+#: StatusHandler.php:957
 msgid "Post reassignment could not be confirmed."
 msgstr "تخصیص مجدد پست نمی‌تواند تأیید شود."
 
-#: StatusHandler.php:1080
+#: StatusHandler.php:963
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr ""
 "پست‌ها هنوز از این وضعیت استفاده می‌کنند. وضعیت فعلی را قبل از تلاش مجدد "
@@ -1902,68 +1879,63 @@ msgstr "هسته"
 msgid "Default"
 msgstr "پیش‌فرض"
 
-#: StatusListTable.php:978
-#, php-format
-msgid "Edit labels for %s"
-msgstr "ویرایش برچسب‌ها برای %s"
-
-#: StatusListTable.php:985
+#: StatusListTable.php:969
 msgid "Disable"
 msgstr "غیرفعال کردن"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:970
 #, php-format
 msgid "Disable %s"
 msgstr "غیرفعال کردن %s"
 
-#: StatusListTable.php:993
+#: StatusListTable.php:977
 msgid "Enable"
 msgstr "فعال کردن"
 
-#: StatusListTable.php:994
+#: StatusListTable.php:978
 #, php-format
 msgid "Enable %s"
 msgstr "فعال کردن %s"
 
-#: StatusListTable.php:1001
+#: StatusListTable.php:985
 msgid "Delete"
 msgstr "حذف"
 
-#: StatusListTable.php:1002
+#: StatusListTable.php:986
 #, php-format
 msgid "Delete %s"
 msgstr "حذف %s"
 
-#: StatusListTable.php:1078
+#: StatusListTable.php:1062
 #, php-format
 msgid "Edit description for %s"
 msgstr "ویرایش توضیحات برای %s"
 
-#: StatusListTable.php:1107
+#: StatusListTable.php:1091
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "انتقال %s به بالا"
 
-#: StatusListTable.php:1109
+#: StatusListTable.php:1093
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "انتقال %s به پایین"
 
-#: StatusListTable.php:1111
+#: StatusListTable.php:1095
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "ساخت %s به عنوان زیر وضعیت وضعیت بالا"
 
-#: StatusListTable.php:1113
+#: StatusListTable.php:1097
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "انتقال %s خارج از وضعیت والد آن"
 
-#: StatusListTable.php:1137
+#: StatusListTable.php:1121
 msgid "More information"
 msgstr "اطلاعات بیشتر"
 
@@ -1971,7 +1943,7 @@ msgstr "اطلاعات بیشتر"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "لطفاً از صفحه وضعیت‌های PublishPress برای مدیریت وضعیت‌ها استفاده کنید."
 
-#: PublishPress_Statuses.php:923
+#: PublishPress_Statuses.php:924
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "پITCH"

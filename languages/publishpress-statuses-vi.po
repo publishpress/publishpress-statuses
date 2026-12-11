@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-01T04:42:50+00:00\n"
-"PO-Revision-Date: 2026-11-19 19:38+0000\n"
+"PO-Revision-Date: 2026-12-11 00:04+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-statuses\n"
 "Language: vi\n"
@@ -48,9 +48,8 @@ msgstr "https://publishpress.com/"
 #: Admin.php:22
 #: Admin.php:527
 #: Admin.php:528
-#: PublishPress_Statuses.php:507
 #: PublishPress_Statuses.php:508
-#: StatusEditUI.php:104
+#: PublishPress_Statuses.php:509
 #: StatusesUI.php:94
 msgid "Statuses"
 msgstr "Trạng thái"
@@ -186,22 +185,22 @@ msgstr "%s không phải là trạng thái con."
 
 #: Admin.php:538
 #: Admin.php:539
-#: StatusesUI.php:1238
+#: StatusesUI.php:1210
 msgid "Add New"
 msgstr "Thêm mới"
 
 #: Admin.php:625
-#: PublishPress_Statuses.php:968
+#: PublishPress_Statuses.php:969
 msgid "Approve"
 msgstr "Chấp nhận"
 
 #: Admin.php:627
-#: PublishPress_Statuses.php:938
+#: PublishPress_Statuses.php:939
 msgid "Assign"
 msgstr "Gán"
 
 #: Admin.php:629
-#: PublishPress_Statuses.php:953
+#: PublishPress_Statuses.php:954
 msgid "Mark In Progress"
 msgstr "Đánh dấu Đang tiến hành"
 
@@ -254,7 +253,7 @@ msgstr "Nếu bạn cần giúp đỡ hoặc có yêu cầu tính năng mới, h
 #: publishpress-module/ModuleAdminUI_Base.php:118
 #: publishpress-module/ModuleAdminUI_Base.php:120
 #: publishpress-module/ModuleAdminUI_Base.php:127
-#: StatusesUI.php:988
+#: StatusesUI.php:983
 #: StatusListTable.php:226
 #: StatusListTable.php:231
 #: StatusListTable.php:248
@@ -496,12 +495,12 @@ msgid "Pending Review: available to specified roles only"
 msgstr "Đang chờ xem xét: chỉ có sẵn cho các vai trò được chỉ định"
 
 #: Mcp/Settings.php:29
-#: StatusesUI.php:717, fuzzy
+#: StatusesUI.php:712, fuzzy
 msgid "Gutenberg / Classic Editor"
 msgstr "Gutenberg / Classic Editor"
 
 #: Mcp/Settings.php:30
-#: StatusesUI.php:749
+#: StatusesUI.php:744
 msgid "Status Label Customization"
 msgstr "Tùy chỉnh nhãn trạng thái"
 
@@ -622,7 +621,7 @@ msgid "Save Draft"
 msgstr "Lưu nháp"
 
 #: PostEditGutenbergStatuses.php:162
-#: StatusesUI.php:1403
+#: StatusesUI.php:1375
 msgid "Workflow"
 msgstr "Quy trình làm việc"
 
@@ -708,7 +707,7 @@ msgstr ""
 "Để sử dụng PublishPress Statuses, vui lòng nâng cấp PublishPress "
 "Capabilities Pro lên phiên bản %s hoặc cao hơn."
 
-#: PublishPress_Statuses.php:469
+#: PublishPress_Statuses.php:470
 msgid ""
 "Can bypass normal status progression. User can publish immediately or move "
 "post to the furthest possible status."
@@ -716,163 +715,163 @@ msgstr ""
 "Có thể bỏ qua tiến trình trạng thái bình thường. Người dùng có thể xuất bản "
 "ngay lập tức hoặc chuyển bài viết đến trạng thái xa nhất có thể."
 
-#: PublishPress_Statuses.php:470
+#: PublishPress_Statuses.php:471
 msgid "Manage Statuses plugin settings."
 msgstr "Quản lý cài đặt plugin Trạng thái."
 
-#: PublishPress_Statuses.php:475
+#: PublishPress_Statuses.php:476
 msgid "Can unpublish posts even if Visibility Status is locked."
 msgstr "Có thể hủy xuất bản bài viết ngay cả khi Trạng thái Hiển thị đã bị khóa."
 
-#: PublishPress_Statuses.php:508
+#: PublishPress_Statuses.php:509
 msgid "Status"
 msgstr "Trạng thái"
 
-#: PublishPress_Statuses.php:523
+#: PublishPress_Statuses.php:524
 msgid "Core Post Statuses"
 msgstr "Các Trạng thái Bài viết Cơ bản"
 
-#: PublishPress_Statuses.php:781
+#: PublishPress_Statuses.php:782
 msgid "New post, not yet submitted."
 msgstr "Bài viết mới, chưa được gửi."
 
-#: PublishPress_Statuses.php:803
+#: PublishPress_Statuses.php:804
 msgid "Post is awaiting review."
 msgstr "Bài viết đang chờ xem xét."
 
-#: PublishPress_Statuses.php:823
+#: PublishPress_Statuses.php:824
 msgid "Post is scheduled for publication."
 msgstr "Bài viết đã được lên lịch xuất bản."
 
-#: PublishPress_Statuses.php:842
+#: PublishPress_Statuses.php:843
 msgid "Post is published, publicly visible."
 msgstr "Bài viết đã được xuất bản, công khai."
 
-#: PublishPress_Statuses.php:861
+#: PublishPress_Statuses.php:862
 msgid "Post is published with private visibility."
 msgstr "Bài viết đã được xuất bản với chế độ hiển thị riêng tư."
 
-#: PublishPress_Statuses.php:921
+#: PublishPress_Statuses.php:922
 msgid "Pitch"
 msgstr "Đề xuất"
 
-#: PublishPress_Statuses.php:924
+#: PublishPress_Statuses.php:925
 msgid "Idea proposed; waiting for acceptance."
 msgstr "Ý tưởng được đề xuất; đang chờ chấp thuận."
 
-#: PublishPress_Statuses.php:936
+#: PublishPress_Statuses.php:937
 msgid "Assigned"
 msgstr "Đã phân công"
 
-#: PublishPress_Statuses.php:939
+#: PublishPress_Statuses.php:940
 msgid "Post idea assigned to writer."
 msgstr "Ý tưởng bài viết đã được phân công cho người viết."
 
-#: PublishPress_Statuses.php:951
+#: PublishPress_Statuses.php:952
 msgid "In Progress"
 msgstr "Đang tiến hành"
 
-#: PublishPress_Statuses.php:954
+#: PublishPress_Statuses.php:955
 msgid "Writer is working on the post."
 msgstr "Người viết đang làm việc trên bài viết."
 
-#: PublishPress_Statuses.php:966
+#: PublishPress_Statuses.php:967
 msgid "Approved"
 msgstr "Đã được phê duyệt"
 
-#: PublishPress_Statuses.php:969
+#: PublishPress_Statuses.php:970
 msgid "Post has been approved for publication."
 msgstr "Bài viết đã được phê duyệt để xuất bản."
 
-#: PublishPress_Statuses.php:981
+#: PublishPress_Statuses.php:982
 msgid "Needs Work"
 msgstr "Cần sửa đổi"
 
-#: PublishPress_Statuses.php:983
+#: PublishPress_Statuses.php:984
 msgid "Set to Needs Work"
 msgstr "Đặt thành Cần sửa đổi"
 
-#: PublishPress_Statuses.php:984
+#: PublishPress_Statuses.php:985
 msgid "Post needs work before further review."
 msgstr "Bài viết cần sửa đổi trước khi xem xét thêm."
 
-#: PublishPress_Statuses.php:996
+#: PublishPress_Statuses.php:997
 msgid "Rejected"
 msgstr "Bị từ chối"
 
-#: PublishPress_Statuses.php:998
+#: PublishPress_Statuses.php:999
 msgid "Reject"
 msgstr "Từ chối"
 
-#: PublishPress_Statuses.php:999
+#: PublishPress_Statuses.php:1000
 msgid "Post has been rejected."
 msgstr "Bài viết đã bị từ chối."
 
-#: PublishPress_Statuses.php:1033
+#: PublishPress_Statuses.php:1034
 msgid "Alternate Pre-Publication Workflow:"
 msgstr "Quy trình trước khi xuất bản thay thế:"
 
-#: PublishPress_Statuses.php:1128
+#: PublishPress_Statuses.php:1129
 msgid "Disabled Statuses:"
 msgstr "Trạng thái đã bị vô hiệu hóa:"
 
-#: PublishPress_Statuses.php:1144
+#: PublishPress_Statuses.php:1145
 msgid "Deferred"
 msgstr "Tạm hoãn"
 
-#: PublishPress_Statuses.php:1146
+#: PublishPress_Statuses.php:1147
 msgid "Defer"
 msgstr "Tạm hoãn"
 
-#: PublishPress_Statuses.php:1147
+#: PublishPress_Statuses.php:1148
 msgid "Post has been deferred for future consideration."
 msgstr "Bài viết đã được tạm hoãn để xem xét trong tương lai."
 
-#: PublishPress_Statuses.php:1159
+#: PublishPress_Statuses.php:1160
 msgid "Committee"
 msgstr "Ủy ban"
 
-#: PublishPress_Statuses.php:1161
+#: PublishPress_Statuses.php:1162
 msgid "Refer to Committee"
 msgstr "Chuyển đến Ủy ban"
 
-#: PublishPress_Statuses.php:1162
+#: PublishPress_Statuses.php:1163
 msgid "Post has been referred to committee."
 msgstr "Bài viết đã được chuyển đến ủy ban."
 
-#: PublishPress_Statuses.php:1175
+#: PublishPress_Statuses.php:1176
 msgid "Committee Review"
 msgstr "Đánh giá của Ủy ban"
 
-#: PublishPress_Statuses.php:1177
+#: PublishPress_Statuses.php:1178
 msgid "Set to Committee Review"
 msgstr "Đặt thành Đánh giá của Ủy ban"
 
-#: PublishPress_Statuses.php:1178
+#: PublishPress_Statuses.php:1179
 msgid "Committee is reviewing the post."
 msgstr "Ủy ban đang xem xét bài viết."
 
-#: PublishPress_Statuses.php:1191
+#: PublishPress_Statuses.php:1192
 msgid "Committee Progress"
 msgstr "Tiến độ của Ủy ban"
 
-#: PublishPress_Statuses.php:1193
+#: PublishPress_Statuses.php:1194
 msgid "Set to Committee Progress"
 msgstr "Đặt thành Tiến độ của Ủy ban"
 
-#: PublishPress_Statuses.php:1194
+#: PublishPress_Statuses.php:1195
 msgid "Committee is editing the post."
 msgstr "Ủy ban đang chỉnh sửa bài viết."
 
-#: PublishPress_Statuses.php:1207
+#: PublishPress_Statuses.php:1208
 msgid "Committee Approved"
 msgstr "Ủy ban đã phê duyệt"
 
-#: PublishPress_Statuses.php:1209
+#: PublishPress_Statuses.php:1210
 msgid "Set Committee Approval"
 msgstr "Đặt phê duyệt của Ủy ban"
 
-#: PublishPress_Statuses.php:1210
+#: PublishPress_Statuses.php:1211
 msgid "Committee has approved the post."
 msgstr "Ủy ban đã phê duyệt bài viết."
 
@@ -885,8 +884,8 @@ msgstr ""
 "trước khi thử lại."
 
 #: PublishPress_Statuses.php:2758
-#: StatusHandler.php:596
-#: StatusHandler.php:638
+#: StatusHandler.php:479
+#: StatusHandler.php:521
 msgid "Status permissions changed. Some changes may have been saved."
 msgstr "Quyền hạn trạng thái đã thay đổi. Một số thay đổi có thể đã được lưu."
 
@@ -898,37 +897,31 @@ msgstr "Xin lỗi, bạn không được phép thiết lập trạng thái này.
 msgid "Add New Status"
 msgstr "Thêm Trạng Thái Mới"
 
-#: StatusEditUI.php:23
-#: StatusEditUI.php:32
-#: StatusListTable.php:977
+#: StatusEditUI.php:20
 msgid "Labels"
 msgstr "Nhãn"
 
-#: StatusEditUI.php:38
-#: StatusEditUI.php:514
+#: StatusEditUI.php:25
+#: StatusEditUI.php:503
 #: StatusListTable.php:173
 msgid "Post Types"
 msgstr "Loại Bài Đăng"
 
-#: StatusEditUI.php:46
+#: StatusEditUI.php:33
 #: StatusListTable.php:172
 msgid "Roles"
 msgstr "Vai Trò"
 
-#: StatusEditUI.php:101
-msgid "Edit Status Labels"
-msgstr "Chỉnh Sửa Nhãn Trạng Thái"
-
-#: StatusEditUI.php:108
-#: StatusEditUI.php:278
+#: StatusEditUI.php:86
+#: StatusEditUI.php:269
 msgid "Update Status"
 msgstr "Cập Nhật Trạng Thái"
 
-#: StatusEditUI.php:138
+#: StatusEditUI.php:116
 msgid "Post Access"
 msgstr "Quyền Truy Cập Bài Đăng"
 
-#: StatusEditUI.php:231
+#: StatusEditUI.php:220
 msgid ""
 "Enforce type-specific post capabilitities for this status, or share "
 "capabilities with another status."
@@ -936,124 +929,124 @@ msgstr ""
 "Thực thi khả năng bài viết theo loại cụ thể cho trạng thái này, hoặc chia "
 "sẻ khả năng với một trạng thái khác."
 
-#: StatusEditUI.php:307, fuzzy
+#: StatusEditUI.php:298, fuzzy
 msgid "Slug"
 msgstr "Slug"
 
-#: StatusEditUI.php:319
+#: StatusEditUI.php:310
 msgid "The slug is the unique ID for the status."
 msgstr "Slug là ID duy nhất cho trạng thái."
 
-#: StatusEditUI.php:329
+#: StatusEditUI.php:320
 msgid "Color"
 msgstr "Màu Sắc"
 
-#: StatusEditUI.php:341
+#: StatusEditUI.php:332
 msgid "The color is used to identify the status."
 msgstr "Màu sắc được sử dụng để xác định trạng thái."
 
-#: StatusEditUI.php:347
+#: StatusEditUI.php:338
 #: StatusListTable.php:171
 msgid "Icon"
 msgstr "Biểu Tượng"
 
-#: StatusEditUI.php:364
+#: StatusEditUI.php:355
 msgid "Select Icon"
 msgstr "Chọn Biểu Tượng"
 
-#: StatusEditUI.php:370
+#: StatusEditUI.php:361
 msgid "The icon is used to visually represent the status."
 msgstr "Biểu tượng được sử dụng để đại diện trực quan cho trạng thái."
 
-#: StatusEditUI.php:431
+#: StatusEditUI.php:420
 msgid "The plugin action could not be completed. Please try again."
 msgstr "Hành động plugin không thể hoàn thành. Vui lòng thử lại."
 
-#: StatusEditUI.php:438
+#: StatusEditUI.php:427
 msgid "Status Availability"
 msgstr "Tình Trạng Khả Dụng"
 
-#: StatusEditUI.php:441
+#: StatusEditUI.php:430
 msgid "Choose which user roles can assign this status to a post."
 msgstr "Chọn vai trò người dùng có thể gán trạng thái này cho một bài đăng."
 
-#: StatusEditUI.php:474
+#: StatusEditUI.php:463
 msgid "Administrators can always"
 msgstr "Quản trị viên luôn có thể"
 
-#: StatusEditUI.php:475
+#: StatusEditUI.php:464
 msgid "assign this status."
 msgstr "gán trạng thái này."
 
-#: StatusEditUI.php:481
+#: StatusEditUI.php:470
 msgid "Roles with the"
 msgstr "Vai trò có"
 
-#: StatusEditUI.php:484
-#: StatusEditUI.php:486
-#: StatusEditUI.php:489
+#: StatusEditUI.php:473
+#: StatusEditUI.php:475
+#: StatusEditUI.php:478
 msgid "pp_moderate_any capability"
 msgstr "khả năng pp_moderate_any"
 
-#: StatusEditUI.php:491
+#: StatusEditUI.php:480
 msgid "can always assign this status."
 msgstr "có thể luôn gán trạng thái này."
 
-#: StatusEditUI.php:494
+#: StatusEditUI.php:483
 msgid "Install the PublishPress Capabilities"
 msgstr "Cài đặt PublishPress Capabilities"
 
-#: StatusEditUI.php:495
+#: StatusEditUI.php:484
 msgid "plugin to change this role's access."
 msgstr "plugin để thay đổi quyền truy cập của vai trò này."
 
-#: StatusEditUI.php:517
+#: StatusEditUI.php:506
 msgid "Choose which post types can be set to this status."
 msgstr "Chọn loại bài đăng nào có thể được đặt thành trạng thái này."
 
-#: StatusEditUI.php:546
+#: StatusEditUI.php:535
 msgid "All Post Types"
 msgstr "Tất Cả Các Loại Bài Đăng"
 
-#: StatusEditUI.php:596
+#: StatusEditUI.php:585
 msgid "Upgrade to choose who can manage posts in each status"
 msgstr "Nâng cấp để chọn ai có thể quản lý bài đăng trong từng trạng thái"
 
-#: StatusEditUI.php:599
+#: StatusEditUI.php:588
 msgid "Get PublishPress Statuses Pro for status-specific post access control."
 msgstr ""
 "Nhận PublishPress Statuses Pro để kiểm soát quyền truy cập bài viết theo "
 "trạng thái."
 
-#: StatusEditUI.php:605
+#: StatusEditUI.php:594
 msgid "Control which roles can assign a status"
 msgstr "Kiểm soát vai trò nào có thể gán một trạng thái"
 
-#: StatusEditUI.php:608
+#: StatusEditUI.php:597
 msgid "Control which roles can edit or delete posts per-status"
 msgstr "Kiểm soát vai trò nào có thể chỉnh sửa hoặc xóa bài viết theo trạng thái"
 
-#: StatusEditUI.php:611
+#: StatusEditUI.php:600
 msgid "Set capabilities separately for each post type"
 msgstr "Đặt khả năng riêng biệt cho từng loại bài viết"
 
-#: StatusEditUI.php:614
+#: StatusEditUI.php:603
 msgid "User-friendly checkbox grid to assign capabilities"
 msgstr "Lưới checkbox thân thiện với người dùng để gán khả năng"
 
-#: StatusEditUI.php:623
+#: StatusEditUI.php:612
 #: StatusListTable.php:685
 msgid "Get PublishPress Statuses Pro"
 msgstr "Nhận PublishPress Statuses Pro"
 
-#: StatusEditUI.php:628
+#: StatusEditUI.php:617
 #: StatusListTable.php:231
 #: StatusListTable.php:248
 #: StatusListTable.php:690
 msgid "Learn More"
 msgstr "Tìm hiểu thêm"
 
-#: StatusEditUI.php:636
+#: StatusEditUI.php:625
 msgid ""
 "Post Access for this status cannot be customized until status-specific "
 "capability requirements are enabled."
@@ -1061,28 +1054,28 @@ msgstr ""
 "Truy cập bài viết cho trạng thái này không thể được tùy chỉnh cho đến khi "
 "các yêu cầu khả năng cụ thể cho trạng thái được kích hoạt."
 
-#: StatusEditUI.php:642
+#: StatusEditUI.php:631
 msgid "Status Capabilities"
 msgstr "Khả năng trạng thái"
 
-#: StatusEditUI.php:648
+#: StatusEditUI.php:637
 msgid "Require status-specific capabilities for post editing, deletion"
 msgstr "Yêu cầu khả năng cụ thể cho trạng thái để chỉnh sửa, xóa bài viết"
 
-#: StatusEditUI.php:666
+#: StatusEditUI.php:655
 msgid "Status Label"
 msgstr "Nhãn Trạng Thái"
 
-#: StatusEditUI.php:679
+#: StatusEditUI.php:668
 msgid "The name is used to identify the status. (Max: 20 characters)"
 msgstr "Tên được sử dụng để xác định trạng thái. (Tối đa: 20 ký tự)"
 
-#: StatusEditUI.php:689
+#: StatusEditUI.php:678
 #: StatusListTable.php:174
 msgid "Description"
 msgstr "Mô tả"
 
-#: StatusEditUI.php:701
+#: StatusEditUI.php:690
 msgid ""
 "The description is primarily for administrative use, to give you some "
 "context on what the custom status is to be used for."
@@ -1090,11 +1083,11 @@ msgstr ""
 "Mô tả này chủ yếu dành cho mục đích quản trị, để cung cấp cho bạn một số "
 "ngữ cảnh về việc trạng thái tùy chỉnh sẽ được sử dụng cho điều gì."
 
-#: StatusEditUI.php:714
+#: StatusEditUI.php:703
 msgid "Save As Label"
 msgstr "Lưu Như Nhãn"
 
-#: StatusEditUI.php:722
+#: StatusEditUI.php:711
 msgid "Submit Button Label"
 msgstr "Nhãn Nút Gửi"
 
@@ -1125,7 +1118,7 @@ msgid "Add Status"
 msgstr "Thêm Trạng Thái"
 
 #: StatusesUI.php:89
-#: StatusesUI.php:1379
+#: StatusesUI.php:1351
 msgid "PublishPress Statuses Settings"
 msgstr "Cài Đặt PublishPress Statuses"
 
@@ -1141,22 +1134,22 @@ msgstr "Trạng thái bài viết"
 msgid "Visibility Statuses"
 msgstr "Trạng thái hiển thị"
 
-#: StatusesUI.php:219
+#: StatusesUI.php:214
 msgid "Post status created. Select a tab for further configuration."
 msgstr "Trạng thái bài viết đã được tạo. Chọn một tab để cấu hình thêm."
 
+#: StatusesUI.php:216
 #: StatusesUI.php:221
-#: StatusesUI.php:226
 #. translators: %1$s is the status name, %2$s is the edit link
 #, php-format
 msgid "Post status %1$s updated. %2$s"
 msgstr "Trạng thái bài viết %1$s đã được cập nhật. %2$s"
 
-#: StatusesUI.php:222
+#: StatusesUI.php:217
 msgid "Settings updated"
 msgstr "Cài đặt đã được cập nhật"
 
-#: StatusesUI.php:223
+#: StatusesUI.php:218
 msgid ""
 "That post status doesn't seem to exist. Was a required plugin or setting "
 "deactivated?"
@@ -1164,124 +1157,124 @@ msgstr ""
 "Trạng thái bài viết đó dường như không tồn tại. Có phải một plugin hoặc cài "
 "đặt cần thiết đã bị vô hiệu hóa?"
 
-#: StatusesUI.php:224
+#: StatusesUI.php:219
 msgid "Default post status has been changed."
 msgstr "Trạng thái bài viết mặc định đã được thay đổi."
 
-#: StatusesUI.php:227
+#: StatusesUI.php:222
 msgid "Post status deleted."
 msgstr "Trạng thái bài viết đã bị xóa."
 
-#: StatusesUI.php:228
-#: StatusHandler.php:828
+#: StatusesUI.php:223
+#: StatusHandler.php:711
 msgid "Status order updated."
 msgstr "Thứ tự trạng thái đã được cập nhật."
 
-#: StatusesUI.php:243
+#: StatusesUI.php:238
 msgid "Sequence by default: Publish button defaults to next status in workflow"
 msgstr ""
 "Trình tự mặc định: Nút xuất bản mặc định cho trạng thái tiếp theo trong quy "
 "trình làm việc"
 
-#: StatusesUI.php:244
+#: StatusesUI.php:239
 msgid "Bypass by default: Publish button defaults to maximum available status"
 msgstr "Bỏ qua mặc định: Nút xuất bản mặc định cho trạng thái tối đa có sẵn"
 
-#: StatusesUI.php:245
+#: StatusesUI.php:240
 msgid "No workflow guidance"
 msgstr "Không có hướng dẫn quy trình làm việc"
 
-#: StatusesUI.php:249
+#: StatusesUI.php:244
 msgid "Automatic Detection"
 msgstr "Phát hiện tự động"
 
-#: StatusesUI.php:250
+#: StatusesUI.php:245
 msgid "Using Classic Editor"
 msgstr "Sử dụng Trình biên tập cổ điển"
 
-#: StatusesUI.php:251
+#: StatusesUI.php:246
 msgid "Using Gutenberg Editor"
 msgstr "Sử dụng Trình biên tập Gutenberg"
 
-#: StatusesUI.php:255
+#: StatusesUI.php:250
 msgid "For all plugin statuses"
 msgstr "Đối với tất cả trạng thái plugin"
 
-#: StatusesUI.php:256
+#: StatusesUI.php:251
 msgid "For user-created plugin statuses only"
 msgstr "Chỉ dành cho trạng thái plugin do người dùng tạo"
 
-#: StatusesUI.php:303
+#: StatusesUI.php:298
 msgid "Use on these Post Types:"
 msgstr "Sử dụng trên các loại bài viết này:"
 
-#: StatusesUI.php:312
+#: StatusesUI.php:307
 msgid "Workflow Guidance:"
 msgstr "Hướng dẫn quy trình làm việc:"
 
-#: StatusesUI.php:321
+#: StatusesUI.php:316
 msgid "Manual Status Selection:"
 msgstr "Chọn trạng thái thủ công:"
 
-#: StatusesUI.php:330
+#: StatusesUI.php:325
 msgid "New Status Position:"
 msgstr "Vị trí trạng thái mới:"
 
-#: StatusesUI.php:340
+#: StatusesUI.php:335
 msgid "Custom Visibility:"
 msgstr "Hiển thị tùy chỉnh:"
 
-#: StatusesUI.php:350
+#: StatusesUI.php:345
 msgid "Default Visibility Status:"
 msgstr "Trạng thái hiển thị mặc định:"
 
-#: StatusesUI.php:360
+#: StatusesUI.php:355
 msgid "Custom Visibility Editing:"
 msgstr "Chỉnh sửa hiển thị tùy chỉnh:"
 
-#: StatusesUI.php:372
+#: StatusesUI.php:367
 msgid "Pending Review Status:"
 msgstr "Trạng thái đang chờ xem xét:"
 
-#: StatusesUI.php:382
+#: StatusesUI.php:377
 msgid "Planner Integration:"
 msgstr "Tích hợp lập kế hoạch:"
 
-#: StatusesUI.php:393
+#: StatusesUI.php:388
 msgid "Permissions Integration:"
 msgstr "Tích hợp quyền truy cập:"
 
-#: StatusesUI.php:403
+#: StatusesUI.php:398
 msgid "Gutenberg / Classic Editor:"
 msgstr "Gutenberg / Trình chỉnh sửa cổ điển:"
 
-#: StatusesUI.php:412
+#: StatusesUI.php:407
 msgid "Status Label Customization:"
 msgstr "Tùy chỉnh nhãn trạng thái:"
 
-#: StatusesUI.php:427
+#: StatusesUI.php:422
 msgid "Import Operation:"
 msgstr "Hoạt động nhập khẩu:"
 
-#: StatusesUI.php:438
+#: StatusesUI.php:433
 msgid "Backup / Restore:"
 msgstr "Sao lưu / Khôi phục:"
 
-#: StatusesUI.php:468
+#: StatusesUI.php:463
 msgid "Supplemental Role of Editor covers custom statuses"
 msgstr "Vai trò bổ sung của biên tập viên bao phủ các trạng thái tùy chỉnh"
 
-#: StatusesUI.php:493
+#: StatusesUI.php:488
 msgid "Include custom statuses in Add New pop-up on Calendar"
 msgstr "Bao gồm các trạng thái tùy chỉnh trong pop-up Thêm Mới trên Lịch"
 
-#: StatusesUI.php:518
+#: StatusesUI.php:513
 msgid "Hide status selection dropdown from non-Administrators in Gutenberg editor"
 msgstr ""
 "Ẩn menu chọn trạng thái từ những người không phải Quản trị viên trong trình "
 "biên tập Gutenberg"
 
-#: StatusesUI.php:618
+#: StatusesUI.php:613
 msgid ""
 "Hide sub-statuses in the dropdown unless the post is set to the parent "
 "status or a sibling"
@@ -1289,7 +1282,7 @@ msgstr ""
 "Ẩn các trạng thái con trong menu thả xuống trừ khi bài viết được đặt ở "
 "trạng thái cha hoặc một trạng thái anh chị em"
 
-#: StatusesUI.php:624
+#: StatusesUI.php:619
 msgid ""
 "Sub-statuses may be nested below any top-level status. They function as "
 "branches in the Main Workflow or in an Alternate Workflow."
@@ -1298,19 +1291,19 @@ msgstr ""
 "Chúng hoạt động như các nhánh trong Quy trình Chính hoặc trong Quy trình "
 "Thay thế."
 
-#: StatusesUI.php:661
+#: StatusesUI.php:656
 msgid "Add new statuses to Main Workflow by default"
 msgstr "Thêm trạng thái mới vào Quy trình Chính theo mặc định"
 
-#: StatusesUI.php:680
+#: StatusesUI.php:675
 msgid "Available to all users"
 msgstr "Có sẵn cho tất cả người dùng"
 
-#: StatusesUI.php:681
+#: StatusesUI.php:676
 msgid "Available to specified roles only"
 msgstr "Có sẵn chỉ cho các vai trò đã chỉ định"
 
-#: StatusesUI.php:687
+#: StatusesUI.php:682
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, the same control is applied to the Pending Review "
@@ -1320,7 +1313,7 @@ msgstr ""
 "của họ cho phép. Với cài đặt hiện tại, cùng một điều khiển được áp dụng cho "
 "trạng thái Đang Chờ Xem."
 
-#: StatusesUI.php:689
+#: StatusesUI.php:684
 msgid ""
 "Users can only assign a custom status to a post if their role allows it. "
 "With the current setting, those limitations will not be applied for the "
@@ -1330,7 +1323,7 @@ msgstr ""
 "của họ cho phép. Với cài đặt hiện tại, những hạn chế đó sẽ không được áp "
 "dụng cho trạng thái Đang Chờ Xem."
 
-#: StatusesUI.php:698
+#: StatusesUI.php:693
 #. translators: %1$s and %2$s are link markup
 #, php-format
 msgid "View or set roles at %1$s Statuses > Statuses > Pending Review > Roles %2$s"
@@ -1338,7 +1331,7 @@ msgstr ""
 "Xem hoặc thiết lập vai trò tại %1$s Trạng thái > Trạng thái > Đang chờ xem "
 "xét > Vai trò %2$s"
 
-#: StatusesUI.php:733
+#: StatusesUI.php:728
 msgid ""
 "If custom statuses in the post editor are not loaded correctly, prevent "
 "incorrect detection of editor by specifying it here."
@@ -1347,7 +1340,7 @@ msgstr ""
 "đúng cách, hãy ngăn chặn việc phát hiện sai trình chỉnh sửa bằng cách chỉ "
 "định nó ở đây."
 
-#: StatusesUI.php:765
+#: StatusesUI.php:760
 msgid ""
 "This controls which statuses can have their labels customized by editing "
 "Status properties. If a non-default entry is stored, it will override any "
@@ -1357,7 +1350,7 @@ msgstr ""
 "chỉnh sửa thuộc tính Trạng thái. Nếu một mục không mặc định được lưu trữ, "
 "nó sẽ ghi đè bất kỳ chuỗi nào trong tệp ngôn ngữ."
 
-#: StatusesUI.php:808
+#: StatusesUI.php:803
 #. translators: %1$s is the post type name, %2$s is the pp_custom_statuses feature
 #, php-format
 msgid ""
@@ -1367,17 +1360,17 @@ msgstr ""
 "Đã bị vô hiệu hóa vì add_post_type_support('%1$s', '%2$s') được bao gồm "
 "trong một tệp đã được tải."
 
-#: StatusesUI.php:817
+#: StatusesUI.php:812
 msgid "Note: Post types can also be specified for each individual status."
 msgstr ""
 "Lưu ý: Các loại bài viết cũng có thể được chỉ định cho từng trạng thái "
 "riêng lẻ."
 
-#: StatusesUI.php:842
+#: StatusesUI.php:837
 msgid "Enable custom Visibility Statuses"
 msgstr "Kích hoạt trạng thái Hiển thị tùy chỉnh"
 
-#: StatusesUI.php:867
+#: StatusesUI.php:862
 msgid ""
 "Posts with custom Visibility also require status-specific capabilities for "
 "editing"
@@ -1385,41 +1378,41 @@ msgstr ""
 "Các bài viết với Tính Năng Hiển Thị tùy chỉnh cũng yêu cầu khả năng theo "
 "trạng thái cụ thể để chỉnh sửa"
 
-#: StatusesUI.php:914
+#: StatusesUI.php:909
 #. translators: %s is a post type name
 #, php-format
 msgid "Default visibility for %s"
 msgstr "Khả năng hiển thị mặc định cho %s"
 
-#: StatusesUI.php:936
+#: StatusesUI.php:931
 #. translators: %s is a post type name
 #, php-format
 msgid "Lock default visibility for %s"
 msgstr "Khóa khả năng hiển thị mặc định cho %s"
 
-#: StatusesUI.php:938
+#: StatusesUI.php:933
 msgid "lock"
 msgstr "khóa"
 
-#: StatusesUI.php:965
+#: StatusesUI.php:960
 msgid "Locking also prevents posts from being unpublished"
 msgstr "Việc khóa cũng ngăn không cho các bài đăng bị gỡ bỏ công khai"
 
-#: StatusesUI.php:975
+#: StatusesUI.php:970
 #, php-format
 msgid "This setting does not apply to %1$s Administrators%2$s."
 msgstr "Cài đặt này không áp dụng cho %1$s Quản trị viên %2$s."
 
-#: StatusesUI.php:976
+#: StatusesUI.php:971
 #, php-format
 msgid "You may assign a %1$s role capability %2$s to bypass this locking."
 msgstr "Bạn có thể gán một %1$s khả năng vai trò %2$s để bỏ qua việc khóa này."
 
-#: StatusesUI.php:980
+#: StatusesUI.php:975
 msgid "This setting does not apply to Administrators."
 msgstr "Cài đặt này không áp dụng cho các Quản trị viên."
 
-#: StatusesUI.php:985
+#: StatusesUI.php:980
 #, php-format
 msgid ""
 "If this setting is unchecked, the lock will only prevent selection of a "
@@ -1428,28 +1421,28 @@ msgstr ""
 "Nếu cài đặt này không được chọn, khóa chỉ ngăn việc chọn trạng thái hiển "
 "thị khác. %1$s %2$s Xem tài liệu%3$s."
 
-#: StatusesUI.php:1004
+#: StatusesUI.php:999
 msgid "Import Operation"
 msgstr "Nhập hoạt động"
 
-#: StatusesUI.php:1009
-#: StatusesUI.php:1071
+#: StatusesUI.php:1004
+#: StatusesUI.php:1066
 msgid "Select..."
 msgstr "Chọn..."
 
-#: StatusesUI.php:1012
+#: StatusesUI.php:1007
 msgid "Re-run Planner import (with Status Control properties, ordering)"
 msgstr "Chạy lại nhập Planner (với các thuộc tính Kiểm soát Trạng thái, thứ tự)"
 
-#: StatusesUI.php:1013
+#: StatusesUI.php:1008
 msgid "Re-run Planner import (ignoring Status Control configuration)"
 msgstr "Chạy lại nhập Planner (bỏ qua cấu hình Kiểm soát Trạng thái)"
 
-#: StatusesUI.php:1015
+#: StatusesUI.php:1010
 msgid "Re-run Planner import"
 msgstr "Chạy lại nhập Planner"
 
-#: StatusesUI.php:1021
+#: StatusesUI.php:1016
 msgid ""
 "Status color, icon and position is automatically imported from PublishPress "
 "Planner. Select an option above to re-run the import, giving priority to "
@@ -1459,100 +1452,88 @@ msgstr ""
 "Planner. Chọn một tùy chọn ở trên để chạy lại việc nhập, ưu tiên cho vị trí "
 "trạng thái được xác định bởi Planner."
 
-#: StatusesUI.php:1066
+#: StatusesUI.php:1061
 msgid "Backup / Restore"
 msgstr "Sao lưu / Khôi phục"
 
-#: StatusesUI.php:1073
+#: StatusesUI.php:1068
 msgid "Back up current colors, icons, labels and post types"
 msgstr "Sao lưu màu sắc, biểu tượng, nhãn và loại bài viết hiện tại"
 
-#: StatusesUI.php:1078
+#: StatusesUI.php:1073
 msgid "Restore backup of status colors"
 msgstr "Khôi phục bản sao lưu của màu sắc trạng thái"
 
-#: StatusesUI.php:1082
+#: StatusesUI.php:1077
 msgid "Restore backup of status icons"
 msgstr "Khôi phục bản sao lưu của biểu tượng trạng thái"
 
-#: StatusesUI.php:1086
+#: StatusesUI.php:1081
 msgid "Restore backup of status labels"
 msgstr "Khôi phục bản sao lưu của nhãn trạng thái"
 
-#: StatusesUI.php:1090
+#: StatusesUI.php:1085
 msgid "Restore backup of status post types"
 msgstr "Khôi phục bản sao lưu của loại bài viết trạng thái"
 
-#: StatusesUI.php:1096
+#: StatusesUI.php:1091
 msgid "Restore auto-backup of status colors"
 msgstr "Khôi phục bản sao lưu tự động của màu sắc trạng thái"
 
-#: StatusesUI.php:1100
+#: StatusesUI.php:1095
 msgid "Restore auto-backup of status icons"
 msgstr "Khôi phục bản sao lưu tự động của biểu tượng trạng thái"
 
-#: StatusesUI.php:1104
+#: StatusesUI.php:1099
 msgid "Restore auto-backup of status labels"
 msgstr "Khôi phục bản sao lưu tự động của nhãn trạng thái"
 
-#: StatusesUI.php:1108
+#: StatusesUI.php:1103
 msgid "Restore auto-backup of status post types"
 msgstr "Khôi phục bản sao lưu tự động của loại bài viết trạng thái"
 
-#: StatusesUI.php:1115
+#: StatusesUI.php:1110
 msgid "Use default status colors"
 msgstr "Sử dụng màu sắc trạng thái mặc định"
 
-#: StatusesUI.php:1119
+#: StatusesUI.php:1114
 msgid "Use default status icons"
 msgstr "Sử dụng biểu tượng trạng thái mặc định"
 
-#: StatusesUI.php:1123
+#: StatusesUI.php:1118
 msgid "Use default status labels"
 msgstr "Sử dụng nhãn trạng thái mặc định"
 
-#: StatusesUI.php:1127
+#: StatusesUI.php:1122
 msgid "Use default status post types"
 msgstr "Sử dụng loại bài viết trạng thái mặc định"
 
-#: StatusesUI.php:1131
+#: StatusesUI.php:1126
 msgid "Use Planner plugin's default status colors"
 msgstr "Sử dụng màu sắc trạng thái mặc định của plugin Planner"
 
-#: StatusesUI.php:1135
+#: StatusesUI.php:1130
 msgid "Use Planner plugin's default status icons"
 msgstr "Sử dụng biểu tượng trạng thái mặc định của plugin Planner"
 
-#: StatusesUI.php:1174
+#: StatusesUI.php:1169
 #. translators: %s is the status name
 #, php-format
 msgid "Edit Status: %s"
 msgstr "Chỉnh sửa Trạng Thái: %s"
 
-#: StatusesUI.php:1177
+#: StatusesUI.php:1172
 #. translators: %s is the status name
 #, php-format
 msgid "Edit %1$s: %2$s"
 msgstr "Chỉnh sửa %1$s: %2$s"
 
-#: StatusesUI.php:1197
-#. translators: %s is the status name
-#, php-format
-msgid "Edit Status Labels: %s"
-msgstr "Chỉnh sửa Nhãn Trạng Thái: %s"
-
-#: StatusesUI.php:1200
-#. translators: %s is the status name
-#, php-format
-msgid "Edit %1$s Labels: %2$s"
-msgstr "Chỉnh sửa Nhãn %1$s: %2$s"
-
-#: StatusesUI.php:1237
-#: StatusesUI.php:1365
+#: StatusesUI.php:1209
+#: StatusesUI.php:1337
 msgid "Add New Pre-Publication Status"
 msgstr "Thêm Trạng Thái Trước Khi Xuất Bản Mới"
 
-#: StatusesUI.php:1253
+#: StatusesUI.php:1225
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid ""
@@ -1562,34 +1543,34 @@ msgstr ""
 "Đối với trạng thái Hiển thị tùy chỉnh, %1$s nâng cấp lên PublishPress "
 "Statuses Pro %2$s."
 
-#: StatusesUI.php:1267
+#: StatusesUI.php:1239
 #. translators: %1$s and %2$s is link markup
 #, php-format
 msgid "Note: Custom Visibility Statuses are %1$sdisabled%2$s."
 msgstr "Lưu ý: Các Trạng Thái Hiển Thị tùy chỉnh đã %1$s bị vô hiệu hóa %2$s."
 
-#: StatusesUI.php:1290
+#: StatusesUI.php:1262
 msgid "Pre-Publication"
 msgstr "Trước Khi Xuất Bản"
 
-#: StatusesUI.php:1298
-#: StatusesUI.php:1404
+#: StatusesUI.php:1270
+#: StatusesUI.php:1376
 msgid "Visibility"
 msgstr "Hiển Thị"
 
-#: StatusesUI.php:1309
+#: StatusesUI.php:1281
 msgid "Revision"
 msgstr "Phiên bản"
 
-#: StatusesUI.php:1365
+#: StatusesUI.php:1337
 msgid "Add New Visibility Status"
 msgstr "Thêm trạng thái hiển thị mới"
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid "This status can be assigned to customize post privacy."
 msgstr "Trạng thái này có thể được gán để tùy chỉnh quyền riêng tư của bài viết."
 
-#: StatusesUI.php:1369
+#: StatusesUI.php:1341
 msgid ""
 "This status can be assigned to an unpublished post using the Post Status "
 "dropdown."
@@ -1597,23 +1578,23 @@ msgstr ""
 "Trạng thái này có thể được gán cho một bài viết chưa công bố bằng cách sử "
 "dụng menu thả xuống Trạng thái Bài viết."
 
-#: StatusesUI.php:1400
+#: StatusesUI.php:1372
 msgid "Settings sections"
 msgstr "Các phần cài đặt"
 
-#: StatusesUI.php:1405
+#: StatusesUI.php:1377
 msgid "Integration"
 msgstr "Tích hợp"
 
-#: StatusesUI.php:1406
+#: StatusesUI.php:1378
 msgid "Editor"
 msgstr "Biên tập viên"
 
-#: StatusesUI.php:1407
+#: StatusesUI.php:1379
 msgid "Advanced"
 msgstr "Nâng cao"
 
-#: StatusesUI.php:1408
+#: StatusesUI.php:1380
 msgid "License"
 msgstr "Giấy phép"
 
@@ -1623,7 +1604,6 @@ msgid "Sorry, you do not have permission to edit custom statuses."
 msgstr "Xin lỗi, bạn không có quyền chỉnh sửa các trạng thái tùy chỉnh."
 
 #: StatusHandler.php:58
-#: StatusHandler.php:406
 msgid "Please enter a name for the status"
 msgstr "Vui lòng nhập tên cho trạng thái"
 
@@ -1632,12 +1612,10 @@ msgid "Please enter a slug for the status"
 msgstr "Vui lòng nhập một slug cho trạng thái"
 
 #: StatusHandler.php:69
-#: StatusHandler.php:411
 msgid "Please enter a valid, non-numeric name for the status."
 msgstr "Vui lòng nhập một tên hợp lệ, không phải số cho trạng thái."
 
 #: StatusHandler.php:86
-#: StatusHandler.php:430
 msgid "Status name cannot exceed 20 characters. Please try a shorter name."
 msgstr "Tên trạng thái không được vượt quá 20 ký tự. Vui lòng thử một tên ngắn hơn."
 
@@ -1654,53 +1632,52 @@ msgid "Could not add status: "
 msgstr "Không thể thêm trạng thái: "
 
 #: StatusHandler.php:184
-#: StatusHandler.php:752
+#: StatusHandler.php:635
 msgid "Status does not exist."
 msgstr "Trạng thái không tồn tại."
 
 #: StatusHandler.php:189
-#: StatusHandler.php:747
+#: StatusHandler.php:630
 msgid "Could not delete the status: "
 msgstr "Không thể xóa trạng thái: "
 
 #: StatusHandler.php:213
-#: StatusHandler.php:361
 msgid "Post status doesn't exist."
 msgstr "Trạng thái bài viết không tồn tại."
 
-#: StatusHandler.php:339
+#: StatusHandler.php:322
 msgid "Error updating post status."
 msgstr "Lỗi khi cập nhật trạng thái bài viết."
 
-#: StatusHandler.php:490
-msgid "Error updating post status labels."
-msgstr "Lỗi khi cập nhật nhãn trạng thái bài viết."
+#: StatusHandler.php:356
+msgid "Enter a non-numeric status name of up to 20 characters."
+msgstr "Nhập tên trạng thái không phải số tối đa 20 ký tự."
 
-#: StatusHandler.php:565
+#: StatusHandler.php:438
 msgid "Status metadata could not be authorized. Read before retrying."
 msgstr "Siêu dữ liệu trạng thái không thể được ủy quyền. Đọc trước khi thử lại."
 
-#: StatusHandler.php:669
+#: StatusHandler.php:552
 msgid "Cannot reassign to the status you want to delete"
 msgstr "Không thể gán lại cho trạng thái bạn muốn xóa"
 
-#: StatusHandler.php:719
+#: StatusHandler.php:602
 msgid "Restricted status "
 msgstr "Trạng thái bị hạn chế "
 
-#: StatusHandler.php:749
+#: StatusHandler.php:632
 msgid "Status deleted"
 msgstr "Trạng thái đã bị xóa"
 
-#: StatusHandler.php:774
+#: StatusHandler.php:657
 msgid "Status positions were not sent."
 msgstr "Vị trí trạng thái không được gửi."
 
-#: StatusHandler.php:1074
+#: StatusHandler.php:957
 msgid "Post reassignment could not be confirmed."
 msgstr "Việc chuyển nhượng bài viết không thể được xác nhận."
 
-#: StatusHandler.php:1080
+#: StatusHandler.php:963
 msgid "Posts still use this status. Read the current state before retrying."
 msgstr ""
 "Các bài viết vẫn đang sử dụng trạng thái này. Đọc trạng thái hiện tại trước "
@@ -1898,68 +1875,63 @@ msgstr "Cốt lõi"
 msgid "Default"
 msgstr "Mặc định"
 
-#: StatusListTable.php:978
-#, php-format
-msgid "Edit labels for %s"
-msgstr "Chỉnh sửa nhãn cho %s"
-
-#: StatusListTable.php:985
+#: StatusListTable.php:969
 msgid "Disable"
 msgstr "Vô hiệu hóa"
 
-#: StatusListTable.php:986
+#: StatusListTable.php:970
 #, php-format
 msgid "Disable %s"
 msgstr "Vô hiệu hóa %s"
 
-#: StatusListTable.php:993
+#: StatusListTable.php:977
 msgid "Enable"
 msgstr "Bật"
 
-#: StatusListTable.php:994
+#: StatusListTable.php:978
 #, php-format
 msgid "Enable %s"
 msgstr "Kích hoạt %s"
 
-#: StatusListTable.php:1001
+#: StatusListTable.php:985
 msgid "Delete"
 msgstr "Xóa"
 
-#: StatusListTable.php:1002
+#: StatusListTable.php:986
 #, php-format
 msgid "Delete %s"
 msgstr "Xóa %s"
 
-#: StatusListTable.php:1078
+#: StatusListTable.php:1062
 #, php-format
 msgid "Edit description for %s"
 msgstr "Chỉnh sửa mô tả cho %s"
 
-#: StatusListTable.php:1107
+#: StatusListTable.php:1091
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s up"
 msgstr "Di chuyển %s lên"
 
-#: StatusListTable.php:1109
+#: StatusListTable.php:1093
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s down"
 msgstr "Di chuyển %s xuống"
 
-#: StatusListTable.php:1111
+#: StatusListTable.php:1095
 #. translators: %s is the status label
 #, php-format
 msgid "Make %s a sub-status of the status above"
 msgstr "Biến %s thành một trạng thái phụ của trạng thái trên"
 
-#: StatusListTable.php:1113
+#: StatusListTable.php:1097
 #. translators: %s is the status label
 #, php-format
 msgid "Move %s out of its parent status"
 msgstr "Di chuyển %s ra khỏi trạng thái cha của nó"
 
-#: StatusListTable.php:1137
+#: StatusListTable.php:1121
 msgid "More information"
 msgstr "Thêm thông tin"
 
@@ -1967,7 +1939,7 @@ msgstr "Thêm thông tin"
 msgid "Please use the PublishPress Statuses screen to manage statuses."
 msgstr "Vui lòng sử dụng màn hình PublishPress Statuses để quản lý các trạng thái."
 
-#: PublishPress_Statuses.php:923, fuzzy
+#: PublishPress_Statuses.php:924, fuzzy
 msgctxt "post action/button label"
 msgid "Pitch"
 msgstr "Pitch"
