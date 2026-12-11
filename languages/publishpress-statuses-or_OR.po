@@ -14,7 +14,7 @@ msgstr ""
 "X-Generator: WP-CLI 2.13.0-alpha\n"
 "X-Domain: publishpress-statuses\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Language: or-RO\n"
+"Language: or_OR\n"
 
 #: publishpress-statuses.php:3
 #. Plugin Name of the plugin
@@ -1133,6 +1133,3 @@ msgstr "ଡିଫଲ୍ଟ"
 #: StatusListTable.php:953
 msgid "Delete"
 msgstr "ମିଟାନ୍ତୁ"
-
-#: PublishPress_Statuses.php:849
-msgctxt "post action/button label"
