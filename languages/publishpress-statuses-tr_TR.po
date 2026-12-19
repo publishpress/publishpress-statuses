@@ -497,12 +497,12 @@ msgstr "Gözden Geçirme Bekliyor: yalnızca belirtilen rollere mevcut"
 #: Mcp/Settings.php:29
 #: StatusesUI.php:712
 msgid "Gutenberg / Classic Editor"
-msgstr "Durum Etiketi Özelleştirme"
+msgstr "Gutenberg / Klasik Düzenleyici"
 
 #: Mcp/Settings.php:30
 #: StatusesUI.php:744
 msgid "Status Label Customization"
-msgstr "%s için varsayılan görünürlük"
+msgstr "Durum Etiketi Özelleştirme"
 
 #: Mcp/Settings.php:33
 msgid "Custom Visibility"
