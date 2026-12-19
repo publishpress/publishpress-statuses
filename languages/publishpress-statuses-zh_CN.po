@@ -479,12 +479,12 @@ msgstr "待审核：仅对指定角色可用"
 #: Mcp/Settings.php:29
 #: StatusesUI.php:712
 msgid "Gutenberg / Classic Editor"
-msgstr "状态标签自定义"
+msgstr "古腾堡 / 经典编辑器"
 
 #: Mcp/Settings.php:30
 #: StatusesUI.php:744
 msgid "Status Label Customization"
-msgstr "%s 的默认可见性"
+msgstr "状态标签自定义"
 
 #: Mcp/Settings.php:33
 msgid "Custom Visibility"
